@@ -8,6 +8,7 @@
   <!-- Primary Bilingual SEO Metadata -->
   <title id="meta-title">VITA IV THERAPY | Terapia Intravenosa y Bienestar a Domicilio en Colombia y México</title>
   <meta id="meta-description" name="description" content="Servicio privado 100% a domicilio de hidratación intravenosa, vitaminas IV, NAD+, Glutatión y Megadosis de Vitamina C en Colombia (Medellín, Cartagena, Bogotá) y México (Mérida, Cancún, Riviera Maya). Reserva por WhatsApp." />
+  <meta id="meta-keywords" name="keywords" content="terapia intravenosa a domicilio, hidratacion intravenosa a domicilio, sueroterapia a domicilio, vitaminas IV a domicilio, mobile IV therapy, at home IV hydration, concierge IV therapy, IV wellness drips, Colombia, México, Medellín, Cartagena, Bogotá, Mérida, Cancún, Riviera Maya, NAD+, Glutatión, Vitamina C, L-Carnitina, Magnesio, Zinc, VITA IV THERAPY" />
   <meta name="author" content="VITA IV THERAPY" />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <meta name="theme-color" content="#0197B2" />
@@ -29,6 +30,10 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta id="twitter-title" name="twitter:title" content="VITA IV THERAPY | Terapia Intravenosa a Domicilio" />
   <meta id="twitter-description" name="twitter:description" content="Hidratación IV, NAD+, Glutatión y micronutrientes 100% a domicilio en Medellín, Cartagena, Bogotá, Mérida, Cancún y Riviera Maya." />
+
+  <!-- Geo Meta -->
+  <meta name="geo.region" content="CO;MX" />
+  <meta name="geo.placename" content="Medellín, Cartagena, Bogotá, Mérida, Cancún, Riviera Maya" />
 
   <!-- Structured Data JSON-LD -->
   <script id="jsonld-data" type="application/ld+json">
@@ -71,6 +76,54 @@
             "@type": "City",
             "name": "Cancún, Riviera Maya",
             "containedInPlace": { "@type": "AdministrativeArea", "name": "Quintana Roo, México" }
+          }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Terapias Intravenosas a Domicilio",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Hydration Therapy" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Hangover Recovery" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Stomach Flu Recovery" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Hydration Elite" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Myers Complete" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Immune Shield" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Performance Max" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA NAD+ Cell Renew" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Glutathione Radiance" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Beauty Glow" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Jet Lag Reset" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Custom Blend" } }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.vitaivtherapy.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona el servicio 100% a domicilio de VITA IV THERAPY?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nos escribes por WhatsApp al +52 999 277 6901, realizamos una valoración profesional previa y coordinamos la visita de personal certificado directamente a tu residencia privada, hotel, resort, villa, Airbnb u oficina con material estéril desechable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué ciudades de Colombia y México tienen cobertura?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En Colombia atendemos en Medellín y alrededores, Cartagena y zona, y Bogotá D.C. En México atendemos en Mérida y zona metropolitana, y Cancún, Riviera Maya."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuentan con más de 12 terapias?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, contamos con más de 30 fórmulas disponibles y combinaciones personalizadas previa valoración. Consúltalas por WhatsApp."
+            }
           }
         ]
       }
@@ -221,11 +274,11 @@
     }
 
     .bag-zoom {
-      transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .concierge-card:hover .bag-zoom {
-      transform: scale(1.04);
+      transform: scale(1.05);
     }
 
     .no-scrollbar::-webkit-scrollbar {
@@ -453,7 +506,7 @@
             </div>
           </div>
 
-          <!-- Right Column: Atención Profesional + Concierge Card -->
+          <!-- Right Column: Foto "atención profesional" (sin marco roto si aún no se sube) -->
           <div class="lg:col-span-6">
             <div class="relative mx-auto max-w-xl lg:max-w-none">
               <div class="absolute -inset-3 rounded-[2.25rem] bg-gradient-to-tr from-brand/15 via-brand-light/70 to-transparent blur-2xl -z-10"></div>
@@ -463,14 +516,14 @@
                   src="/atencion-profesional.jpg"
                   alt="Sesión de terapia intravenosa a domicilio con atención profesional - VITA IV THERAPY"
                   class="absolute inset-0 w-full h-full object-cover object-center"
-                  onerror="this.classList.add('hidden')"
+                  onerror="this.remove()"
                 />
                 <div class="relative z-10 flex items-center justify-between gap-3">
                   <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/95 text-brand-deep shadow-soft border border-brand/15">
                     <span class="w-2 h-2 rounded-full bg-brand"></span>
                     <span data-i18n="heroBadgeShort">Atención Profesional a Domicilio</span>
                   </span>
-                  <span class="text-xs font-semibold text-brand bg-white/90 px-3 py-1 rounded-full border border-brand/15">24/7 Concierge</span>
+                  <span class="text-xs font-semibold text-brand bg-white/90 px-3 py-1 rounded-full border border-brand/15">Concierge IV</span>
                 </div>
 
                 <div class="relative z-10 bg-white/95 backdrop-blur-md rounded-2xl p-4 sm:p-5 shadow-soft border border-white flex items-center justify-between gap-4">
@@ -684,7 +737,7 @@
     </section>
 
     <!-- =========================================================
-         4. NUESTRAS TERAPIAS — BOLSAS PROPORCIONADAS CON OBJECT-CONTAIN
+         4. NUESTRAS TERAPIAS — BOLSAS MÁS PEQUEÑAS Y PROPORCIONADAS
     ========================================================== -->
     <section id="terapias" class="py-20 lg:py-28 bg-white">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -766,14 +819,14 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center fade-up">
 
-          <!-- Left Visual / Optional Image -->
+          <!-- Left Visual / Foto "atención profesional" -->
           <div class="lg:col-span-6 order-2 lg:order-1">
             <div class="relative rounded-[2rem] overflow-hidden shadow-premium border border-neutralux-200/80 bg-gradient-to-br from-white via-brand-wash to-brand-light/50 aspect-[4/3] p-7 sm:p-9 flex flex-col justify-between">
               <img
                 src="/atencion-profesional.jpg"
                 alt="Atención personalizada de terapia intravenosa a domicilio - VITA IV THERAPY"
                 class="absolute inset-0 w-full h-full object-cover object-center"
-                onerror="this.classList.add('hidden')"
+                onerror="this.remove()"
               />
               <div class="relative z-10 flex items-center justify-between">
                 <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/95 text-brand-deep border border-brand/15 shadow-soft" data-i18n="sessionTimeBadge">
@@ -1024,17 +1077,17 @@
             </div>
           </div>
 
-          <!-- Enfermera con pacientes -->
+          <!-- Foto "enfermera con pacientes" (sin imagen rota si aún no se sube) -->
           <div class="lg:col-span-6">
             <div class="relative rounded-[2rem] overflow-hidden shadow-premium border border-neutralux-200/80 bg-gradient-to-br from-brand-wash via-white to-brand-light/60 aspect-[4/3] p-7 sm:p-9 flex flex-col justify-between">
               <img
                 src="/enfermera-con-pacientes.jpg"
                 alt="Atención profesional de enfermería con pacientes - VITA IV THERAPY"
-                class="w-full h-full object-cover object-center rounded-2xl"
-                onerror="this.classList.add('hidden')"
+                class="absolute inset-0 w-full h-full object-cover object-center"
+                onerror="this.remove()"
               />
-              <div class="space-y-3">
-                <span class="inline-flex items-center px-3.5 py-1.5 rounded-full text-xs font-semibold bg-brand-light text-brand">
+              <div class="relative z-10 space-y-3 bg-white/95 backdrop-blur-sm rounded-2xl p-5 border border-neutralux-200/70 shadow-soft">
+                <span class="inline-flex items-center px-3.5 py-1 rounded-full text-xs font-semibold bg-brand-light text-brand">
                   VITA IV THERAPY
                 </span>
                 <h3 class="text-2xl text-neutralux-950" data-i18n="aboutHighlightTitle">
@@ -1044,7 +1097,7 @@
                   Cada visita prioriza tu bienestar, la higiene de los insumos y una orientación clara antes de iniciar la infusión.
                 </p>
               </div>
-              <div class="grid grid-cols-2 gap-3 pt-4 border-t border-neutralux-200/70 text-xs">
+              <div class="relative z-10 grid grid-cols-2 gap-3 pt-3 px-4 py-3 rounded-2xl bg-white/95 backdrop-blur-sm border border-neutralux-200/70 text-xs">
                 <div>
                   <span class="font-semibold text-neutralux-950 block" data-i18n="aboutStat1Title">2 Países</span>
                   <span class="text-neutralux-500" data-i18n="aboutStat1Sub">México y Colombia</span>
@@ -2288,18 +2341,19 @@
         return `
           <article class="concierge-card bg-white rounded-3xl border border-neutralux-200/90 overflow-hidden shadow-card flex flex-col justify-between">
             <div>
-              <div class="relative aspect-[4/3] bg-brand-wash/75 p-6 flex items-center justify-center overflow-hidden border-b border-neutralux-200/60">
+              <!-- Contenedor compacto y proporcional para que la bolsa sea más pequeña y limpia -->
+              <div class="relative h-44 bg-brand-wash/75 px-5 py-4 flex flex-col items-center justify-center overflow-hidden border-b border-neutralux-200/60">
+                <span class="absolute top-3 left-3 inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-white/95 text-brand-deep shadow-soft border border-brand/15">
+                  ${badge}
+                </span>
                 <img
                   src="${bagMeta.src}"
                   alt="${item.name} - ${badge} - VITA IV THERAPY"
                   loading="lazy"
-                  class="bag-zoom max-h-44 w-auto object-contain mx-auto"
-                  onerror="this.classList.add('hidden')"
+                  class="bag-zoom h-24 w-auto max-w-[110px] object-contain mx-auto my-auto"
+                  onerror="this.remove()"
                 />
-                <span class="absolute top-3.5 left-3.5 inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white/95 text-brand-deep shadow-soft border border-brand/15">
-                  ${badge}
-                </span>
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-white/90 text-neutralux-700 border border-neutralux-200">
+                <span class="mt-1.5 inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[11px] font-medium bg-white/90 text-neutralux-700 border border-neutralux-200">
                   <span class="w-2 h-2 rounded-full ${bagMeta.dot}"></span>
                   <span>${bagLabel}</span>
                 </span>
