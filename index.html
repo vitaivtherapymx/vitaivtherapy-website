@@ -1,268 +1,2270 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VITA IV THERAPY | Sueroterapia Intravenosa a Domicilio — Colombia · México</title>
-    <meta name="description" content="Sueroterapia intravenosa a domicilio en Colombia y México. Menos prisa, más vida. Terapias con NAD+, Glutatión y Vitamina C. Respuesta inmediata por WhatsApp.">
-    <meta name="keywords" content="sueroterapia, terapia intravenosa, IV Therapy, suero vitaminado, hidratación intravenosa, terapia NAD+, glutatión, vitamina C, terapia hidratación, terapia resaca, terapia estomacal, terapia a domicilio, Cancún, Mérida, Medellín, Cartagena, Bogotá">
-    <meta name="author" content="VITA IV THERAPY">
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>">
-    <style>
-        :root {
-            --primary: #008891;
-            --primary-dark: #00666b;
-            --accent: #00a398;
-            --soft: #e6f2f2;
-            --dark: #0f292b;
-            --text: #2a3d3f;
-            --text-light: #5c7274;
-            --white: #ffffff;
-            --gradient: linear-gradient(135deg, #008891 0%, #00a398 100%);
-        }
-        
-        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', 'Inter', -apple-system, sans-serif; }
-        html { scroll-behavior: smooth; }
-        body { color: var(--text); line-height: 1.7; background: var(--white); }
-        a { text-decoration: none; color: inherit; }
-        
-        .container { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
-        
-        header {
-            position: fixed; top: 0; width: 100%; z-index: 1000;
-            background: rgba(255,255,255,0.95); backdrop-filter: blur(12px);
-            border-bottom: 1px solid rgba(0,136,145,0.06);
-        }
-        .nav-inner {
-            max-width: 1120px; margin: 0 auto; padding: 16px 28px;
-            display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
-        }
-        .brand { font-size: 1.25rem; font-weight: 700; color: var(--primary); letter-spacing: 1px; }
-        nav a { margin-left: 20px; font-size: 0.9rem; color: var(--text); transition: color 0.2s; }
-        nav a:hover { color: var(--primary); }
-        .nav-wp {
-            background: var(--gradient); color: white !important; padding: 8px 18px;
-            border-radius: 50px; font-weight: 600; font-size: 0.85rem;
-        }
-        
-        .hero {
-            padding: 150px 28px 100px; text-align: center;
-            background: linear-gradient(180deg, #f0f8f8 0%, #ffffff 100%);
-        }
-        .hero h1 {
-            font-size: clamp(2.2rem, 5vw, 3.5rem); color: var(--dark);
-            margin-bottom: 12px; line-height: 1.2;
-        }
-        .hero .sub {
-            font-size: clamp(1rem, 2.5vw, 1.25rem); color: var(--primary);
-            font-weight: 400; margin-bottom: 24px;
-        }
-        .hero p {
-            font-size: 1rem; max-width: 650px; margin: 0 auto 24px; color: var(--text-light); line-height: 1.8;
-        }
-        .immediate-note {
-            display: inline-block; background: var(--soft); color: var(--primary);
-            padding: 8px 20px; border-radius: 50px; font-size: 0.85rem; font-weight: 500; margin-bottom: 32px;
-        }
-        .hero-tags {
-            display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px;
-        }
-        .hero-tags span {
-            padding: 8px 16px; background: var(--soft); color: var(--primary);
-            border-radius: 50px; font-size: 0.85rem;
-        }
-        .hero-buttons { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px; }
-        .btn-primary {
-            display: inline-flex; align-items: center; gap: 8px;
-            background: var(--gradient); color: white; padding: 14px 32px;
-            border-radius: 50px; font-size: 1rem; font-weight: 600;
-        }
-        .btn-secondary {
-            display: inline-flex; align-items: center; gap: 8px;
-            border: 2px solid var(--primary); color: var(--primary);
-            padding: 12px 28px; border-radius: 50px; font-size: 1rem; font-weight: 600;
-        }
-        .locations { margin-top: 30px; font-size: 0.9rem; color: var(--text-light); }
-        .locations span { margin: 0 8px; color: #ccc; }
-        
-        section { padding: 70px 28px; }
-        .section-head { text-align: center; max-width: 700px; margin: 0 auto 48px; }
-        h2 { font-size: clamp(1.5rem, 4vw, 2rem); color: var(--dark); margin-bottom: 12px; }
-        .section-lead { font-size: 1rem; color: var(--text-light); line-height: 1.7; }
-        
-        .how { background: #f8fbfb; }
-        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 28px; }
-        .step { text-align: center; padding: 32px 20px; background: white; border-radius: 14px; box-shadow: 0 2px 8px rgba(0,136,145,0.05); }
-        .step-num {
-            width: 48px; height: 48px; background: var(--soft); color: var(--primary);
-            border-radius: 50%; display: flex; align-items: center; justify-content: center;
-            font-size: 1.1rem; font-weight: 700; margin: 0 auto 16px;
-        }
-        .step h3 { font-size: 1rem; margin-bottom: 8px; }
-        .step p { font-size: 0.88rem; color: var(--text-light); line-height: 1.6; }
-        
-        .components { background: white; }
-        .components-intro { text-align: center; max-width: 800px; margin: 0 auto 32px; }
-        .components-intro p { color: var(--text-light); line-height: 1.8; font-size: 0.98rem; margin-bottom: 16px; }
-        .comp-list {
-            display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;
-        }
-        .comp-tag {
-            padding: 10px 20px; background: var(--soft); color: var(--primary); border-radius: 50px; font-size: 0.85rem; font-weight: 500;
-        }
-        
-        .formulas { background: #f8fbfb; }
-        .formulas-intro { text-align: center; max-width: 700px; margin: 0 auto 40px; }
-        .formulas-intro p { color: var(--text-light); margin-bottom: 12px; font-size: 0.98rem; line-height: 1.7; }
-        .more-formulas-note {
-            display: inline-block; background: var(--soft); color: var(--primary);
-            padding: 10px 20px; border-radius: 50px; font-weight: 600; font-size: 0.9rem; margin-bottom: 36px;
-        }
-        .formulas-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px;
-        }
-        .formula-card {
-            border: 1px solid #e0ecec; border-radius: 14px; padding: 28px 24px; background: white; transition: all 0.25s ease;
-        }
-        .formula-card:hover { border-color: var(--primary); transform: translateY(-3px); box-shadow: 0 6px 16px rgba(0,136,145,0.08); }
-        .formula-tag { font-size: 0.78rem; color: var(--primary); font-weight: 600; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.5px; }
-        .formula-card h3 { font-size: 1.05rem; margin-bottom: 10px; }
-        .formula-card p { font-size: 0.9rem; color: var(--text-light); margin-bottom: 12px; line-height: 1.6; }
-        .duration-note { font-size: 0.8rem; color: var(--text-light); font-style: italic; margin-bottom: 16px; padding-top: 8px; border-top: 1px dashed #e6f2f2; }
-        .btn-outline {
-            display: inline-block; border: 2px solid var(--primary); color: var(--primary);
-            padding: 8px 20px; border-radius: 50px; font-weight: 600; font-size: 0.9rem;
-        }
-        .btn-outline:hover { background: var(--primary); color: white; }
-        .all-formulas-cta { text-align: center; margin-top: 40px; }
-        
-        .coverage { background: #f0f8f8; }
-        .coverage-intro { text-align: center; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto; }
-        .coverage-subtitle { font-size: 1rem; color: var(--primary); font-weight: 500; margin-bottom: 8px; }
-        .countries { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; }
-        .country-block { background: white; padding: 32px 28px; border-radius: 14px; }
-        .country-block h3 { color: var(--primary); font-size: 1.2rem; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 2px solid var(--soft); }
-        .city-block { margin-bottom: 20px; }
-        .city-name { font-weight: 600; font-size: 0.95rem; margin-bottom: 6px; color: var(--dark); }
-        .city-zones { font-size: 0.85rem; color: var(--text-light); line-height: 1.7; padding-left: 4px; }
-        .other-cities { margin-top: 16px; padding-top: 16px; border-top: 1px dashed #e6f2f2; font-size: 0.9rem; color: var(--text-light); }
-        .check-availability { text-align: center; margin-top: 36px; }
-        
-        .safety { background: white; }
-        .safety h2 { text-align: center; margin-bottom: 16px; }
-        .safety-intro { text-align: center; max-width: 700px; margin: 0 auto 40px; color: var(--text-light); font-size: 1rem; }
-        .safety-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px;
-        }
-        .safety-item { display: flex; gap: 14px; align-items: flex-start; background: #f8fbfb; padding: 20px; border-radius: 10px; }
-        .safety-num {
-            width: 36px; height: 36px; background: var(--soft); color: var(--primary); border-radius: 50%;
-            display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.9rem; flex-shrink: 0;
-        }
-        .safety-text h4 { font-size: 0.95rem; margin-bottom: 6px; }
-        .safety-text p { font-size: 0.85rem; color: var(--text-light); line-height: 1.6; }
-        
-        .faq { background: #f8fbfb; }
-        .faq h2 { text-align: center; margin-bottom: 40px; }
-        .faq-list { max-width: 650px; margin: 0 auto; }
-        .faq-item { border-bottom: 1px solid #dce8e8; padding: 20px 0; }
-        .faq-q { font-weight: 600; font-size: 0.95rem; margin-bottom: 8px; }
-        .faq-a { font-size: 0.9rem; color: var(--text-light); line-height: 1.7; }
-        
-        .cta {
-            background: var(--gradient); text-align: center; color: white;
-            padding: 70px 24px; border-radius: 16px; margin: 24px;
-        }
-        .cta h2 { color: white; margin-bottom: 12px; }
-        .cta p { max-width: 500px; margin: 0 auto 28px; opacity: 0.95; font-size: 1rem; }
-        .btn-wp-white {
-            display: inline-flex; align-items: center; gap: 8px;
-            background: white; color: var(--primary); padding: 14px 28px;
-            border-radius: 50px; font-weight: 700; font-size: 1rem;
-        }
-        
-        footer {
-            background: var(--dark); color: #9bb8ba; padding: 50px 24px 24px; font-size: 0.85rem;
-        }
-        .footer-motto { text-align: center; color: white; font-size: 1rem; font-style: italic; margin-bottom: 36px; opacity: 0.75; }
-        .foot-grid {
-            max-width: 1000px; margin: 0 auto;
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px; margin-bottom: 32px;
-        }
-        .foot-col h4 { color: white; margin-bottom: 14px; font-size: 0.95rem; }
-        .foot-col p { line-height: 1.6; margin-bottom: 10px; font-size: 0.85rem; }
-        .foot-col a { display: block; margin-bottom: 8px; opacity: 0.75; }
-        .foot-col a:hover { opacity: 1; color: white; }
-        .foot-wp-btn {
-            display: inline-block; background: #25d366; color: white !important;
-            padding: 8px 16px; border-radius: 50px; font-weight: 600; margin-top: 8px; font-size: 0.85rem;
-        }
-        .copy { text-align: center; padding-top: 24px; border-top: 1px solid #1f383a; font-size: 0.8rem; opacity: 0.5; }
-        
-        @media (max-width: 768px) {
-            nav a { margin-left: 12px; font-size: 0.85rem; }
-            .hero-tags { gap: 8px; }
-            .hero-tags span { font-size: 0.8rem; padding: 6px 12px; }
-            section { padding: 50px 20px; }
-        }
-    </style>
-</head>
-<body>
-    <header>
-        <div class="nav-inner">
-            <span class="brand">VITA IV THERAPY</span>
-            <nav>
-                <a href="#inicio">Inicio</a>
-                <a href="#como-funciona">Cómo Funciona</a>
-                <a href="#terapias">Terapias</a>
-                <a href="#cobertura">Cobertura</a>
-                <a href="#contacto" class="nav-wp">💬 WhatsApp</a>
-            </nav>
-        </div>
-    </header>
+  <!-- Bilingual Technical SEO, Short-Tail & Long-Tail Geo-localized in Colombia & Mexico -->
+  <title id="meta-title">Terapia Intravenosa a Domicilio en Colombia y México | Hidratación IV | VITA IV THERAPY</title>
+  <meta id="meta-description" name="description" content="Terapia intravenosa a domicilio, hidratación IV, vitaminas intravenosas y recuperación en casa, hotel o residencia en Colombia (Medellín, Cartagena, Bogotá) y México (Mérida, Cancún). Reserva por WhatsApp." />
+  <meta id="meta-keywords" name="keywords" content="terapia intravenosa a domicilio, hidratación intravenosa a domicilio, sueroterapia a domicilio, vitaminas intravenosas a domicilio, mobile IV therapy, IV hydration at home or hotel, Colombia, México, Medellín, Cartagena, Bogotá, Mérida, Cancún, Riviera Maya, VITA IV THERAPY" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="VITA IV THERAPY" />
+  <meta name="theme-color" content="#0197B2" />
+  <link rel="canonical" href="https://www.vitaivtherapy.com/" />
+  <link rel="alternate" hreflang="es" href="https://www.vitaivtherapy.com/" />
+  <link rel="alternate" hreflang="en" href="https://www.vitaivtherapy.com/?lang=en" />
 
-    <section class="hero" id="inicio">
-        <h1>Bienestar Intravenoso a Domicilio</h1>
-        <p class="sub">Sueroterapia e IV Therapy en Colombia y México</p>
-        <p>Atención privada en tu hotel, villa, Airbnb, residencia u oficina. Sin desplazamientos. Sin salas de espera. Tú eliges el momento y el lugar, y nosotros llegamos a ti.</p>
-        <div class="immediate-note">⚡ Respuesta inmediata por WhatsApp</div>
-        <div class="hero-tags">
-            <span>🇨🇴 Colombia</span>
-            <span>🇲🇽 México</span>
-            <span>Profesionales certificados</span>
-            <span>El mismo día disponible</span>
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="VITA IV THERAPY" />
+  <meta id="og-title" property="og:title" content="Terapia Intravenosa a Domicilio en Colombia y México | VITA IV THERAPY" />
+  <meta id="og-description" property="og:description" content="Servicio móvil de bienestar e hidratación intravenosa directamente en tu domicilio, hotel, residencia u oficina en Medellín, Cartagena, Bogotá, Mérida y Cancún." />
+  <meta id="og-locale" property="og:locale" content="es_LA" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta id="twitter-title" name="twitter:title" content="VITA IV THERAPY | Terapia Intravenosa a Domicilio en Colombia y México" />
+  <meta id="twitter-description" name="twitter:description" content="Hidratación intravenosa, vitaminas y bienestar a domicilio en casa, hotel o residencia en Colombia y México. Atención directa por WhatsApp." />
+
+  <!-- Structured Data JSON-LD (HealthAndBeautyBusiness + Service + FAQPage) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "HealthAndBeautyBusiness",
+        "@id": "https://www.vitaivtherapy.com/#organization",
+        "name": "VITA IV THERAPY",
+        "description": "Mobile at-home IV hydration, vitamin infusions, recovery and wellness service in residence, hotel, villa or private space across Colombia (Medellín, Cartagena, Bogotá) and Mexico (Mérida, Cancún, Riviera Maya).",
+        "telephone": "+52-999-277-6901",
+        "areaServed": [
+          { "@type": "Country", "name": "Colombia" },
+          { "@type": "Country", "name": "México" },
+          { "@type": "City", "name": "Medellín", "containedInPlace": { "@type": "Country", "name": "Colombia" } },
+          { "@type": "City", "name": "Cartagena de Indias", "containedInPlace": { "@type": "Country", "name": "Colombia" } },
+          { "@type": "City", "name": "Bogotá D.C.", "containedInPlace": { "@type": "Country", "name": "Colombia" } },
+          { "@type": "City", "name": "Mérida", "containedInPlace": { "@type": "AdministrativeArea", "name": "Yucatán, México" } },
+          { "@type": "City", "name": "Cancún", "containedInPlace": { "@type": "AdministrativeArea", "name": "Quintana Roo, México" } },
+          { "@type": "AdministrativeArea", "name": "Riviera Maya", "containedInPlace": { "@type": "AdministrativeArea", "name": "Quintana Roo, México" } }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "At-Home IV Hydration & Wellness Formulas",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Hydration Therapy" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Hangover Recovery" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Stomach Flu Recovery" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Hydration Elite" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Myers Complete" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Immune Shield" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Performance Max" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA NAD+ Cell Renew" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Glutathione Radiance" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Beauty Glow" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Jet Lag Reset" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VITA Custom Blend" } }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.vitaivtherapy.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Cómo funciona el servicio de terapia intravenosa a domicilio en Colombia y México?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "VITA IV THERAPY lleva la experiencia de hidratación y nutrición intravenosa directamente a tu domicilio, hotel, residencia u oficina en ciudades seleccionadas de Colombia y México, con atención personalizada y material estéril desechable."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué ciudades de Colombia y México tienen cobertura a domicilio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "En Colombia atendemos a domicilio en Medellín, Cartagena y Bogotá. En México atendemos en Mérida y Cancún / Riviera Maya."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tiempo tarda una sesión en casa, hotel u oficina?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La mayoría de las sesiones tienen una duración aproximada de 45 a 60 minutos (las infusiones con NAD+ pueden tomar un ritmo más pausado según tolerancia individual), acompañadas por personal certificado."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué consiste la orientación y valoración profesional previa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Antes de iniciar cualquier sesión electiva de bienestar, revisamos antecedentes generales, alergias y estado general para confirmar idoneidad y brindarte información clara sobre los nutrientes de tu fórmula."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo solicito información y reservo por WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Escríbenos por WhatsApp al +52 999 277 6901 indicando tu ciudad, ubicación (casa, hotel, residencia u oficina) y la fórmula de bienestar que deseas consultar."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              DEFAULT: '#0197B2',
+              dark: '#017A90',
+              darker: '#015D6E',
+              light: '#E3F5F8',
+              ice: '#F6FAFB',
+            },
+            deep: '#0A2533',
+            whatsapp: {
+              DEFAULT: '#25D366',
+              dark: '#1EBE5D',
+            }
+          },
+          boxShadow: {
+            'clinical': '0 12px 36px -6px rgba(10, 37, 51, 0.08), 0 4px 14px -4px rgba(1, 151, 178, 0.08)',
+            'card-hover': '0 22px 42px -10px rgba(1, 151, 178, 0.18), 0 8px 20px -6px rgba(10, 37, 51, 0.06)',
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-white text-deep font-sans antialiased selection:bg-brand selection:text-white overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 1. ENCABEZADO / NAVEGACIÓN FIJA + SELECTOR ES / EN                    -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20 gap-3">
+        
+        <!-- Logo / Marca -->
+        <a href="#inicio" class="flex items-center gap-3 group focus:outline-none shrink-0">
+          <div class="w-10 h-10 rounded-xl bg-brand flex items-center justify-center text-white shadow-md shadow-brand/25 group-hover:bg-brand-dark transition-colors shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" fill="currentColor" fill-opacity="0.18"/>
+              <path d="M12 10v6"/>
+              <path d="M9 13h6"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-2">
+              <span class="text-base sm:text-xl font-extrabold tracking-tight text-deep leading-none">
+                VITA <span class="text-brand">IV THERAPY</span>
+              </span>
+              <span data-i18n="header.badge" class="hidden xl:inline-block px-2 py-0.5 rounded-md bg-brand-light text-brand-darker text-[10px] font-extrabold tracking-wider uppercase border border-brand/20">
+                A DOMICILIO
+              </span>
+            </div>
+            <span data-i18n="header.tagline" class="text-[11px] font-medium tracking-wide text-slate-500 mt-1">
+              Bienestar IV · Colombia y México
+            </span>
+          </div>
+        </a>
+
+        <!-- Navegación Escritorio -->
+        <nav class="hidden lg:flex items-center gap-6" aria-label="Navegación principal">
+          <a href="#inicio" data-i18n="nav.home" class="text-sm font-medium text-slate-600 hover:text-brand transition-colors">Inicio</a>
+          <a href="#terapias" data-i18n="nav.therapies" class="text-sm font-medium text-slate-600 hover:text-brand transition-colors">Terapias</a>
+          <a href="#cobertura" data-i18n="nav.coverage" class="text-sm font-medium text-slate-600 hover:text-brand transition-colors">Cobertura</a>
+          <a href="#nosotros" data-i18n="nav.about" class="text-sm font-medium text-slate-600 hover:text-brand transition-colors">Nosotros</a>
+          <a href="#faq" data-i18n="nav.faq" class="text-sm font-medium text-slate-600 hover:text-brand transition-colors">FAQ</a>
+
+          <!-- Selector de Idioma ES / EN (Escritorio) -->
+          <div class="inline-flex items-center p-1 rounded-full bg-brand-ice border border-slate-200" role="group" aria-label="Language selector / Selector de idioma">
+            <button type="button" data-lang-btn="es" class="lang-toggle-btn px-3 py-1 rounded-full text-xs font-bold bg-brand text-white shadow-sm transition-all">
+              ES
+            </button>
+            <button type="button" data-lang-btn="en" class="lang-toggle-btn px-3 py-1 rounded-full text-xs font-bold text-slate-600 hover:text-deep transition-all">
+              EN
+            </button>
+          </div>
+
+          <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+             data-wa-link
+             target="_blank"
+             rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-brand hover:bg-brand-dark text-white text-sm font-semibold shadow-sm shadow-brand/30 transition-all hover:-translate-y-0.5">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+            </svg>
+            <span data-i18n="nav.whatsapp">WhatsApp</span>
+          </a>
+        </nav>
+
+        <!-- Selector ES / EN + WhatsApp + Botón Menú Móvil -->
+        <div class="flex items-center gap-2 lg:hidden">
+          <div class="inline-flex items-center p-0.5 rounded-full bg-brand-ice border border-slate-200" role="group" aria-label="Language selector">
+            <button type="button" data-lang-btn="es" class="lang-toggle-btn px-2.5 py-1 rounded-full text-[11px] font-bold bg-brand text-white transition-all">
+              ES
+            </button>
+            <button type="button" data-lang-btn="en" class="lang-toggle-btn px-2.5 py-1 rounded-full text-[11px] font-bold text-slate-600 transition-all">
+              EN
+            </button>
+          </div>
+          <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+             data-wa-link
+             target="_blank"
+             rel="noopener noreferrer"
+             class="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-brand text-white text-xs font-semibold shadow-sm">
+            <span data-i18n="nav.whatsapp">WhatsApp</span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="Abrir menú de navegación" aria-expanded="false"
+                  class="p-2 rounded-xl text-deep hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brand">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
         </div>
-        <div class="hero-buttons">
-            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20información%20sobre%20terapias%20intravenosas%20a%20domicilio" class="btn-primary">Reservar Ahora</a>
-            <a href="#terapias" class="btn-secondary">Descubrir nuestras fórmulas</a>
+      </div>
+    </div>
+
+    <!-- Menú Desplegable Móvil -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-xl">
+      <div data-i18n="mobile.banner" class="px-4 py-2 text-xs font-bold uppercase tracking-wider text-brand">
+        Servicio Móvil a Domicilio · Colombia y México
+      </div>
+      <a href="#inicio" data-i18n="nav.home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-deep hover:bg-brand-ice hover:text-brand">Inicio</a>
+      <a href="#terapias" data-i18n="nav.therapies" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-deep hover:bg-brand-ice hover:text-brand">Terapias</a>
+      <a href="#cobertura" data-i18n="nav.coverage" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-deep hover:bg-brand-ice hover:text-brand">Cobertura</a>
+      <a href="#nosotros" data-i18n="nav.about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-deep hover:bg-brand-ice hover:text-brand">Nosotros</a>
+      <a href="#faq" data-i18n="nav.faq" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-deep hover:bg-brand-ice hover:text-brand">FAQ</a>
+      <div class="pt-2">
+        <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+           data-wa-link
+           target="_blank"
+           rel="noopener noreferrer"
+           class="w-full flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-brand text-white font-semibold text-base shadow-md">
+          <span data-i18n="mobile.cta">Contactar por WhatsApp · +52 999 277 6901</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================================================================== -->
+    <!-- 2. SECCIÓN HERO                                                       -->
+    <!-- ===================================================================== -->
+    <section id="inicio" class="relative overflow-hidden bg-gradient-to-b from-brand-ice via-white to-white pt-10 pb-16 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+      <div class="absolute top-0 right-0 -translate-y-12 translate-x-1/4 w-[520px] h-[520px] rounded-full bg-brand/5 blur-3xl pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute bottom-0 left-0 translate-y-1/3 -translate-x-1/4 w-[420px] h-[420px] rounded-full bg-brand/5 blur-3xl pointer-events-none" aria-hidden="true"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          
+          <!-- Columna Principal de Copywriting & Conversión -->
+          <div class="lg:col-span-7 text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-light border border-brand/25 text-brand-darker text-xs sm:text-sm font-semibold mb-6">
+              <span class="w-2 h-2 rounded-full bg-brand animate-pulse"></span>
+              <span data-i18n="hero.pill">Servicio Móvil de Bienestar IV · Colombia y México</span>
+            </div>
+
+            <h1 id="hero-h1" class="text-4xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-deep tracking-tight leading-[1.12] mb-6">
+              Terapia Intravenosa <span class="text-brand block sm:inline">a Domicilio</span> en Colombia y México
+            </h1>
+
+            <p data-i18n="hero.subtitle" class="text-lg sm:text-xl text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 mb-6">
+              Hidratación intravenosa a domicilio, vitaminas IV y recuperación y bienestar en casa, hotel o residencia con atención profesional en Colombia y México.
+            </p>
+
+            <!-- Ciudades destacadas -->
+            <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2.5 px-4 py-3 rounded-2xl bg-white border border-slate-200/90 shadow-sm mb-4">
+              <span data-i18n="hero.cities.co" class="text-sm sm:text-base font-semibold text-deep">
+                🇨🇴 Medellín, Cartagena, Bogotá
+              </span>
+              <span class="text-slate-300 font-bold">·</span>
+              <span data-i18n="hero.cities.mx" class="text-sm sm:text-base font-semibold text-deep">
+                🇲🇽 Mérida, Cancún
+              </span>
+            </div>
+
+            <!-- Nota de respuesta inmediata -->
+            <p class="flex items-center justify-center lg:justify-start gap-2 text-sm font-medium text-brand-darker mb-8">
+              <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-whatsapp/15 text-whatsapp-dark">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                </svg>
+              </span>
+              <span data-i18n="hero.instant">Respuesta inmediata por WhatsApp</span>
+            </p>
+
+            <!-- Botones de Acción (Conversión Directa) -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-4 mb-9">
+              <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+                 data-wa-link
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-brand hover:bg-brand-dark text-white font-bold text-base sm:text-lg shadow-lg shadow-brand/30 transition-all hover:-translate-y-0.5">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+                </svg>
+                <span data-i18n="hero.btn.book">Reservar Ahora</span>
+              </a>
+
+              <a href="#terapias"
+                 class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl bg-white hover:bg-brand-ice text-deep font-semibold text-base border border-slate-200 hover:border-brand/40 shadow-sm transition-all">
+                <span data-i18n="hero.btn.formulas">Descubrir nuestras fórmulas</span>
+                <svg class="w-4 h-4 text-brand" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </a>
+            </div>
+
+            <!-- 3 Indicadores de confianza -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-2xl mx-auto lg:mx-0">
+              <div class="flex items-center justify-center lg:justify-start gap-2 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/80 text-xs font-semibold text-deep">
+                <span class="w-2 h-2 rounded-full bg-brand shrink-0"></span>
+                <span data-i18n="hero.trust.1">Casa, Hotel u Oficina</span>
+              </div>
+              <div class="flex items-center justify-center lg:justify-start gap-2 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/80 text-xs font-semibold text-deep">
+                <span class="w-2 h-2 rounded-full bg-brand shrink-0"></span>
+                <span data-i18n="hero.trust.2">Personal Certificado</span>
+              </div>
+              <div class="flex items-center justify-center lg:justify-start gap-2 px-3.5 py-2.5 rounded-xl bg-white border border-slate-200/80 text-xs font-semibold text-deep">
+                <span class="w-2 h-2 rounded-full bg-brand shrink-0"></span>
+                <span data-i18n="hero.trust.3">Material Estéril Desechable</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Columna Visual (Tarjeta de Servicio a Domicilio) -->
+          <div class="lg:col-span-5">
+            <div class="relative bg-white rounded-3xl border border-slate-200/80 shadow-clinical p-6 sm:p-8">
+              <div class="flex items-center justify-between pb-5 border-b border-slate-100">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-2xl bg-brand-light flex items-center justify-center text-brand">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <p data-i18n="card.eyebrow" class="text-xs font-bold uppercase tracking-wider text-brand">Bienestar IV Móvil</p>
+                    <p data-i18n="card.title" class="text-base font-bold text-deep">Atención en tu Ubicación</p>
+                  </div>
+                </div>
+                <span data-i18n="card.badge" class="px-3 py-1 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold border border-emerald-200/70">
+                  A Domicilio
+                </span>
+              </div>
+
+              <div class="my-6 space-y-4">
+                <div class="flex items-start gap-3.5 p-4 rounded-2xl bg-deep text-white">
+                  <div class="w-9 h-9 rounded-xl bg-brand text-white flex items-center justify-center font-bold text-xs shrink-0">
+                    IV
+                  </div>
+                  <div>
+                    <h2 data-i18n="card.p1.title" class="text-sm font-bold text-white">Comodidad y Privacidad a Domicilio</h2>
+                    <p data-i18n="card.p1.desc" class="text-xs text-slate-300 mt-0.5 leading-relaxed">
+                      Llevamos insumos estériles y soluciones de bienestar directamente a tu residencia, hotel, villa o espacio privado en Colombia y México.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-brand-ice border border-brand/15">
+                  <div class="w-9 h-9 rounded-xl bg-white text-brand flex items-center justify-center font-bold text-xs shadow-sm shrink-0">
+                    100%
+                  </div>
+                  <div>
+                    <h2 data-i18n="card.p2.title" class="text-sm font-bold text-deep">Hidratación y Nutrición Directa</h2>
+                    <p data-i18n="card.p2.desc" class="text-xs text-slate-600 mt-0.5 leading-relaxed">
+                      Reposición eficiente de líquidos, electrolitos, vitaminas y antioxidantes para apoyar tu vitalidad diaria.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-brand-ice border border-brand/15">
+                  <div class="w-9 h-9 rounded-xl bg-white text-brand flex items-center justify-center shadow-sm shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <h2 data-i18n="card.p3.title" class="text-sm font-bold text-deep">Orientación Profesional Previa</h2>
+                    <p data-i18n="card.p3.desc" class="text-xs text-slate-600 mt-0.5 leading-relaxed">
+                      Revisamos antecedentes, alergias y objetivos de bienestar antes de cada sesión electiva de 45–60 minutos.
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="pt-4 border-t border-slate-100 flex items-center justify-between text-xs text-slate-500">
+                <span><span data-i18n="card.wa_label">WhatsApp directo</span>: <strong class="text-deep">+52 999 277 6901</strong></span>
+                <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+                   data-wa-link
+                   target="_blank" rel="noopener noreferrer"
+                   class="font-bold text-brand hover:text-brand-dark underline underline-offset-2">
+                  <span data-i18n="card.book_link">Agendar visita →</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
         </div>
-        <div class="locations">
-            🇨🇴 Medellín · Cartagena · Bogotá <span>|</span> 🇲🇽 Mérida · Cancún
-        </div>
+      </div>
     </section>
 
-    <section class="how" id="como-funciona">
-        <div class="section-head">
-            <h2>Cómo funciona</h2>
-            <p class="section-lead">Sencillo, seguro y diseñado para tu comodidad</p>
+    <!-- ===================================================================== -->
+    <!-- 3. COMPONENTES PRINCIPALES                                            -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-20 bg-white border-y border-slate-100">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <span data-i18n="comp.eyebrow" class="inline-block px-3.5 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold uppercase tracking-wider mb-3">
+            Micronutrientes & Biodisponibilidad IV
+          </span>
+          <h2 data-i18n="comp.title" class="text-3xl sm:text-4xl font-extrabold text-deep tracking-tight mb-4">
+            Nutrición de alto nivel
+          </h2>
+          <p data-i18n="comp.desc" class="text-base sm:text-lg text-slate-600 leading-relaxed">
+            Entre nuestros componentes más solicitados destacan NAD+, Glutatión, Megadosis de Vitamina C, L-Carnitina, Magnesio, Zinc y otros nutrientes esenciales presentes en nuestras terapias IV.
+          </p>
         </div>
-        <div class="steps">
-            <div class="step">
-                <div class="step-num">1</div>
-                <h3>Escríbenos</h3>
-                <p>Cuéntanos dónde estás y qué necesitas. Disponibles por WhatsApp para atenderte el mismo día según cobertura.</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-6xl mx-auto">
+          
+          <div class="group p-5 rounded-2xl bg-brand-ice border border-brand/15 hover:border-brand hover:bg-white hover:shadow-md transition-all">
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-10 h-10 rounded-xl bg-brand text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">NAD+</span>
+              <h3 data-i18n="comp.1.name" class="font-bold text-deep text-sm sm:text-base">NAD+</h3>
             </div>
-            <div class="step">
-                <div class="step-num">2</div>
-                <h3>Valoración previa</h3>
-                <p>Un profesional valora tu caso y te orienta sobre la fórmula más adecuada para ti sin compromiso.</p>
+            <p data-i18n="comp.1.desc" class="text-xs text-slate-600 leading-relaxed">
+              Coenzima esencial vinculada a la energía celular, vitalidad cognitiva y bienestar integral.
+            </p>
+          </div>
+
+          <div class="group p-5 rounded-2xl bg-brand-ice border border-brand/15 hover:border-brand hover:bg-white hover:shadow-md transition-all">
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-10 h-10 rounded-xl bg-brand text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">GSH</span>
+              <h3 data-i18n="comp.2.name" class="font-bold text-deep text-sm sm:text-base">Glutatión</h3>
             </div>
-            <div class="step">
-                <div class="step-num">3</div>
-                <h3>Coordinamos tu cita</h3>
-                <p>Confirmamos hora, ubicación y detalles. Toda la información clara antes de comenzar.</p>
+            <p data-i18n="comp.2.desc" class="text-xs text-slate-600 leading-relaxed">
+              Antioxidante clave que apoya el equilibrio celular, la vitalidad general y la luminosidad de la piel.
+            </p>
+          </div>
+
+          <div class="group p-5 rounded-2xl bg-brand-ice border border-brand/15 hover:border-brand hover:bg-white hover:shadow-md transition-all">
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-10 h-10 rounded-xl bg-brand text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">VIT C</span>
+              <h3 data-i18n="comp.3.name" class="font-bold text-deep text-sm sm:text-base">Megadosis de Vitamina C</h3>
             </div>
-            <div class="step">
-                <div class="step-num">4</div>
-                <h3>Nos desplazamos a ti</h3>
-                <p>
+            <p data-i18n="comp.3.desc" class="text-xs text-slate-600 leading-relaxed">
+              Soporte antioxidante e inmunológico de alta disponibilidad que acompaña la síntesis natural de colágeno.
+            </p>
+          </div>
+
+          <div class="group p-5 rounded-2xl bg-brand-ice border border-brand/15 hover:border-brand hover:bg-white hover:shadow-md transition-all">
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-10 h-10 rounded-xl bg-brand text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">L-CAR</span>
+              <h3 data-i18n="comp.4.name" class="font-bold text-deep text-sm sm:text-base">L-Carnitina</h3>
+            </div>
+            <p data-i18n="comp.4.desc" class="text-xs text-slate-600 leading-relaxed">
+              Aminoácido que participa en el metabolismo energético, el rendimiento físico y la recuperación activa.
+            </p>
+          </div>
+
+          <div class="group p-5 rounded-2xl bg-brand-ice border border-brand/15 hover:border-brand hover:bg-white hover:shadow-md transition-all">
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-10 h-10 rounded-xl bg-brand text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">Mg</span>
+              <h3 data-i18n="comp.5.name" class="font-bold text-deep text-sm sm:text-base">Magnesio</h3>
+            </div>
+            <p data-i18n="comp.5.desc" class="text-xs text-slate-600 leading-relaxed">
+              Mineral fundamental para la relajación muscular, el descanso reparador y el equilibrio diario.
+            </p>
+          </div>
+
+          <div class="group p-5 rounded-2xl bg-brand-ice border border-brand/15 hover:border-brand hover:bg-white hover:shadow-md transition-all">
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-10 h-10 rounded-xl bg-brand text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">Zn</span>
+              <h3 data-i18n="comp.6.name" class="font-bold text-deep text-sm sm:text-base">Zinc</h3>
+            </div>
+            <p data-i18n="comp.6.desc" class="text-xs text-slate-600 leading-relaxed">
+              Oligoelemento esencial para el respaldo de las defensas naturales y el bienestar general.
+            </p>
+          </div>
+
+          <div class="group p-5 rounded-2xl bg-brand-ice border border-brand/15 hover:border-brand hover:bg-white hover:shadow-md transition-all">
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-10 h-10 rounded-xl bg-deep text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">VIT B</span>
+              <h3 data-i18n="comp.7.name" class="font-bold text-deep text-sm sm:text-base">Complejo B</h3>
+            </div>
+            <p data-i18n="comp.7.desc" class="text-xs text-slate-600 leading-relaxed">
+              Vitaminas B1, B2, B3, B5, B6 y B12 que contribuyen al metabolismo energético y al bienestar diario.
+            </p>
+          </div>
+
+          <div class="group p-5 rounded-2xl bg-brand-ice border border-brand/15 hover:border-brand hover:bg-white hover:shadow-md transition-all">
+            <div class="flex items-center gap-3 mb-2.5">
+              <span class="w-10 h-10 rounded-xl bg-deep text-white font-extrabold text-xs flex items-center justify-center shrink-0 shadow-sm">IV+</span>
+              <h3 data-i18n="comp.8.name" class="font-bold text-deep text-sm sm:text-base">Electrolitos Balanceados</h3>
+            </div>
+            <p data-i18n="comp.8.desc" class="text-xs text-slate-600 leading-relaxed">
+              Soluciones estériles balanceadas para rehidratación intravenosa rápida y equilibrio de líquidos.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 4. NUESTRAS TERAPIAS — 12 TARJETAS + FILTROS + BUSCADOR + NOTA FINAL   -->
+    <!-- ===================================================================== -->
+    <section id="terapias" class="py-16 sm:py-24 bg-brand-ice">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mx-auto text-center mb-10">
+          <span data-i18n="therapies.eyebrow" class="inline-block px-3.5 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold uppercase tracking-wider mb-3">
+            Portafolio de Bienestar IV · Colombia y México
+          </span>
+          <h2 data-i18n="therapies.title" class="text-3xl sm:text-4xl font-extrabold text-deep tracking-tight mb-4">
+            Nuestras Terapias Intravenosas a Domicilio
+          </h2>
+          <p data-i18n="therapies.desc" class="text-base sm:text-lg text-slate-600 leading-relaxed">
+            Llevamos cada fórmula directamente a tu domicilio, hotel, residencia u oficina en Medellín, Cartagena, Bogotá, Mérida y Cancún. Elige tu objetivo o busca una fórmula para consultarla por WhatsApp.
+          </p>
+        </div>
+
+        <!-- Barra de filtros rápidos + Buscador en tiempo real -->
+        <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 mb-10 bg-white p-4 rounded-2xl border border-slate-200/80 shadow-sm">
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filtrar terapias por objetivo">
+            <button type="button" data-filter="all" data-i18n="filter.all" class="therapy-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand text-white shadow-sm transition-all">
+              Todas (12)
+            </button>
+            <button type="button" data-filter="hidratacion" data-i18n="filter.hydration" class="therapy-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-ice text-slate-700 hover:text-brand border border-slate-200/80 transition-all">
+              Hidratación y Recuperación
+            </button>
+            <button type="button" data-filter="celular" data-i18n="filter.cellular" class="therapy-filter-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-brand-ice text-slate-700 hover:text-brand border border-slate-200/80 transition-all">
+              Celular, Energía y Belleza
+            </button>
+          </div>
+
+          <div class="relative w-full lg:w-80">
+            <label for="therapy-search" data-i18n="search.label" class="sr-only">Buscar terapia o nutriente</label>
+            <svg class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M17 11a6 6 0 11-12 0 6 6 0 0112 0z"/>
+            </svg>
+            <input id="therapy-search" data-i18n-placeholder="search.placeholder" type="search" placeholder="Buscar fórmula, NAD+, resaca, vitamina C..."
+                   class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-brand-ice border border-slate-200 text-sm text-deep placeholder:text-slate-400 focus:outline-none focus:border-brand focus:bg-white transition-colors" />
+          </div>
+        </div>
+
+        <!-- Mensaje si no hay resultados -->
+        <div id="no-therapies-msg" class="hidden text-center py-12 px-4 bg-white rounded-3xl border border-slate-200 mb-8">
+          <p data-i18n="noresults.title" class="text-base font-bold text-deep mb-2">No encontramos una tarjeta con ese término exacto</p>
+          <p data-i18n="noresults.desc" class="text-sm text-slate-600 mb-5">Contamos con más de 30 fórmulas disponibles y configuraciones personalizadas a domicilio.</p>
+          <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+             data-wa-link
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-brand text-white text-sm font-semibold">
+            <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+          </a>
+        </div>
+
+        <!-- Grid de las 12 Tarjetas Exactas -->
+        <div id="therapies-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- 1. VITA Hydration Therapy -->
+          <article data-category="hidratacion" data-keywords="hidratacion electrolitos calor cansancio fatiga suero hydration electrolytes heat travel" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t1.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Hidratación Esencial</span>
+                <span class="text-xs font-semibold text-slate-400">01</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Hydration Therapy</h3>
+              <p data-i18n="t1.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Hidratación intravenosa equilibrada para reponer líquidos y electrolitos tras exposición al calor, jornadas exigentes o actividad cotidiana.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t1.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Solución Isotónica</span>
+                <span data-i18n="t1.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Electrolitos</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Hydration%20Therapy%20a%20domicilio"
+               data-wa-therapy="VITA Hydration Therapy"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 2. VITA Hangover Recovery -->
+          <article data-category="hidratacion" data-keywords="resaca cruda hangover descanso hidratacion electrolitos recovery" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t2.tag" class="px-3 py-1 rounded-full bg-amber-50 text-amber-800 text-xs font-bold border border-amber-200/70">Alta Demanda</span>
+                <span class="text-xs font-semibold text-slate-400">02</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Hangover Recovery</h3>
+              <p data-i18n="t2.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Hidratación profunda y reposición de vitaminas y electrolitos después de eventos sociales o noches largas, para recuperar vitalidad y confort en tu domicilio u hotel.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t2.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Electrolitos</span>
+                <span data-i18n="t2.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Complejo B</span>
+                <span data-i18n="t2.b3" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Apoyo al Bienestar</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Hangover%20Recovery%20a%20domicilio"
+               data-wa-therapy="VITA Hangover Recovery"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 3. VITA Stomach Flu Recovery -->
+          <article data-category="hidratacion" data-keywords="estomago digestivo confort descanso hidratacion electrolitos stomach flu" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t3.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Confort Digestivo</span>
+                <span class="text-xs font-semibold text-slate-400">03</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Stomach Flu Recovery</h3>
+              <p data-i18n="t3.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Hidratación profunda y reposición de líquidos, vitaminas y electrolitos para acompañar el descanso y el confort tras episodios leves de deshidratación o malestar estomacal.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t3.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Hidratación IV</span>
+                <span data-i18n="t3.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Minerales</span>
+                <span data-i18n="t3.b3" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Vitaminas</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Stomach%20Flu%20Recovery%20a%20domicilio"
+               data-wa-therapy="VITA Stomach Flu Recovery"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 4. VITA Hydration Elite -->
+          <article data-category="hidratacion" data-keywords="hidratacion elite vitamina c magnesio zinc electrolitos" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t4.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Hidratación Plus</span>
+                <span class="text-xs font-semibold text-slate-400">04</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Hydration Elite</h3>
+              <p data-i18n="t4.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Fórmula avanzada con electrolitos, antioxidantes y minerales esenciales para apoyar una recuperación física y mental integral.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t4.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Electrolitos</span>
+                <span data-i18n="t4.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Vitamina C</span>
+                <span data-i18n="t4.b3" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Magnesio & Zinc</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Hydration%20Elite%20a%20domicilio"
+               data-wa-therapy="VITA Hydration Elite"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 5. VITA Myers Complete -->
+          <article data-category="celular" data-keywords="myers coctel energia vitalidad complejo b vitamina c magnesio" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t5.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Bienestar Total</span>
+                <span class="text-xs font-semibold text-slate-400">05</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Myers Complete</h3>
+              <p data-i18n="t5.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Nuestra versión completa del clásico cóctel Myers para acompañar niveles óptimos de energía, vitalidad y equilibrio diario.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t5.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Complejo B</span>
+                <span data-i18n="t5.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Vitamina C</span>
+                <span data-i18n="t5.b3" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Magnesio</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Myers%20Complete%20a%20domicilio"
+               data-wa-therapy="VITA Myers Complete"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 6. VITA Immune Shield -->
+          <article data-category="celular" data-keywords="inmunidad defensas megadosis vitamina c zinc glutation immune shield" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t6.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Respaldo Inmunológico</span>
+                <span class="text-xs font-semibold text-slate-400">06</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Immune Shield</h3>
+              <p data-i18n="t6.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Combinación antioxidante de alto nivel ideal para acompañar tus defensas naturales antes o después de viajes y cambios de clima.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t6.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Megadosis Vitamina C</span>
+                <span data-i18n="t6.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Zinc</span>
+                <span data-i18n="t6.b3" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Glutatión</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Immune%20Shield%20a%20domicilio"
+               data-wa-therapy="VITA Immune Shield"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 7. VITA Performance Max -->
+          <article data-category="celular" data-keywords="deporte rendimiento l-carnitina aminoacidos musculo energia performance" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t7.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Rendimiento & Deporte</span>
+                <span class="text-xs font-semibold text-slate-400">07</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Performance Max</h3>
+              <p data-i18n="t7.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Pensada para deportistas y personas con rutinas activas: acompaña el metabolismo energético y la recuperación tras el esfuerzo físico.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t7.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">L-Carnitina</span>
+                <span data-i18n="t7.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Aminoácidos</span>
+                <span data-i18n="t7.b3" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Magnesio</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Performance%20Max%20a%20domicilio"
+               data-wa-therapy="VITA Performance Max"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 8. VITA NAD+ Cell Renew -->
+          <article data-category="celular" data-keywords="nad+ nad vitalidad enfoque mental celular energia cell renew" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t8.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Vitalidad Celular</span>
+                <span class="text-xs font-semibold text-slate-400">08</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA NAD+ Cell Renew</h3>
+              <p data-i18n="t8.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Infusión intravenosa de vanguardia enfocada en claridad mental, energía sostenida y bienestar celular integral en tu hogar u oficina.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t8.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Coenzima NAD+</span>
+                <span data-i18n="t8.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Hidratación IV</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20NAD%2B%20Cell%20Renew%20a%20domicilio"
+               data-wa-therapy="VITA NAD+ Cell Renew"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 9. VITA Glutathione Radiance -->
+          <article data-category="celular" data-keywords="glutation antioxidante bienestar piel luminosidad glutathione radiance" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t9.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Antioxidante & Luminosidad</span>
+                <span class="text-xs font-semibold text-slate-400">09</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Glutathione Radiance</h3>
+              <p data-i18n="t9.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Aporte concentrado de glutatión para apoyar la protección antioxidante, el equilibrio interno y la vitalidad de tu organismo.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t9.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Glutatión</span>
+                <span data-i18n="t9.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Vitamina C</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Glutathione%20Radiance%20a%20domicilio"
+               data-wa-therapy="VITA Glutathione Radiance"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 10. VITA Beauty Glow -->
+          <article data-category="celular" data-keywords="belleza piel cabello unas biotina colageno glutation vitamina c beauty glow" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t10.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Piel, Cabello & Uñas</span>
+                <span class="text-xs font-semibold text-slate-400">10</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Beauty Glow</h3>
+              <p data-i18n="t10.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Nutrición intravenosa orientada al cuidado estético desde el interior, aportando hidratación y micronutrientes para piel, cabello y uñas.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t10.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Glutatión</span>
+                <span data-i18n="t10.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Vitamina C</span>
+                <span data-i18n="t10.b3" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Biotina & Complejo B</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Beauty%20Glow%20a%20domicilio"
+               data-wa-therapy="VITA Beauty Glow"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 11. VITA Jet Lag Reset -->
+          <article data-category="hidratacion" data-keywords="jet lag viaje vuelo hotel turista descanso bogota cancun flight" class="therapy-card flex flex-col justify-between bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-7 shadow-sm hover:shadow-card-hover hover:border-brand/40 transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t11.tag" class="px-3 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold">Viajeros & Hoteles</span>
+                <span class="text-xs font-semibold text-slate-400">11</span>
+              </div>
+              <h3 class="text-xl font-bold text-deep mb-2.5">VITA Jet Lag Reset</h3>
+              <p data-i18n="t11.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Ideal tras vuelos largos o cambios de horario y altitud: rehidrata profundamente y acompaña tu descanso y vitalidad en tu hotel o residencia.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t11.b1" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Hidratación IV</span>
+                <span data-i18n="t11.b2" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Complejo B</span>
+                <span data-i18n="t11.b3" class="px-2.5 py-1 rounded-lg bg-brand-ice text-deep text-xs font-medium border border-slate-200/70">Magnesio</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20la%20terapia%20VITA%20Jet%20Lag%20Reset%20a%20domicilio"
+               data-wa-therapy="VITA Jet Lag Reset"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-ice hover:bg-brand text-brand-darker hover:text-white font-semibold text-sm border border-brand/25 transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <!-- 12. VITA Custom Blend (consulta) -->
+          <article data-category="celular" data-keywords="personalizada custom consulta a medida valoracion tailored blend" class="therapy-card flex flex-col justify-between bg-gradient-to-br from-white to-brand-light/40 rounded-3xl border-2 border-brand/35 p-6 sm:p-7 shadow-sm hover:shadow-card-hover transition-all">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span data-i18n="t12.tag" class="px-3 py-1 rounded-full bg-brand text-white text-xs font-bold">Fórmula a Medida</span>
+                <span class="text-xs font-semibold text-brand">12</span>
+              </div>
+              <h3 data-i18n="t12.title" class="text-xl font-bold text-deep mb-2.5">VITA Custom Blend (consulta)</h3>
+              <p data-i18n="t12.desc" class="text-sm text-slate-600 leading-relaxed mb-4">
+                Combinación intravenosa personalizada tras orientación y valoración profesional previa, ajustada a tus objetivos de hidratación y bienestar.
+              </p>
+              <div class="flex flex-wrap gap-1.5 mb-6">
+                <span data-i18n="t12.b1" class="px-2.5 py-1 rounded-lg bg-white text-brand-darker text-xs font-medium border border-brand/25">Valoración Previa</span>
+                <span data-i18n="t12.b2" class="px-2.5 py-1 rounded-lg bg-white text-brand-darker text-xs font-medium border border-brand/25">Nutrientes a Elección</span>
+              </div>
+            </div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20VITA%20Custom%20Blend%20(consulta%20personalizada%20a%20domicilio)"
+               data-wa-therapy="VITA Custom Blend"
+               target="_blank" rel="noopener noreferrer"
+               class="w-full inline-flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand hover:bg-brand-dark text-white font-semibold text-sm shadow-sm transition-colors">
+              <span data-i18n="therapy.cta">Consultar por WhatsApp</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+        </div>
+
+        <!-- Nota final destacada debajo de las 12 tarjetas -->
+        <div class="mt-12 rounded-3xl bg-white border border-brand/25 p-6 sm:p-8 shadow-clinical flex flex-col md:flex-row items-center justify-between gap-6">
+          <div class="flex items-center gap-4 text-center md:text-left flex-col sm:flex-row">
+            <div class="w-14 h-14 rounded-2xl bg-brand-light text-brand flex items-center justify-center font-extrabold text-xl shrink-0">
+              +30
+            </div>
+            <div>
+              <p data-i18n="more30.title" class="text-lg sm:text-xl font-bold text-deep">
+                Más de 30 fórmulas disponibles. Consúltalas por WhatsApp.
+              </p>
+              <p data-i18n="more30.desc" class="text-sm text-slate-600 mt-1">
+                Te asesoramos sin compromiso y llevamos la terapia seleccionada directamente a tu ubicación.
+              </p>
+            </div>
+          </div>
+          <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+             data-wa-link
+             target="_blank" rel="noopener noreferrer"
+             class="w-full md:w-auto shrink-0 inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-brand hover:bg-brand-dark text-white font-bold text-sm sm:text-base shadow-md shadow-brand/20 transition-all">
+            <span data-i18n="more30.cta">Consultar catálogo completo</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 5. COBERTURA POR PAÍS Y CIUDAD (COLOMBIA Y MÉXICO)                    -->
+    <!-- ===================================================================== -->
+    <section id="cobertura" class="py-16 sm:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mx-auto text-center mb-10">
+          <span data-i18n="cov.eyebrow" class="inline-block px-3.5 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold uppercase tracking-wider mb-3">
+            Cobertura Internacional a Domicilio
+          </span>
+          <h2 data-i18n="cov.title" class="text-3xl sm:text-4xl font-extrabold text-deep tracking-tight mb-4">
+            Cobertura en Colombia y México
+          </h2>
+          <p data-i18n="cov.desc" class="text-base sm:text-lg text-slate-600 leading-relaxed">
+            Brindamos atención móvil de hidratación y bienestar intravenoso directamente en tu domicilio, hotel, residencia u oficina en las principales ciudades y zonas turísticas de Colombia y México.
+          </p>
+        </div>
+
+        <!-- Banner de servicio móvil en residencia, hotel y oficina -->
+        <div class="max-w-5xl mx-auto mb-10 rounded-2xl bg-deep text-white p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-md">
+          <div class="flex items-center gap-3.5 text-center sm:text-left flex-col sm:flex-row">
+            <div class="w-11 h-11 rounded-xl bg-brand/20 border border-brand/40 text-brand flex items-center justify-center shrink-0">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </div>
+            <div>
+              <p data-i18n="cov.banner.title" class="text-sm sm:text-base font-bold text-white">Atención personalizada en casa, hotel, villa o residencia</p>
+              <p data-i18n="cov.banner.desc" class="text-xs sm:text-sm text-slate-300 mt-0.5">Coordinamos la visita de nuestro personal certificado con discreción y puntualidad.</p>
+            </div>
+          </div>
+          <span data-i18n="cov.banner.badge" class="px-3.5 py-1.5 rounded-full bg-brand text-white text-xs font-bold uppercase tracking-wider shrink-0">
+            Colombia & México
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          
+          <!-- Tarjeta COLOMBIA -->
+          <div class="rounded-3xl bg-brand-ice border border-slate-200/90 p-7 sm:p-9 hover:border-brand/40 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3.5 mb-6 pb-5 border-b border-slate-200/80">
+                <span class="text-3xl" role="img" aria-label="Colombia flag">🇨🇴</span>
+                <div>
+                  <h3 data-i18n="cov.co.title" class="text-2xl font-extrabold text-deep tracking-tight">COLOMBIA</h3>
+                  <p data-i18n="cov.co.sub" class="text-xs font-semibold uppercase tracking-wider text-brand">Terapia IV a domicilio en ciudades principales</p>
+                </div>
+              </div>
+              <ul class="space-y-4">
+                <li class="flex items-start justify-between gap-3 p-3.5 rounded-2xl bg-white border border-slate-200/70">
+                  <div class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-brand-light text-brand flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <span data-i18n="cov.co.1.name" class="font-bold text-deep text-base block">Medellín y alrededores</span>
+                      <span data-i18n="cov.co.1.zones" class="text-xs text-slate-500">El Poblado, Laureles, Envigado y área metropolitana.</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20consultar%20disponibilidad%20de%20terapia%20intravenosa%20a%20domicilio%20en%20Medell%C3%ADn%2C%20Colombia"
+                     data-wa-city="Medellín, Colombia"
+                     target="_blank" rel="noopener noreferrer"
+                     class="text-xs font-bold text-brand hover:text-brand-dark shrink-0 mt-1">
+                    <span data-i18n="cov.ask">Consultar →</span>
+                  </a>
+                </li>
+
+                <li class="flex items-start justify-between gap-3 p-3.5 rounded-2xl bg-white border border-slate-200/70">
+                  <div class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-brand-light text-brand flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <span data-i18n="cov.co.2.name" class="font-bold text-deep text-base block">Cartagena y zona</span>
+                      <span data-i18n="cov.co.2.zones" class="text-xs text-slate-500">Bocagrande, Centro Histórico, Zona Norte y sector hotelero.</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20consultar%20disponibilidad%20de%20terapia%20intravenosa%20a%20domicilio%20en%20Cartagena%2C%20Colombia"
+                     data-wa-city="Cartagena, Colombia"
+                     target="_blank" rel="noopener noreferrer"
+                     class="text-xs font-bold text-brand hover:text-brand-dark shrink-0 mt-1">
+                    <span data-i18n="cov.ask">Consultar →</span>
+                  </a>
+                </li>
+
+                <li class="flex items-start justify-between gap-3 p-3.5 rounded-2xl bg-white border border-slate-200/70">
+                  <div class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-brand-light text-brand flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <span data-i18n="cov.co.3.name" class="font-bold text-deep text-base block">Bogotá D.C.</span>
+                      <span data-i18n="cov.co.3.zones" class="text-xs text-slate-500">Usaquén, Chapinero, Chicó, Zona T y norte de la ciudad.</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20consultar%20disponibilidad%20de%20terapia%20intravenosa%20a%20domicilio%20en%20Bogot%C3%A1%2C%20Colombia"
+                     data-wa-city="Bogotá, Colombia"
+                     target="_blank" rel="noopener noreferrer"
+                     class="text-xs font-bold text-brand hover:text-brand-dark shrink-0 mt-1">
+                    <span data-i18n="cov.ask">Consultar →</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Tarjeta MÉXICO -->
+          <div class="rounded-3xl bg-brand-ice border border-slate-200/90 p-7 sm:p-9 hover:border-brand/40 transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3.5 mb-6 pb-5 border-b border-slate-200/80">
+                <span class="text-3xl" role="img" aria-label="Mexico flag">🇲🇽</span>
+                <div>
+                  <h3 data-i18n="cov.mx.title" class="text-2xl font-extrabold text-deep tracking-tight">MÉXICO</h3>
+                  <p data-i18n="cov.mx.sub" class="text-xs font-semibold uppercase tracking-wider text-brand">Yucatán y Quintana Roo a domicilio</p>
+                </div>
+              </div>
+              <ul class="space-y-4">
+                <li class="flex items-start justify-between gap-3 p-3.5 rounded-2xl bg-white border border-slate-200/70">
+                  <div class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-brand-light text-brand flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <span data-i18n="cov.mx.1.name" class="font-bold text-deep text-base block">Mérida y zona metropolitana</span>
+                      <span data-i18n="cov.mx.1.zones" class="text-xs text-slate-500">Zona Norte, Altabrisa, Centro, Montebello y Yucatán.</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20consultar%20disponibilidad%20de%20terapia%20intravenosa%20a%20domicilio%20en%20M%C3%A9rida%2C%20Yucat%C3%A1n"
+                     data-wa-city="Mérida, México"
+                     target="_blank" rel="noopener noreferrer"
+                     class="text-xs font-bold text-brand hover:text-brand-dark shrink-0 mt-1">
+                    <span data-i18n="cov.ask">Consultar →</span>
+                  </a>
+                </li>
+
+                <li class="flex items-start justify-between gap-3 p-3.5 rounded-2xl bg-white border border-slate-200/70">
+                  <div class="flex items-start gap-3">
+                    <span class="w-6 h-6 rounded-full bg-brand-light text-brand flex items-center justify-center shrink-0 mt-0.5">
+                      <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                      </svg>
+                    </span>
+                    <div>
+                      <span data-i18n="cov.mx.2.name" class="font-bold text-deep text-base block">Cancún, Riviera Maya</span>
+                      <span data-i18n="cov.mx.2.zones" class="text-xs text-slate-500">Zona Hotelera, Puerto Cancún, Playa del Carmen y Quintana Roo.</span>
+                    </div>
+                  </div>
+                  <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20consultar%20disponibilidad%20de%20terapia%20intravenosa%20a%20domicilio%20en%20Canc%C3%BAn%20/%20Riviera%20Maya%2C%20M%C3%A9xico"
+                     data-wa-city="Cancún / Riviera Maya, México"
+                     target="_blank" rel="noopener noreferrer"
+                     class="text-xs font-bold text-brand hover:text-brand-dark shrink-0 mt-1">
+                    <span data-i18n="cov.ask">Consultar →</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div data-i18n="cov.mx.note" class="mt-6 p-4 rounded-2xl bg-white border border-brand/20 text-xs text-slate-600 leading-relaxed">
+              <strong class="text-deep">Atención en Residencias, Hoteles y Espacios Privados:</strong> Coordinamos directamente contigo para atenderte en la comodidad y privacidad de tu ubicación en Colombia y México.
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Botón principal CTA Cobertura -->
+        <div class="mt-10 text-center">
+          <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+             data-wa-link
+             target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-brand hover:bg-brand-dark text-white font-bold text-base shadow-lg shadow-brand/25 transition-all hover:-translate-y-0.5">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+            </svg>
+            <span data-i18n="cov.btn">Consulta disponibilidad en tu ubicación</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 6. NUESTRO COMPROMISO (NOSOTROS) — 3 PASOS + 6 PILARES EXACTOS        -->
+    <!-- ===================================================================== -->
+    <section id="nosotros" class="py-16 sm:py-24 bg-brand-ice border-t border-slate-200/70">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <span data-i18n="how.eyebrow" class="inline-block px-3.5 py-1 rounded-full bg-white text-brand-darker text-xs font-bold uppercase tracking-wider border border-brand/20 mb-3">
+            Proceso Simple y Personalizado
+          </span>
+          <h2 data-i18n="how.title" class="text-3xl sm:text-4xl font-extrabold text-deep tracking-tight mb-4">
+            ¿Cómo funciona tu terapia a domicilio?
+          </h2>
+          <p data-i18n="how.desc" class="text-base sm:text-lg text-slate-600 leading-relaxed">
+            Nuestro protocolo móvil está diseñado para llegar hasta tu ubicación en Colombia o México con puntualidad, higiene y atención dedicada.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-5xl mx-auto mb-20">
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-brand text-white font-extrabold text-sm mb-4">1</span>
+            <h3 data-i18n="how.1.title" class="text-lg font-bold text-deep mb-2">Escribes por WhatsApp</h3>
+            <p data-i18n="how.1.desc" class="text-sm text-slate-600 leading-relaxed">
+              Nos indicas tu país, ciudad, ubicación (casa, hotel, residencia u oficina) y la fórmula de bienestar que deseas consultar.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-brand text-white font-extrabold text-sm mb-4">2</span>
+            <h3 data-i18n="how.2.title" class="text-lg font-bold text-deep mb-2">Orientación y Coordinación</h3>
+            <p data-i18n="how.2.desc" class="text-sm text-slate-600 leading-relaxed">
+              Realizamos una orientación y valoración profesional previa de antecedentes y coordinamos la visita de personal certificado.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-brand text-white font-extrabold text-sm mb-4">3</span>
+            <h3 data-i18n="how.3.title" class="text-lg font-bold text-deep mb-2">Sesión Cómoda y Segura</h3>
+            <p data-i18n="how.3.desc" class="text-sm text-slate-600 leading-relaxed">
+              Recibes tu hidratación o nutrición intravenosa con material estéril desechable en 45–60 minutos en tu propio espacio.
+            </p>
+          </div>
+        </div>
+
+        <!-- Título Nuestro Compromiso -->
+        <div class="max-w-3xl mx-auto text-center mb-12">
+          <span data-i18n="comm.eyebrow" class="inline-block px-3.5 py-1 rounded-full bg-white text-brand-darker text-xs font-bold uppercase tracking-wider border border-brand/20 mb-3">
+            Estándares de Seguridad y Ética a Domicilio
+          </span>
+          <h2 data-i18n="comm.title" class="text-3xl sm:text-4xl font-extrabold text-deep tracking-tight mb-4">
+            Nuestro Compromiso
+          </h2>
+          <p data-i18n="comm.desc" class="text-base sm:text-lg text-slate-600 leading-relaxed">
+            Respaldamos cada atención a domicilio con protocolos estrictos de higiene, transparencia y respeto absoluto por tu bienestar.
+          </p>
+        </div>
+
+        <!-- Grid de los 6 Puntos Exactos -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="text-xl" aria-hidden="true">✅</span>
+              <h3 data-i18n="comm.1.title" class="text-lg font-bold text-deep">Personal certificado</h3>
+            </div>
+            <p data-i18n="comm.1.desc" class="text-sm text-slate-600 leading-relaxed">
+              Profesionales de la salud con formación, experiencia y capacitación continua en terapia intravenosa y atención móvil a domicilio.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="text-xl" aria-hidden="true">✅</span>
+              <h3 data-i18n="comm.2.title" class="text-lg font-bold text-deep">Material estéril y de calidad</h3>
+            </div>
+            <p data-i18n="comm.2.desc" class="text-sm text-slate-600 leading-relaxed">
+              Insumos sellados, estériles, desechables de un solo uso y soluciones con trazabilidad verificada en cada visita a domicilio.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="text-xl" aria-hidden="true">✅</span>
+              <h3 data-i18n="comm.3.title" class="text-lg font-bold text-deep">Valoración profesional previa</h3>
+            </div>
+            <p data-i18n="comm.3.desc" class="text-sm text-slate-600 leading-relaxed">
+              Evaluamos antecedentes, alergias, signos vitales y estado general antes de iniciar la terapia para confirmar su idoneidad.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="text-xl" aria-hidden="true">✅</span>
+              <h3 data-i18n="comm.4.title" class="text-lg font-bold text-deep">Protocolos de bioseguridad</h3>
+            </div>
+            <p data-i18n="comm.4.desc" class="text-sm text-slate-600 leading-relaxed">
+              Técnica aséptica rigurosa, desinfección del área de atención y manejo responsable de insumos en cada domicilio, hotel o residencia.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="text-xl" aria-hidden="true">✅</span>
+              <h3 data-i18n="comm.5.title" class="text-lg font-bold text-deep">Información clara y transparente</h3>
+            </div>
+            <p data-i18n="comm.5.desc" class="text-sm text-slate-600 leading-relaxed">
+              Te detallamos los nutrientes de tu fórmula, beneficios y procedimiento antes de comenzar, resolviendo cualquier inquietud.
+            </p>
+          </div>
+
+          <div class="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-sm">
+            <div class="flex items-center gap-3 mb-3">
+              <span class="text-xl" aria-hidden="true">✅</span>
+              <h3 data-i18n="comm.6.title" class="text-lg font-bold text-deep">Decisión siempre voluntaria</h3>
+            </div>
+            <p data-i18n="comm.6.desc" class="text-sm text-slate-600 leading-relaxed">
+              Nuestras terapias son servicios electivos de bienestar. Nunca ejercemos presión comercial; tu consentimiento informado es prioridad.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 7. PREGUNTAS FRECUENTES (FAQ — ACORDEÓN INTERACTIVO SEO LONG-TAIL)    -->
+    <!-- ===================================================================== -->
+    <section id="faq" class="py-16 sm:py-24 bg-white border-t border-slate-100">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <span data-i18n="faq.eyebrow" class="inline-block px-3.5 py-1 rounded-full bg-brand-light text-brand-darker text-xs font-bold uppercase tracking-wider mb-3">
+            Preguntas Frecuentes
+          </span>
+          <h2 data-i18n="faq.title" class="text-3xl sm:text-4xl font-extrabold text-deep tracking-tight mb-4">
+            Todo sobre nuestro servicio a domicilio en Colombia y México
+          </h2>
+          <p data-i18n="faq.desc" class="text-base text-slate-600">
+            Resolvemos las dudas más habituales sobre nuestras terapias intravenosas de bienestar e hidratación a domicilio.
+          </p>
+        </div>
+
+        <div class="space-y-4">
+          <details class="group bg-brand-ice rounded-2xl border border-slate-200/90 p-5 sm:p-6" open>
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-deep text-base">
+              <span data-i18n="faq.1.q">¿Dónde realizan las sesiones de terapia intravenosa a domicilio?</span>
+              <span class="w-7 h-7 rounded-full bg-white text-brand flex items-center justify-center shrink-0 shadow-sm group-open:rotate-180 transition-transform">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </span>
+            </summary>
+            <p data-i18n="faq.1.a" class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Llevamos nuestro servicio móvil de hidratación intravenosa, vitaminas y bienestar directamente a tu domicilio, hotel, villa o residencia privada, trasladando el material estéril desechable necesario para brindarte una experiencia cómoda, discreta y segura.
+            </p>
+          </details>
+
+          <details class="group bg-brand-ice rounded-2xl border border-slate-200/90 p-5 sm:p-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-deep text-base">
+              <span data-i18n="faq.2.q">¿En qué ciudades de Colombia y México tienen cobertura a domicilio?</span>
+              <span class="w-7 h-7 rounded-full bg-white text-brand flex items-center justify-center shrink-0 shadow-sm group-open:rotate-180 transition-transform">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </span>
+            </summary>
+            <p data-i18n="faq.2.a" class="mt-3 text-sm text-slate-600 leading-relaxed">
+              En Colombia contamos con cobertura a domicilio en Medellín, Cartagena y Bogotá. En México atendemos en Mérida y Cancún / Riviera Maya.
+            </p>
+          </details>
+
+          <details class="group bg-brand-ice rounded-2xl border border-slate-200/90 p-5 sm:p-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-deep text-base">
+              <span data-i18n="faq.3.q">¿Cuánto tiempo tarda una sesión en casa, hotel u oficina?</span>
+              <span class="w-7 h-7 rounded-full bg-white text-brand flex items-center justify-center shrink-0 shadow-sm group-open:rotate-180 transition-transform">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </span>
+            </summary>
+            <p data-i18n="faq.3.a" class="mt-3 text-sm text-slate-600 leading-relaxed">
+              La mayoría de las terapias intravenosas tienen una duración aproximada de 45 a 60 minutos (las infusiones con NAD+ pueden tomar un ritmo más pausado según tolerancia individual). Durante toda la visita nuestro personal certificado permanece contigo supervisando tu bienestar.
+            </p>
+          </details>
+
+          <details class="group bg-brand-ice rounded-2xl border border-slate-200/90 p-5 sm:p-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-deep text-base">
+              <span data-i18n="faq.4.q">¿En qué consiste la orientación y valoración profesional previa?</span>
+              <span class="w-7 h-7 rounded-full bg-white text-brand flex items-center justify-center shrink-0 shadow-sm group-open:rotate-180 transition-transform">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </span>
+            </summary>
+            <p data-i18n="faq.4.a" class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Antes de iniciar cualquier servicio electivo de bienestar, revisamos tus antecedentes generales, alergias y objetivos de hidratación, además de verificar parámetros básicos, confirmando que la fórmula seleccionada sea adecuada para ti.
+            </p>
+          </details>
+
+          <details class="group bg-brand-ice rounded-2xl border border-slate-200/90 p-5 sm:p-6">
+            <summary class="flex items-center justify-between gap-4 cursor-pointer list-none font-bold text-deep text-base">
+              <span data-i18n="faq.5.q">¿Cómo solicito información y reservo por WhatsApp?</span>
+              <span class="w-7 h-7 rounded-full bg-white text-brand flex items-center justify-center shrink-0 shadow-sm group-open:rotate-180 transition-transform">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </span>
+            </summary>
+            <p data-i18n="faq.5.a" class="mt-3 text-sm text-slate-600 leading-relaxed">
+              Haz clic en cualquiera de los botones de WhatsApp o escríbenos directamente al +52 999 277 6901. Te respondemos de inmediato para orientarte sobre nuestras fórmulas, confirmar disponibilidad en tu ubicación y coordinar la visita.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- 8. LLAMADA A LA ACCIÓN FINAL                                          -->
+    <!-- ===================================================================== -->
+    <section class="py-16 sm:py-24 bg-brand-ice">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative overflow-hidden rounded-[2.25rem] bg-gradient-to-br from-brand via-brand-dark to-deep px-6 py-14 sm:px-12 sm:py-16 text-center text-white shadow-2xl shadow-deep/20">
+          <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-white/10 blur-2xl pointer-events-none" aria-hidden="true"></div>
+          <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-white/10 blur-2xl pointer-events-none" aria-hidden="true"></div>
+
+          <div class="relative max-w-3xl mx-auto">
+            <span data-i18n="cta.badge" class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/15 text-white text-xs sm:text-sm font-semibold mb-6 backdrop-blur-sm">
+              Servicio a Domicilio · 🇨🇴 Medellín · Cartagena · Bogotá &nbsp;|&nbsp; 🇲🇽 Mérida · Cancún
+            </span>
+
+            <h2 data-i18n="cta.title" class="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight leading-tight mb-5">
+              ¿Listo para cuidar de ti donde estés?
+            </h2>
+
+            <p data-i18n="cta.desc" class="text-base sm:text-xl text-white/90 leading-relaxed mb-9 max-w-2xl mx-auto">
+              Tu bienestar está a un mensaje de distancia. Coordinamos tu terapia en tu ubicación, con la discreción y calidad que mereces.
+            </p>
+
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+               data-wa-link
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-10 sm:py-5 rounded-2xl bg-white hover:bg-slate-50 text-deep font-extrabold text-base sm:text-lg shadow-xl transition-all hover:scale-[1.02]">
+              <svg class="w-6 h-6 text-whatsapp fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+              </svg>
+              <span><span data-i18n="cta.btn">Escribir por WhatsApp</span> → +52 999 277 6901</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- 9. PIE DE PÁGINA COMPLETO                                             -->
+  <!-- ===================================================================== -->
+  <footer class="bg-deep text-slate-300 pt-16 pb-12 border-t border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="text-center pb-12 mb-12 border-b border-slate-800/90">
+        <div class="inline-flex items-center justify-center gap-2.5 mb-3">
+          <div class="w-8 h-8 rounded-lg bg-brand flex items-center justify-center text-white">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/>
+              <path d="M12 10v6M9 13h6"/>
+            </svg>
+          </div>
+          <span class="text-lg font-extrabold tracking-tight text-white">VITA <span class="text-brand">IV THERAPY</span></span>
+        </div>
+        <p data-i18n="footer.phrase" class="text-xl sm:text-2xl font-semibold text-white max-w-2xl mx-auto">
+          Tu bienestar y tranquilidad son nuestra prioridad.
+        </p>
+        <p data-i18n="footer.sub" class="text-xs text-slate-400 mt-2">
+          Servicio móvil electivo de hidratación y bienestar intravenoso a domicilio en Colombia y México.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800/90">
+        
+        <!-- Columna 1: Enlaces rápidos -->
+        <div>
+          <h3 data-i18n="footer.col1.title" class="text-sm font-bold uppercase tracking-wider text-white mb-4">Enlaces rápidas</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li><a href="#inicio" data-i18n="nav.home" class="hover:text-brand transition-colors">Inicio</a></li>
+            <li><a href="#terapias" data-i18n="nav.therapies" class="hover:text-brand transition-colors">Terapias</a></li>
+            <li><a href="#cobertura" data-i18n="nav.coverage" class="hover:text-brand transition-colors">Cobertura</a></li>
+            <li><a href="#nosotros" data-i18n="nav.about" class="hover:text-brand transition-colors">Nosotros</a></li>
+            <li><a href="#faq" data-i18n="nav.faq" class="hover:text-brand transition-colors">FAQ</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 2: Ciudades de servicio en Colombia y México -->
+        <div>
+          <h3 data-i18n="footer.col2.title" class="text-sm font-bold uppercase tracking-wider text-white mb-4">Ciudades de servicio</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li data-i18n="footer.city.1">🇨🇴 Medellín y alrededores (Colombia)</li>
+            <li data-i18n="footer.city.2">🇨🇴 Cartagena y zona (Colombia)</li>
+            <li data-i18n="footer.city.3">🇨🇴 Bogotá D.C. (Colombia)</li>
+            <li data-i18n="footer.city.4">🇲🇽 Mérida y zona metropolitana (México)</li>
+            <li data-i18n="footer.city.5">🇲🇽 Cancún, Riviera Maya (México)</li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Contacto directo -->
+        <div>
+          <h3 data-i18n="footer.col3.title" class="text-sm font-bold uppercase tracking-wider text-white mb-4">Contacto directo</h3>
+          <p data-i18n="footer.col3.desc" class="text-sm text-slate-400 mb-3">
+            Atención inmediata y coordinación a domicilio por WhatsApp:
+          </p>
+          <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+             data-wa-link
+             target="_blank"
+             rel="noopener noreferrer"
+             class="inline-flex items-center gap-2 text-base font-bold text-brand hover:text-white transition-colors mb-3">
+            <span>+52 999 277 6901</span>
+          </a>
+          <div>
+            <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+               data-wa-link
+               target="_blank"
+               rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-brand/20 hover:bg-brand text-brand hover:text-white text-xs font-semibold border border-brand/40 transition-colors">
+              <span data-i18n="footer.col3.btn">Iniciar chat en WhatsApp →</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Columna 4: Legal -->
+        <div>
+          <h3 data-i18n="footer.col4.title" class="text-sm font-bold uppercase tracking-wider text-white mb-4">Legal</h3>
+          <ul class="space-y-2.5 text-sm">
+            <li>
+              <button type="button" data-legal="privacidad" data-i18n="legal.privacy" class="legal-trigger text-left hover:text-brand transition-colors">
+                Aviso de Privacidad
+              </button>
+            </li>
+            <li>
+              <button type="button" data-legal="terminos" data-i18n="legal.terms" class="legal-trigger text-left hover:text-brand transition-colors">
+                Términos de Servicio
+              </button>
+            </li>
+            <li>
+              <button type="button" data-legal="politicas" data-i18n="legal.policies" class="legal-trigger text-left hover:text-brand transition-colors">
+                Políticas de Uso
+              </button>
+            </li>
+            <li>
+              <button type="button" data-legal="descargo" data-i18n="legal.disclaimer" class="legal-trigger text-left hover:text-brand transition-colors">
+                Descargo de Responsabilidad
+              </button>
+            </li>
+            <li>
+              <button type="button" data-legal="emergencia" data-i18n="legal.emergency" class="legal-trigger text-left hover:text-brand transition-colors">
+                No emergencia médica
+              </button>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 text-center sm:text-left">
+        <p data-i18n="footer.copy">© 2026 VITA IV THERAPY. Todos los derechos reservados.</p>
+        <p data-i18n="footer.bottom">Servicio electivo de bienestar, hidratación y nutrición intravenosa a domicilio en Colombia y México.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- BOTÓN FLOTANTE FIJO DE WHATSAPP (ESQUINA INFERIOR DERECHA)            -->
+  <!-- ===================================================================== -->
+  <a href="https://wa.me/529992776901?text=Hola.%20Quiero%20informaci%C3%B3n%20sobre%20terapias%20intravenosas"
+     data-wa-link
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="WhatsApp · VITA IV THERAPY"
+     class="fixed bottom-5 right-5 z-50 group flex items-center gap-3">
+    <span data-i18n="float.wa" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-full bg-deep text-white text-xs font-semibold shadow-lg border border-slate-700 opacity-95 group-hover:opacity-100 transition-all">
+      Atención inmediata · WhatsApp
+    </span>
+    <span class="relative flex items-center justify-center w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-whatsapp hover:bg-whatsapp-dark text-white shadow-xl shadow-whatsapp/35 transition-transform group-hover:scale-105">
+      <span class="absolute inset-0 rounded-full bg-whatsapp animate-ping opacity-20 pointer-events-none"></span>
+      <svg class="w-7 h-7 sm:w-8 sm:h-8 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.15 1.6 5.96L0 24l6.33-1.66a11.86 11.86 0 0 0 5.73 1.46h.01c6.55 0 11.89-5.34 11.89-11.9 0-3.18-1.24-6.17-3.44-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.76.98 1-3.66-.24-.38a9.85 9.85 0 0 1-1.51-5.25c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.07c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+      </svg>
+    </span>
+  </a>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL INTERACTIVO PARA TEXTOS LEGALES DEL PIE DE PÁGINA               -->
+  <!-- ===================================================================== -->
+  <div id="legal-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-deep/70 backdrop-blur-sm" role="dialog" aria-modal="true" aria-labelledby="legal-modal-title">
+    <div class="bg-white rounded-3xl max-w-xl w-full p-6 sm:p-8 shadow-2xl border border-slate-200 max-h-[85vh] flex flex-col">
+      <div class="flex items-center justify-between pb-4 border-b border-slate-100">
+        <h3 id="legal-modal-title" class="text-xl font-extrabold text-deep">Información Legal</h3>
+        <button id="close-legal-modal" type="button" aria-label="Close modal" class="p-2 rounded-xl text-slate-500 hover:bg-slate-100 hover:text-deep">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+      <div id="legal-modal-body" class="py-5 overflow-y-auto text-sm text-slate-600 leading-relaxed space-y-3"></div>
+      <div class="pt-4 border-t border-slate-100 flex justify-end">
+        <button id="ok-legal-modal" type="button" data-i18n="modal.ok" class="px-6 py-2.5 rounded-xl bg-brand hover:bg-brand-dark text-white font-semibold text-sm">
+          Entendido
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: DICCIONARIO ES / EN, MENÚ MÓVIL, FILTROS Y MODAL LEGAL   -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      const WHATSAPP_NUMBER = '529992776901';
+
+      const translations = {
+        es: {
+          pageTitle: 'Terapia Intravenosa a Domicilio en Colombia y México | Hidratación IV | VITA IV THERAPY',
+          pageDesc: 'Terapia intravenosa a domicilio, hidratación IV, vitaminas intravenosas y recuperación en casa, hotel o residencia en Colombia (Medellín, Cartagena, Bogotá) y México (Mérida, Cancún). Reserva por WhatsApp.',
+          pageKeywords: 'terapia intravenosa a domicilio, hidratación intravenosa a domicilio, sueroterapia a domicilio, vitaminas intravenosas a domicilio, terapia IV en casa o hotel, Colombia, México, Medellín, Cartagena, Bogotá, Mérida, Cancún, VITA IV THERAPY',
+          ogLocale: 'es_LA',
+          'header.badge': 'A DOMICILIO',
+          'header.tagline': 'Bienestar IV · Colombia y México',
+          'nav.home': 'Inicio',
+          'nav.therapies': 'Terapias',
+          'nav.coverage': 'Cobertura',
+          'nav.about': 'Nosotros',
+          'nav.faq': 'FAQ',
+          'nav.whatsapp': 'WhatsApp',
+          'mobile.banner': 'Servicio Móvil a Domicilio · Colombia y México',
+          'mobile.cta': 'Contactar por WhatsApp · +52 999 277 6901',
+          'hero.pill': 'Servicio Móvil de Bienestar IV · Colombia y México',
+          'hero.h1': 'Terapia Intravenosa <span class="text-brand block sm:inline">a Domicilio</span> en Colombia y México',
+          'hero.subtitle': 'Hidratación intravenosa a domicilio, vitaminas IV y recuperación y bienestar en casa, hotel o residencia con atención profesional en Colombia y México.',
+          'hero.cities.co': '🇨🇴 Medellín, Cartagena, Bogotá',
+          'hero.cities.mx': '🇲🇽 Mérida, Cancún',
+          'hero.instant': 'Respuesta inmediata por WhatsApp',
+          'hero.btn.book': 'Reservar Ahora',
+          'hero.btn.formulas': 'Descubrir nuestras fórmulas',
+          'hero.trust.1': 'Casa, Hotel u Oficina',
+          'hero.trust.2': 'Personal Certificado',
+          'hero.trust.3': 'Material Estéril Desechable',
+          'card.eyebrow': 'Bienestar IV Móvil',
+          'card.title': 'Atención en tu Ubicación',
+          'card.badge': 'A Domicilio',
+          'card.p1.title': 'Comodidad y Privacidad a Domicilio',
+          'card.p1.desc': 'Llevamos insumos estériles y soluciones de bienestar directamente a tu residencia, hotel, villa o espacio privado en Colombia y México.',
+          'card.p2.title': 'Hidratación y Nutrición Directa',
+          'card.p2.desc': 'Reposición eficiente de líquidos, electrolitos, vitaminas y antioxidantes para apoyar tu vitalidad diaria.',
+          'card.p3.title': 'Orientación Profesional Previa',
+          'card.p3.desc': 'Revisamos antecedentes, alergias y objetivos de bienestar antes de cada sesión electiva de 45–60 minutos.',
+          'card.wa_label': 'WhatsApp directo',
+          'card.book_link': 'Agendar visita →',
+          'comp.eyebrow': 'Micronutrientes & Biodisponibilidad IV',
+          'comp.title': 'Nutrición de alto nivel',
+          'comp.desc': 'Entre nuestros componentes más solicitados destacan NAD+, Glutatión, Megadosis de Vitamina C, L-Carnitina, Magnesio, Zinc y otros nutrientes esenciales presentes en nuestras terapias IV.',
+          'comp.1.name': 'NAD+',
+          'comp.1.desc': 'Coenzima esencial vinculada a la energía celular, vitalidad cognitiva y bienestar integral.',
+          'comp.2.name': 'Glutatión',
+          'comp.2.desc': 'Antioxidante clave que apoya el equilibrio celular, la vitalidad general y la luminosidad de la piel.',
+          'comp.3.name': 'Megadosis de Vitamina C',
+          'comp.3.desc': 'Soporte antioxidante e inmunológico de alta disponibilidad que acompaña la síntesis natural de colágeno.',
+          'comp.4.name': 'L-Carnitina',
+          'comp.4.desc': 'Aminoácido que participa en el metabolismo energético, el rendimiento físico y la recuperación activa.',
+          'comp.5.name': 'Magnesio',
+          'comp.5.desc': 'Mineral fundamental para la relajación muscular, el descanso reparador y el equilibrio diario.',
+          'comp.6.name': 'Zinc',
+          'comp.6.desc': 'Oligoelemento esencial para el respaldo de las defensas naturales y el bienestar general.',
+          'comp.7.name': 'Complejo B',
+          'comp.7.desc': 'Vitaminas B1, B2, B3, B5, B6 y B12 que contribuyen al metabolismo energético y al bienestar diario.',
+          'comp.8.name': 'Electrolitos Balanceados',
+          'comp.8.desc': 'Soluciones estériles balanceadas para rehidratación intravenosa rápida y equilibrio de líquidos.',
+          'therapies.eyebrow': 'Portafolio de Bienestar IV · Colombia y México',
+          'therapies.title': 'Nuestras Terapias Intravenosas a Domicilio',
+          'therapies.desc': 'Llevamos cada fórmula directamente a tu domicilio, hotel, residencia u oficina en Medellín, Cartagena, Bogotá, Mérida y Cancún. Elige tu objetivo o busca una fórmula para consultarla por WhatsApp.',
+          'filter.all': 'Todas (12)',
+          'filter.hydration': 'Hidratación y Recuperación',
+          'filter.cellular': 'Celular, Energía y Belleza',
+          'search.label': 'Buscar terapia o nutriente',
+          'search.placeholder': 'Buscar fórmula, NAD+, resaca, vitamina C...',
+          'noresults.title': 'No encontramos una tarjeta con ese término exacto',
+          'noresults.desc': 'Contamos con más de 30 fórmulas disponibles y configuraciones personalizadas a domicilio.',
+          'therapy.cta': 'Consultar por WhatsApp',
+          't1.tag': 'Hidratación Esencial',
+          't1.desc': 'Hidratación intravenosa equilibrada para reponer líquidos y electrolitos tras exposición al calor, jornadas exigentes o actividad cotidiana.',
+          't1.b1': 'Solución Isotónica',
+          't1.b2': 'Electrolitos',
+          't2.tag': 'Alta Demanda',
+          't2.desc': 'Hidratación profunda y reposición de vitaminas y electrolitos después de eventos sociales o noches largas, para recuperar vitalidad y confort en tu domicilio u hotel.',
+          't2.b1': 'Electrolitos',
+          't2.b2': 'Complejo B',
+          't2.b3': 'Apoyo al Bienestar',
+          't3.tag': 'Confort Digestivo',
+          't3.desc': 'Hidratación profunda y reposición de líquidos, vitaminas y electrolitos para acompañar el descanso y el confort tras episodios leves de deshidratación o malestar estomacal.',
+          't3.b1': 'Hidratación IV',
+          't3.b2': 'Minerales',
+          't3.b3': 'Vitaminas',
+          't4.tag': 'Hidratación Plus',
+          't4.desc': 'Fórmula avanzada con electrolitos, antioxidantes y minerales esenciales para apoyar una recuperación física y mental integral.',
+          't4.b1': 'Electrolitos',
+          't4.b2': 'Vitamina C',
+          't4.b3': 'Magnesio & Zinc',
+          't5.tag': 'Bienestar Total',
+          't5.desc': 'Nuestra versión completa del clásico cóctel Myers para acompañar niveles óptimos de energía, vitalidad y equilibrio diario.',
+          't5.b1': 'Complejo B',
+          't5.b2': 'Vitamina C',
+          't5.b3': 'Magnesio',
+          't6.tag': 'Respaldo Inmunológico',
+          't6.desc': 'Combinación antioxidante de alto nivel ideal para acompañar tus defensas naturales antes o después de viajes y cambios de clima.',
+          't6.b1': 'Megadosis Vitamina C',
+          't6.b2': 'Zinc',
+          't6.b3': 'Glutatión',
+          't7.tag': 'Rendimiento & Deporte',
+          't7.desc': 'Pensada para deportistas y personas con rutinas activas: acompaña el metabolismo energético y la recuperación tras el esfuerzo físico.',
+          't7.b1': 'L-Carnitina',
+          't7.b2': 'Aminoácidos',
+          't7.b3': 'Magnesio',
+          't8.tag': 'Vitalidad Celular',
+          't8.desc': 'Infusión intravenosa de vanguardia enfocada en claridad mental, energía sostenida y bienestar celular integral en tu hogar u oficina.',
+          't8.b1': 'Coenzima NAD+',
+          't8.b2': 'Hidratación IV',
+          't9.tag': 'Antioxidante & Luminosidad',
+          't9.desc': 'Aporte concentrado de glutatión para apoyar la protección antioxidante, el equilibrio interno y la vitalidad de tu organismo.',
+          't9.b1': 'Glutatión',
+          't9.b2': 'Vitamina C',
+          't10.tag': 'Piel, Cabello & Uñas',
+          't10.desc': 'Nutrición intravenosa orientada al cuidado estético desde el interior, aportando hidratación y micronutrientes para piel, cabello y uñas.',
+          't10.b1': 'Glutatión',
+          't10.b2': 'Vitamina C',
+          't10.b3': 'Biotina & Complejo B',
+          't11.tag': 'Viajeros & Hoteles',
+          't11.desc': 'Ideal tras vuelos largos o cambios de horario y altitud: rehidrata profundamente y acompaña tu descanso y vitalidad en tu hotel o residencia.',
+          't11.b1': 'Hidratación IV',
+          't11.b2': 'Complejo B',
+          't11.b3': 'Magnesio',
+          't12.tag': 'Fórmula a Medida',
+          't12.title': 'VITA Custom Blend (consulta)',
+          't12.desc': 'Combinación intravenosa personalizada tras orientación y valoración profesional previa, ajustada a tus objetivos de hidratación y bienestar.',
+          't12.b1': 'Valoración Previa',
+          't12.b2': 'Nutrientes a Elección',
+          'more30.title': 'Más de 30 fórmulas disponibles. Consúltalas por WhatsApp.',
+          'more30.desc': 'Te asesoramos sin compromiso y llevamos la terapia seleccionada directamente a tu ubicación.',
+          'more30.cta': 'Consultar catálogo completo',
+          'cov.eyebrow': 'Cobertura Internacional a Domicilio',
+          'cov.title': 'Cobertura en Colombia y México',
+          'cov.desc': 'Brindamos atención móvil de hidratación y bienestar intravenoso directamente en tu domicilio, hotel, residencia u oficina en las principales ciudades y zonas turísticas de Colombia y México.',
+          'cov.banner.title': 'Atención personalizada en casa, hotel, villa o residencia',
+          'cov.banner.desc': 'Coordinamos la visita de nuestro personal certificado con discreción y puntualidad.',
+          'cov.banner.badge': 'Colombia & México',
+          'cov.co.title': 'COLOMBIA',
+          'cov.co.sub': 'Terapia IV a domicilio en ciudades principales',
+          'cov.co.1.name': 'Medellín y alrededores',
+          'cov.co.1.zones': 'El Poblado, Laureles, Envigado y área metropolitana.',
+          'cov.co.2.name': 'Cartagena y zona',
+          'cov.co.2.zones': 'Bocagrande, Centro Histórico, Zona Norte y sector hotelero.',
+          'cov.co.3.name': 'Bogotá D.C.',
+          'cov.co.3.zones': 'Usaquén, Chapinero, Chicó, Zona T y norte de la ciudad.',
+          'cov.mx.title': 'MÉXICO',
+          'cov.mx.sub': 'Yucatán y Quintana Roo a domicilio',
+          'cov.mx.1.name': 'Mérida y zona metropolitana',
+          'cov.mx.1.zones': 'Zona Norte, Altabrisa, Centro, Montebello y Yucatán.',
+          'cov.mx.2.name': 'Cancún, Riviera Maya',
+          'cov.mx.2.zones': 'Zona Hotelera, Puerto Cancún, Playa del Carmen y Quintana Roo.',
+          'cov.mx.note': '<strong class="text-deep">Atención en Residencias, Hoteles y Espacios Privados:</strong> Coordinamos directamente contigo para atenderte en la comodidad y privacidad de tu ubicación en Colombia y México.',
+          'cov.ask': 'Consultar →',
+          'cov.btn': 'Consulta disponibilidad en tu ubicación',
+          'how.eyebrow': 'Proceso Simple y Personalizado',
+          'how.title': '¿Cómo funciona tu terapia a domicilio?',
+          'how.desc': 'Nuestro protocolo móvil está diseñado para llegar hasta tu ubicación en Colombia o México con puntualidad, higiene y atención dedicada.',
+          'how.1.title': 'Escribes por WhatsApp',
+          'how.1.desc': 'Nos indicas tu país, ciudad, ubicación (casa, hotel, residencia u oficina) y la fórmula de bienestar que deseas consultar.',
+          'how.2.title': 'Orientación y Coordinación',
+          'how.2.desc': 'Realizamos una orientación y valoración profesional previa de antecedentes y coordinamos la visita de personal certificado.',
+          'how.3.title': 'Sesión Cómoda y Segura',
+          'how.3.desc': 'Recibes tu hidratación o nutrición intravenosa con material estéril desechable en 45–60 minutos en tu propio espacio.',
+          'comm.eyebrow': 'Estándares de Seguridad y Ética a Domicilio',
+          'comm.title': 'Nuestro Compromiso',
+          'comm.desc': 'Respaldamos cada atención a domicilio con protocolos estrictos de higiene, transparencia y respeto absoluto por tu bienestar.',
+          'comm.1.title': 'Personal certificado',
+          'comm.1.desc': 'Profesionales de la salud con formación, experiencia y capacitación continua en terapia intravenosa y atención móvil a domicilio.',
+          'comm.2.title': 'Material estéril y de calidad',
+          'comm.2.desc': 'Insumos sellados, estériles, desechables de un solo uso y soluciones con trazabilidad verificada en cada visita a domicilio.',
+          'comm.3.title': 'Valoración profesional previa',
+          'comm.3.desc': 'Evaluamos antecedentes, alergias, signos vitales y estado general antes de iniciar la terapia para confirmar su idoneidad.',
+          'comm.4.title': 'Protocolos de bioseguridad',
+          'comm.4.desc': 'Técnica aséptica rigurosa, desinfección del área de atención y manejo responsable de insumos en cada domicilio, hotel o residencia.',
+          'comm.5.title': 'Información clara y transparente',
+          'comm.5.desc': 'Te detallamos los nutrientes de tu fórmula, beneficios y procedimiento antes de comenzar, resolviendo cualquier inquietud.',
+          'comm.6.title': 'Decisión siempre voluntaria',
+          'comm.6.desc': 'Nuestras terapias son servicios electivos de bienestar. Nunca ejercemos presión comercial; tu consentimiento informado es prioridad.',
+          'faq.eyebrow': 'Preguntas Frecuentes',
+          'faq.title': 'Todo sobre nuestro servicio a domicilio en Colombia y México',
+          'faq.desc': 'Resolvemos las dudas más habituales sobre nuestras terapias intravenosas de bienestar e hidratación a domicilio.',
+          'faq.1.q': '¿Dónde realizan las sesiones de terapia intravenosa a domicilio?',
+          'faq.1.a': 'Llevamos nuestro servicio móvil de hidratación intravenosa, vitaminas y bienestar directamente a tu domicilio, hotel, villa o residencia privada, trasladando el material estéril desechable necesario para brindarte una experiencia cómoda, discreta y segura.',
+          'faq.2.q': '¿En qué ciudades de Colombia y México tienen cobertura a domicilio?',
+          'faq.2.a': 'En Colombia contamos con cobertura a domicilio en Medellín, Cartagena y Bogotá. En México atendemos en Mérida y Cancún / Riviera Maya.',
+          'faq.3.q': '¿Cuánto tiempo tarda una sesión en casa, hotel u oficina?',
+          'faq.3.a': 'La mayoría de las terapias intravenosas tienen una duración aproximada de 45 a 60 minutos (las infusiones con NAD+ pueden tomar un ritmo más pausado según tolerancia individual). Durante toda la visita nuestro personal certificado permanece contigo supervisando tu bienestar.',
+          'faq.4.q': '¿En qué consiste la orientación y valoración profesional previa?',
+          'faq.4.a': 'Antes de iniciar cualquier servicio electivo de bienestar, revisamos tus antecedentes generales, alergias y objetivos de hidratación, además de verificar parámetros básicos, confirmando que la fórmula seleccionada sea adecuada para ti.',
+          'faq.5.q': '¿Cómo solicito información y reservo por WhatsApp?',
+          'faq.5.a': 'Haz clic en cualquiera de los botones de WhatsApp o escríbenos directamente al +52 999 277 6901. Te respondemos de inmediato para orientarte sobre nuestras fórmulas, confirmar disponibilidad en tu ubicación y coordinar la visita.',
+          'cta.badge': 'Servicio a Domicilio · 🇨🇴 Medellín · Cartagena · Bogotá &nbsp;|&nbsp; 🇲🇽 Mérida · Cancún',
+          'cta.title': '¿Listo para cuidar de ti donde estés?',
+          'cta.desc': 'Tu bienestar está a un mensaje de distancia. Coordinamos tu terapia en tu ubicación, con la discreción y calidad que mereces.',
+          'cta.btn': 'Escribir por WhatsApp',
+          'footer.phrase': 'Tu bienestar y tranquilidad son nuestra prioridad.',
+          'footer.sub': 'Servicio móvil electivo de hidratación y bienestar intravenoso a domicilio en Colombia y México.',
+          'footer.col1.title': 'Enlaces rápidas',
+          'footer.col2.title': 'Ciudades de servicio',
+          'footer.city.1': '🇨🇴 Medellín y alrededores (Colombia)',
+          'footer.city.2': '🇨🇴 Cartagena y zona (Colombia)',
+          'footer.city.3': '🇨🇴 Bogotá D.C. (Colombia)',
+          'footer.city.4': '🇲🇽 Mérida y zona metropolitana (México)',
+          'footer.city.5': '🇲🇽 Cancún, Riviera Maya (México)',
+          'footer.col3.title': 'Contacto directo',
+          'footer.col3.desc': 'Atención inmediata y coordinación a domicilio por WhatsApp:',
+          'footer.col3.btn': 'Iniciar chat en WhatsApp →',
+          'footer.col4.title': 'Legal',
+          'legal.privacy': 'Aviso de Privacidad',
+          'legal.terms': 'Términos de Servicio',
+          'legal.policies': 'Políticas de Uso',
+          'legal.disclaimer': 'Descargo de Responsabilidad',
+          'legal.emergency': 'No emergencia médica',
+          'footer.copy': '© 2026 VITA IV THERAPY. Todos los derechos reservados.',
+          'footer.bottom': 'Servicio electivo de bienestar, hidratación y nutrición intravenosa a domicilio en Colombia y México.',
+          'float.wa': 'Atención inmediata · WhatsApp',
+          'modal.ok': 'Entendido',
+          'wa.default': 'Hola. Quiero información sobre terapias intravenosas a domicilio.',
+          'wa.therapy': (name) => `Hola. Quiero información sobre ${name} a domicilio.`,
+          'wa.city': (city) => `Hola. Quiero consultar disponibilidad de terapia intravenosa a domicilio en ${city}.`
+        },
+        en: {
+          pageTitle: 'Mobile IV Therapy at Home in Colombia & Mexico | IV Hydration | VITA IV THERAPY',
+          pageDesc: 'Mobile IV therapy at home, IV hydration, vitamin drips and recovery at your home, hotel or residence in Colombia (Medellín, Cartagena, Bogotá) and Mexico (Mérida, Cancún). Book on WhatsApp.',
+          pageKeywords: 'mobile IV therapy at home, IV hydration at home or hotel, vitamin drip delivery, IV wellness in Colombia and Mexico, Medellín, Cartagena, Bogotá, Mérida, Cancún, Riviera Maya, VITA IV THERAPY',
+          ogLocale: 'en_US',
+          'header.badge': 'AT-HOME SERVICE',
+          'header.tagline': 'Mobile IV Wellness · Colombia & Mexico',
+          'nav.home': 'Home',
+          'nav.therapies': 'Therapies',
+          'nav.coverage': 'Coverage',
+          'nav.about': 'About Us',
+          'nav.faq': 'FAQ',
+          'nav.whatsapp': 'WhatsApp',
+          'mobile.banner': 'Mobile At-Home Service · Colombia & Mexico',
+          'mobile.cta': 'Message on WhatsApp · +52 999 277 6901',
+          'hero.pill': 'Mobile IV Wellness Service · Colombia & Mexico',
+          'hero.h1': 'Mobile IV Therapy <span class="text-brand block sm:inline">at Home</span> in Colombia & Mexico',
+          'hero.subtitle': 'At-home IV hydration, vitamin drips, and recovery & wellness in your home, hotel, or residence with professional care across Colombia and Mexico.',
+          'hero.cities.co': '🇨🇴 Medellín, Cartagena, Bogotá',
+          'hero.cities.mx': '🇲🇽 Mérida, Cancún',
+          'hero.instant': 'Instant response via WhatsApp',
+          'hero.btn.book': 'Book Now',
+          'hero.btn.formulas': 'Explore our formulas',
+          'hero.trust.1': 'Home, Hotel or Office',
+          'hero.trust.2': 'Certified Personnel',
+          'hero.trust.3': 'Sterile Disposable Supplies',
+          'card.eyebrow': 'Mobile IV Wellness',
+          'card.title': 'Care at Your Location',
+          'card.badge': 'At-Home',
+          'card.p1.title': 'Comfort & Privacy at Home',
+          'card.p1.desc': 'We bring sterile supplies and wellness solutions directly to your residence, hotel, villa, or private space in Colombia and Mexico.',
+          'card.p2.title': 'Direct Hydration & Nutrition',
+          'card.p2.desc': 'Efficient replenishment of fluids, electrolytes, vitamins, and antioxidants to support your daily vitality.',
+          'card.p3.title': 'Prior Professional Guidance',
+          'card.p3.desc': 'We review health history, allergies, and wellness goals before each elective 45–60 minute session.',
+          'card.wa_label': 'Direct WhatsApp',
+          'card.book_link': 'Schedule visit →',
+          'comp.eyebrow': 'Micronutrients & IV Bioavailability',
+          'comp.title': 'High-level nutrition',
+          'comp.desc': 'Among our most requested components are NAD+, Glutathione, High-Dose Vitamin C, L-Carnitine, Magnesium, Zinc, and other essential nutrients included in our IV therapies.',
+          'comp.1.name': 'NAD+',
+          'comp.1.desc': 'Essential coenzyme linked to cellular energy, mental clarity, and overall vitality.',
+          'comp.2.name': 'Glutathione',
+          'comp.2.desc': 'Key antioxidant supporting cellular balance, general vitality, and skin radiance.',
+          'comp.3.name': 'High-Dose Vitamin C',
+          'comp.3.desc': 'High-bioavailability antioxidant and immune support that complements natural collagen synthesis.',
+          'comp.4.name': 'L-Carnitine',
+          'comp.4.desc': 'Amino acid involved in energy metabolism, physical performance, and active recovery.',
+          'comp.5.name': 'Magnesium',
+          'comp.5.desc': 'Essential mineral for muscle relaxation, restorative rest, and everyday balance.',
+          'comp.6.name': 'Zinc',
+          'comp.6.desc': 'Trace mineral supporting natural defenses and overall wellness.',
+          'comp.7.name': 'B-Complex',
+          'comp.7.desc': 'Vitamins B1, B2, B3, B5, B6, and B12 supporting energy metabolism and daily well-being.',
+          'comp.8.name': 'Balanced Electrolytes',
+          'comp.8.desc': 'Sterile balanced solutions for rapid IV rehydration and fluid equilibrium.',
+          'therapies.eyebrow': 'IV Wellness Portfolio · Colombia & Mexico',
+          'therapies.title': 'Our At-Home IV Therapies',
+          'therapies.desc': 'We bring every formula directly to your home, hotel, residence, or office in Medellín, Cartagena, Bogotá, Mérida, and Cancún. Choose your goal or search a formula to inquire on WhatsApp.',
+          'filter.all': 'All (12)',
+          'filter.hydration': 'Hydration & Recovery',
+          'filter.cellular': 'Cellular, Energy & Glow',
+          'search.label': 'Search therapy or nutrient',
+          'search.placeholder': 'Search formula, NAD+, hangover, vitamin C...',
+          'noresults.title': 'No formula matched that exact search term',
+          'noresults.desc': 'We have over 30 formulas available and custom at-home blends.',
+          'therapy.cta': 'Inquire on WhatsApp',
+          't1.tag': 'Essential Hydration',
+          't1.desc': 'Balanced intravenous hydration to replenish fluids and electrolytes after heat exposure, busy days, or everyday activity.',
+          't1.b1': 'Isotonic Solution',
+          't1.b2': 'Electrolytes',
+          't2.tag': 'High Demand',
+          't2.desc': 'Deep hydration and replenishment of vitamins and electrolytes after social events or late nights to restore comfort at home or your hotel.',
+          't2.b1': 'Electrolytes',
+          't2.b2': 'B-Complex',
+          't2.b3': 'Wellness Support',
+          't3.tag': 'Digestive Comfort',
+          't3.desc': 'Deep hydration and replenishment of fluids, vitamins, and electrolytes to support rest and comfort after mild dehydration or stomach upset.',
+          't3.b1': 'IV Hydration',
+          't3.b2': 'Minerals',
+          't3.b3': 'Vitamins',
+          't4.tag': 'Hydration Plus',
+          't4.desc': 'Advanced formula with electrolytes, antioxidants, and essential minerals to support comprehensive physical and mental recovery.',
+          't4.b1': 'Electrolytes',
+          't4.b2': 'Vitamin C',
+          't4.b3': 'Magnesium & Zinc',
+          't5.tag': 'Total Wellness',
+          't5.desc': 'Our complete take on the classic Myers blend to support optimal energy levels, vitality, and everyday balance.',
+          't5.b1': 'B-Complex',
+          't5.b2': 'Vitamin C',
+          't5.b3': 'Magnesium',
+          't6.tag': 'Immune Support',
+          't6.desc': 'High-grade antioxidant blend ideal to support natural defenses before or after travel and weather shifts.',
+          't6.b1': 'High-Dose Vitamin C',
+          't6.b2': 'Zinc',
+          't6.b3': 'Glutathione',
+          't7.tag': 'Performance & Sport',
+          't7.desc': 'Designed for active individuals and athletes: supports energy metabolism and recovery after physical exertion.',
+          't7.b1': 'L-Carnitine',
+          't7.b2': 'Amino Acids',
+          't7.b3': 'Magnesium',
+          't8.tag': 'Cellular Vitality',
+          't8.desc': 'Forward-looking IV infusion focused on mental clarity, sustained energy, and cellular wellness at home or in the office.',
+          't8.b1': 'NAD+ Coenzyme',
+          't8.b2': 'IV Hydration',
+          't9.tag': 'Antioxidant & Radiance',
+          't9.desc': 'Concentrated glutathione support to promote antioxidant protection, internal balance, and overall vitality.',
+          't9.b1': 'Glutathione',
+          't9.b2': 'Vitamin C',
+          't10.tag': 'Skin, Hair & Nails',
+          't10.desc': 'Intravenous nutrition focused on inner beauty care, delivering hydration and micronutrients for skin, hair, and nails.',
+          't10.b1': 'Glutathione',
+          't10.b2': 'Vitamin C',
+          't10.b3': 'Biotin & B-Complex',
+          't11.tag': 'Travelers & Hotels',
+          't11.desc': 'Ideal after long flights or time-zone and altitude shifts: deeply rehydrates and supports rest and vitality at your hotel or residence.',
+          't11.b1': 'IV Hydration',
+          't11.b2': 'B-Complex',
+          't11.b3': 'Magnesium',
+          't12.tag': 'Tailored Formula',
+          't12.title': 'VITA Custom Blend (consultation)',
+          't12.desc': 'Personalized intravenous blend following prior professional guidance and assessment, tailored to your hydration and wellness goals.',
+          't12.b1': 'Prior Assessment',
+          't12.b2': 'Custom Nutrients',
+          'more30.title': 'Over 30 formulas available. Ask us on WhatsApp.',
+          'more30.desc': 'We guide you with no obligation and bring your selected therapy directly to your location.',
+          'more30.cta': 'View full catalog on WhatsApp',
+          'cov.eyebrow': 'International At-Home Coverage',
+          'cov.title': 'Coverage in Colombia & Mexico',
+          'cov.desc': 'We provide mobile IV hydration and wellness care directly at your home, hotel, residence, or office across key cities and destinations in Colombia and Mexico.',
+          'cov.banner.title': 'Personalized care at home, hotel, villa, or residence',
+          'cov.banner.desc': 'We coordinate your certified specialist visit with discretion and punctuality.',
+          'cov.banner.badge': 'Colombia & Mexico',
+          'cov.co.title': 'COLOMBIA',
+          'cov.co.sub': 'At-home IV therapy in major cities',
+          'cov.co.1.name': 'Medellín & surrounding areas',
+          'cov.co.1.zones': 'El Poblado, Laureles, Envigado, and metro area.',
+          'cov.co.2.name': 'Cartagena & area',
+          'cov.co.2.zones': 'Bocagrande, Historic Center, North Zone, and hotel district.',
+          'cov.co.3.name': 'Bogotá D.C.',
+          'cov.co.3.zones': 'Usaquén, Chapinero, Chicó, Zona T, and northern neighborhoods.',
+          'cov.mx.title': 'MEXICO',
+          'cov.mx.sub': 'Yucatán & Quintana Roo at-home service',
+          'cov.mx.1.name': 'Mérida & metro area',
+          'cov.mx.1.zones': 'North Zone, Altabrisa, Centro, Montebello, and Yucatán.',
+          'cov.mx.2.name': 'Cancún, Riviera Maya',
+          'cov.mx.2.zones': 'Hotel Zone, Puerto Cancún, Playa del Carmen, and Quintana Roo.',
+          'cov.mx.note': '<strong class="text-deep">Residences, Hotels & Private Spaces:</strong> We coordinate directly with you to provide care in the comfort and privacy of your location in Colombia and Mexico.',
+          'cov.ask': 'Inquire →',
+          'cov.btn': 'Check availability at your location',
+          'how.eyebrow': 'Simple & Personalized Process',
+          'how.title': 'How does your at-home IV therapy work?',
+          'how.desc': 'Our mobile protocol is designed to reach your location in Colombia or Mexico with punctuality, hygiene, and dedicated care.',
+          'how.1.title': 'Message us on WhatsApp',
+          'how.1.desc': 'Share your country, city, location (home, hotel, residence, or office), and the wellness formula you want to ask about.',
+          'how.2.title': 'Guidance & Coordination',
+          'how.2.desc': 'We conduct a prior professional review and guidance of history and coordinate your visit with certified personnel.',
+          'how.3.title': 'Comfortable, Safe Session',
+          'how.3.desc': 'Receive your IV hydration or nutrition with sterile disposable supplies in 45–60 minutes in your own space.',
+          'comm.eyebrow': 'At-Home Safety & Ethics Standards',
+          'comm.title': 'Our Commitment',
+          'comm.desc': 'We back every at-home visit with strict hygiene protocols, transparency, and complete respect for your well-being.',
+          'comm.1.title': 'Certified personnel',
+          'comm.1.desc': 'Trained health professionals with ongoing education in intravenous therapy and mobile at-home care.',
+          'comm.2.title': 'Sterile, quality supplies',
+          'comm.2.desc': 'Sealed, sterile, single-use disposable supplies and traceable solutions on every home visit.',
+          'comm.3.title': 'Prior professional assessment',
+          'comm.3.desc': 'We review history, allergies, vitals, and general status before starting to confirm suitability.',
+          'comm.4.title': 'Biosecurity protocols',
+          'comm.4.desc': 'Strict aseptic technique, care-area disinfection, and responsible supply handling at every home, hotel, or residence.',
+          'comm.5.title': 'Clear, transparent information',
+          'comm.5.desc': 'We explain formula nutrients, benefits, and steps upfront, answering every question clearly.',
+          'comm.6.title': 'Always voluntary choice',
+          'comm.6.desc': 'Our therapies are elective wellness services. Zero sales pressure; your informed choice comes first.',
+          'faq.eyebrow': 'Frequently Asked Questions',
+          'faq.title': 'Everything about our at-home service in Colombia & Mexico',
+          'faq.desc': 'Answers to common questions about our mobile IV hydration and wellness therapies.',
+          'faq.1.q': 'Where do you perform at-home IV therapy sessions?',
+          'faq.1.a': 'We bring our mobile IV hydration, vitamin, and wellness service directly to your home, hotel, villa, or private residence, carrying sterile disposable supplies for a comfortable, discreet, and safe experience.',
+          'faq.2.q': 'Which cities in Colombia and Mexico do you cover at home?',
+          'faq.2.a': 'In Colombia we cover Medellín, Cartagena, and Bogotá. In Mexico we serve Mérida and Cancún / Riviera Maya.',
+          'faq.3.q': 'How long does a session at home, hotel, or office take?',
+          'faq.3.a': 'Most IV sessions take approximately 45 to 60 minutes (NAD+ infusions may run at a slower pace based on individual tolerance). Our certified specialist stays with you throughout the visit.',
+          'faq.4.q': 'What does the prior professional guidance and assessment involve?',
+          'faq.4.a': 'Before starting any elective wellness service, we review your general background, allergies, and hydration goals, and check basic parameters to confirm the selected formula suits you.',
+          'faq.5.q': 'How do I request information and book via WhatsApp?',
+          'faq.5.a': 'Tap any WhatsApp button or message +52 999 277 6901 directly. We respond promptly to guide you through our formulas, confirm availability in your area, and coordinate your visit.',
+          'cta.badge': 'At-Home Service · 🇨🇴 Medellín · Cartagena · Bogotá &nbsp;|&nbsp; 🇲🇽 Mérida · Cancún',
+          'cta.title': 'Ready to take care of yourself wherever you are?',
+          'cta.desc': 'Your well-being is one message away. We coordinate your therapy at your location with the discretion and quality you deserve.',
+          'cta.btn': 'Message on WhatsApp',
+          'footer.phrase': 'Your well-being and peace of mind are our priority.',
+          'footer.sub': 'Elective mobile IV hydration and wellness service at home across Colombia and Mexico.',
+          'footer.col1.title': 'Quick links',
+          'footer.col2.title': 'Service cities',
+          'footer.city.1': '🇨🇴 Medellín & surrounding areas (Colombia)',
+          'footer.city.2': '🇨🇴 Cartagena & area (Colombia)',
+          'footer.city.3': '🇨🇴 Bogotá D.C. (Colombia)',
+          'footer.city.4': '🇲🇽 Mérida & metro area (México)',
+          'footer.city.5': '🇲🇽 Cancún, Riviera Maya (México)',
+          'footer.col3.title': 'Direct contact',
+          'footer.col3.desc': 'Immediate response and at-home coordination via WhatsApp:',
+          'footer.col3.btn': 'Start WhatsApp chat →',
+          'footer.col4.title': 'Legal',
+          'legal.privacy': 'Privacy Notice',
+          'legal.terms': 'Terms of Service',
+          'legal.policies': 'Usage Policies',
+          'legal.disclaimer': 'Disclaimer',
+          'legal.emergency': 'Not a Medical Emergency Service',
+          'footer.copy': '© 2026 VITA IV THERAPY. All rights reserved.',
+          'footer.bottom': 'Elective mobile IV hydration and wellness nutrition service at home in Colombia and Mexico.',
+          'float.wa': 'Instant care · WhatsApp',
+          'modal.ok': 'Got it',
+          'wa.default': 'Hello. I would like information about at-home IV therapies.',
+          'wa.therapy': (name) => `Hello. I would like information about ${name} at home.`,
+          'wa.city': (city) => `Hello. I would like to check at-home IV therapy availability in ${city}.`
+        }
+      };
+
+      const legalTexts = {
+        es: {
+          privacidad: {
+            title: 'Aviso de Privacidad',
+            text: '<p>En <strong>VITA IV THERAPY</strong> resguardamos la confidencialidad de tus datos personales, dirección de atención domiciliaria e información compartida conforme a la legislación vigente en Colombia y México.</p><p>Los datos proporcionados por WhatsApp y durante la orientación profesional previa se utilizan exclusivamente para coordinar el servicio móvil de bienestar a domicilio y garantizar tu seguridad.</p>'
+          },
+          terminos: {
+            title: 'Términos de Servicio',
+            text: '<p><strong>VITA IV THERAPY</strong> ofrece un servicio móvil electivo de bienestar, hidratación y nutrición intravenosa a domicilio en ciudades seleccionadas de Colombia y México. Toda sesión se presta previa solicitud voluntaria del usuario, verificación de zona de cobertura y orientación profesional previa.</p><p>Nos reservamos el derecho de reprogramar o declinar la aplicación si en la valoración inicial se identifica alguna contraindicación o situación que requiera atención médica presencial.</p>'
+          },
+          politicas: {
+            title: 'Políticas de Uso',
+            text: '<p>La información publicada en este sitio web tiene carácter estrictamente informativo y educativo sobre nuestras fórmulas de hidratación, vitaminas y bienestar intravenoso a domicilio en Medellín, Cartagena, Bogotá, Mérida y Cancún.</p><p>La coordinación de visitas a domicilio, confirmación de disponibilidad geográfica y asesoría personalizada se realiza únicamente a través de nuestro canal oficial de WhatsApp (+52 999 277 6901).</p>'
+          },
+          descargo: {
+            title: 'Descargo de Responsabilidad',
+            text: '<p>Las terapias intravenosas ofrecidas por <strong>VITA IV THERAPY</strong> son servicios electivos enfocados en bienestar, hidratación y soporte nutricional a domicilio. Los resultados o sensaciones percibidas pueden variar según cada persona.</p><p>Nuestras fórmulas no tienen como finalidad diagnosticar, tratar, curar ni prevenir enfermedades, ni sustituyen la valoración o seguimiento médico profesional.</p>'
+          },
+          emergencia: {
+            title: 'No Emergencia Médica',
+            text: '<p><strong>AVISO IMPORTANTE:</strong> VITA IV THERAPY <strong>NO</strong> es un servicio de ambulancias, urgencias ni emergencias médicas.</p><p>Ante síntomas agudos, dolor en el pecho, dificultad respiratoria, deshidratación severa o cualquier emergencia médica, comunícate de inmediato con los servicios locales de emergencia o acude al centro de atención de urgencias más cercano.</p>'
+          }
+        },
+        en: {
+          privacidad: {
+            title: 'Privacy Notice',
+            text: '<p>At <strong>VITA IV THERAPY</strong>, we protect the confidentiality of your personal details, at-home visit address, and information shared in accordance with applicable regulations in Colombia and Mexico.</p><p>Information provided via WhatsApp and during prior professional guidance is used solely to coordinate mobile wellness visits at your location and support your safety.</p>'
+          },
+          terminos: {
+            title: 'Terms of Service',
+            text: '<p><strong>VITA IV THERAPY</strong> provides an elective mobile at-home IV hydration, vitamin, and wellness service in selected cities across Colombia and Mexico. Every session is subject to voluntary request, coverage verification, and prior professional guidance.</p><p>We reserve the right to reschedule or decline a visit if an initial review identifies a contraindication or need for in-person medical care.</p>'
+          },
+          politicas: {
+            title: 'Usage Policies',
+            text: '<p>Content on this website is provided for informational and educational purposes regarding our at-home IV hydration, vitamin, and wellness formulas in Medellín, Cartagena, Bogotá, Mérida, and Cancún.</p><p>Visit coordination, area availability checks, and personalized guidance take place exclusively through our official WhatsApp channel (+52 999 277 6901).</p>'
+          },
+          descargo: {
+            title: 'Disclaimer',
+            text: '<p>IV therapies offered by <strong>VITA IV THERAPY</strong> are elective services focused on at-home hydration, wellness, and nutritional support. Individual experiences and results may vary.</p><p>Our formulas are not intended to diagnose, treat, cure, or prevent any disease, nor do they replace professional medical evaluation or care.</p>'
+          },
+          emergencia: {
+            title: 'Not a Medical Emergency Service',
+            text: '<p><strong>IMPORTANT NOTICE:</strong> VITA IV THERAPY is <strong>NOT</strong> an ambulance, urgent care, or medical emergency service.</p><p>If you experience acute symptoms, chest pain, trouble breathing, severe dehydration, or any medical emergency, contact local emergency services immediately or visit the nearest urgent care facility.</p>'
+          }
+        }
+      };
+
+      let currentLang = 'es';
+      let currentLegalKey = null;
+
+      function buildWaUrl(text) {
+        return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+      }
+
+      function updateWhatsAppLinks(lang) {
+        const dict = translations[lang] || translations.es;
+
+        document.querySelectorAll('[data-wa-link]').forEach(el => {
+          el.setAttribute('href', buildWaUrl(dict['wa.default']));
+        });
+
+        document.querySelectorAll('[data-wa-therapy]').forEach(el => {
+          const therapyName = el.getAttribute('data-wa-therapy');
+          el.setAttribute('href', buildWaUrl(dict['wa.therapy'](therapyName)));
+        });
+
+        document.querySelectorAll('[data-wa-city]').forEach(el => {
+          const cityName = el.getAttribute('data-wa-city');
+          el.setAttribute('href', buildWaUrl(dict['wa.city'](cityName)));
+        });
+      }
+
+      function applyLanguage(lang) {
+        const targetLang = lang === 'en' ? 'en' : 'es';
+        currentLang = targetLang;
+        const dict = translations[targetLang];
+
+        document.documentElement.setAttribute('lang', targetLang);
+        document.title = dict.pageTitle;
+
+        const metaDesc = document.getElementById('meta-description');
+        const metaKeywords = document.getElementById('meta-keywords');
+        const ogTitle = document.getElementById('og-title');
+        const ogDesc = document.getElementById('og-description');
+        const ogLocale = document.getElementById('og-locale');
+        const twTitle = document.getElementById('twitter-title');
+        const twDesc = document.getElementById('twitter-description');
+        const heroH1 = document.getElementById('hero-h1');
+
+        if (metaDesc) metaDesc.setAttribute('content', dict.pageDesc);
+        if (metaKeywords) metaKeywords.setAttribute('content', dict.pageKeywords);
+        if (ogTitle) ogTitle.setAttribute('content', dict.pageTitle);
+        if (ogDesc) ogDesc.setAttribute('content', dict.pageDesc);
+        if (ogLocale) ogLocale.setAttribute('content', dict.ogLocale);
+        if (twTitle) twTitle.setAttribute('content', dict.pageTitle);
+        if (twDesc) twDesc.setAttribute('content', dict.pageDesc);
+        if (heroH1 && dict['hero.h1']) heroH1.innerHTML = dict['hero.h1'];
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (Object.prototype.hasOwnProperty.call(dict, key)) {
+            if (key === 'cov.mx.note' || key === 'cta.badge') {
+              el.innerHTML = dict[key];
+            } else {
+              el.textContent = dict[key];
+            }
+          }
+        });
+
+        document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+          const key = el.getAttribute('data-i18n-placeholder');
+          if (Object.prototype.hasOwnProperty.call(dict, key)) {
+            el.setAttribute('placeholder', dict[key]);
+          }
+        });
+
+        document.querySelectorAll('.lang-toggle-btn').forEach(btn => {
+          const btnLang = btn.getAttribute('data-lang-btn');
+          if (btnLang === targetLang) {
+            btn.classList.add('bg-brand', 'text-white', 'shadow-sm');
+            btn.classList.remove('text-slate-600', 'hover:text-deep');
+          } else {
+            btn.classList.remove('bg-brand', 'text-white', 'shadow-sm');
+            btn.classList.add('text-slate-600', 'hover:text-deep');
+          }
+        });
+
+        updateWhatsAppLinks(targetLang);
+
+        if (currentLegalKey && legalTexts[targetLang][currentLegalKey]) {
+          const modalTitle = document.getElementById('legal-modal-title');
+          const modalBody = document.getElementById('legal-modal-body');
+          if (modalTitle) modalTitle.textContent = legalTexts[targetLang][currentLegalKey].title;
+          if (modalBody) modalBody.innerHTML = legalTexts[targetLang][currentLegalKey].text;
+        }
+
+        try {
+          localStorage.setItem('vita_iv_lang', targetLang);
+        } catch (e) {
+          // Ignorar errores de almacenamiento restringido
+        }
+      }
+
+      document.addEventListener('DOMContentLoaded', () => {
+        // Idioma inicial: URL ?lang=, localStorage o navegador
+        let initialLang = 'es';
+        try {
+          const params = new URLSearchParams(window.location.search);
+          const urlLang = (params.get('lang') || '').toLowerCase();
+          const savedLang = localStorage.getItem('vita_iv_lang');
+          const browserLang = (navigator.language || '').toLowerCase();
+
+          if (urlLang === 'en' || urlLang === 'es') {
+            initialLang = urlLang;
+          } else if (savedLang === 'en' || savedLang === 'es') {
+            initialLang = savedLang;
+          } else if (browserLang.startsWith('en')) {
+            initialLang = 'en';
+          }
+        } catch (e) {
+          initialLang = 'es';
+        }
+
+        applyLanguage(initialLang);
+
+        document.querySelectorAll('.lang-toggle-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            applyLanguage(btn.getAttribute('data-lang-btn'));
+          });
+        });
+
+        // Menú móvil
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const iconOpen = document.getElementById('menu-icon-open');
+        const iconClose = document.getElementById('menu-icon-close');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function toggleMobileMenu() {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+          mobileMenuBtn.setAttribute('aria-expanded', String(isHidden));
+        }
+
+        if (mobileMenuBtn) {
+          mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+        }
+
+        mobileNavLinks.forEach(link => {
+          link.addEventListener('click', () => {
+            if (!mobileMenu.classList.contains('hidden')) {
+              toggleMobileMenu();
+            }
+          });
+        });
+
+        // Filtro por pestañas + Buscador rápido de las 12 tarjetas de terapias
+        const filterButtons = document.querySelectorAll('.therapy-filter-btn');
+        const therapyCards = document.querySelectorAll('.therapy-card');
+        const searchInput = document.getElementById('therapy-search');
+        const noTherapiesMsg = document.getElementById('no-therapies-msg');
+        let currentFilter = 'all';
+
+        function normalizeText(str) {
+          return (str || '')
+            .toLowerCase()
+            .normalize('NFD')
+            .replace(/[\u0300-\u036f]/g, '');
+        }
+
+        function applyTherapyFilters() {
+          const query = normalizeText(searchInput ? searchInput.value.trim() : '');
+          let visibleCount = 0;
+
+          therapyCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            const keywords = normalizeText(card.getAttribute('data-keywords'));
+            const cardText = normalizeText(card.textContent);
+
+            const matchesCategory = currentFilter === 'all' || category === currentFilter;
+            const matchesSearch = !query || cardText.includes(query) || keywords.includes(query);
+
+            if (matchesCategory && matchesSearch) {
+              card.classList.remove('hidden');
+              visibleCount++;
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+
+          if (noTherapiesMsg) {
+            noTherapiesMsg.classList.toggle('hidden', visibleCount > 0);
+          }
+        }
+
+        filterButtons.forEach(btn => {
+          btn.addEventListener('click', () => {
+            currentFilter = btn.getAttribute('data-filter');
+
+            filterButtons.forEach(b => {
+              b.classList.remove('bg-brand', 'text-white', 'shadow-sm');
+              b.classList.add('bg-brand-ice', 'text-slate-700', 'border', 'border-slate-200/80');
+            });
+            btn.classList.remove('bg-brand-ice', 'text-slate-700', 'border', 'border-slate-200/80');
+            btn.classList.add('bg-brand', 'text-white', 'shadow-sm');
+
+            applyTherapyFilters();
+          });
+        });
+
+        if (searchInput) {
+          searchInput.addEventListener('input', applyTherapyFilters);
+        }
+
+        // Modal informativo para enlaces legales
+        const legalModal = document.getElementById('legal-modal');
+        const legalModalTitle = document.getElementById('legal-modal-title');
+        const legalModalBody = document.getElementById('legal-modal-body');
+        const closeModalBtn = document.getElementById('close-legal-modal');
+        const okModalBtn = document.getElementById('ok-legal-modal');
+        const legalTriggers = document.querySelectorAll('.legal-trigger');
+
+        function openLegalModal(key) {
+          currentLegalKey = key;
+          const item = (legalTexts[currentLang] && legalTexts[currentLang][key]) || legalTexts.es[key];
+          if (!item) return;
+          legalModalTitle.textContent = item.title;
+          legalModalBody.innerHTML = item.text;
+          legalModal.classList.remove('hidden');
+          legalModal.classList.add('flex');
+        }
+
+        function closeLegalModal() {
+          currentLegalKey = null;
+          legalModal.classList.add('hidden');
+          legalModal.classList.remove('flex');
+        }
+
+        legalTriggers.forEach(trigger => {
+          trigger.addEventListener('click', () => {
+            openLegalModal(trigger.getAttribute('data-legal'));
+          });
+        });
+
+        closeModalBtn.addEventListener('click', closeLegalModal);
+        okModalBtn.addEventListener('click', closeLegalModal);
+        legalModal.addEventListener('click', (e) => {
+          if (e.target === legalModal) closeLegalModal();
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !legalModal.classList.contains('hidden')) {
+            closeLegalModal();
+          }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
