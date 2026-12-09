@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VITA IV THERAPY | Sueroterapia Intravenosa a Domicilio en México y Colombia</title>
-  <meta name="description" content="Sueroterapia intravenosa a domicilio en Mérida, Cancún, Medellín, Cartagena y más. Más de 30 fórmulas personalizadas con NAD+, Glutatión y Vitamina C aplicadas por enfermeros certificados 24/7." />
-  <meta name="keywords" content="sueroterapia a domicilio, terapia intravenosa, IV drip Mérida, IV drip Cancún, sueroterapia Medellín, sueroterapia Cartagena, NAD+, Glutatión, Vita IV Therapy" />
+  <title>VITA IV THERAPY | Sueroterapia Intravenosa a Domicilio 24/7 en Colombia y México</title>
+  <meta name="description" content="Sueroterapia intravenosa a domicilio 24/7 con respuesta inmediata en Colombia y México (Medellín, Cartagena, Bogotá, Cali, Mérida, Cancún). Más de 30 fórmulas personalizadas aplicadas por enfermeros certificados." />
+  <meta name="keywords" content="sueroterapia a domicilio Colombia, sueroterapia a domicilio México, terapia intravenosa 24/7, IV drip Medellín, IV drip Cartagena, IV drip Mérida, IV drip Cancún, NAD+, Glutatión, Vita IV Therapy" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://www.vitatherapyiv.com/" />
   <link rel="icon" type="image/webp" href="logo.webp" />
 
   <!-- Open Graph / Branding -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="VITA IV THERAPY | Menos prisa, más vida · Sueroterapia a Domicilio" />
-  <meta property="og:description" content="Infusiones intravenosas personalizadas de vitaminas, minerales y antioxidantes en tu casa, hotel, Airbnb u oficina en México y Colombia." />
+  <meta property="og:title" content="VITA IV THERAPY | Sueroterapia a Domicilio 24/7 · Colombia y México" />
+  <meta property="og:description" content="Atención 24/7 con respuesta inmediata. Infusiones intravenosas personalizadas de vitaminas, minerales y antioxidantes en Colombia y México." />
   <meta property="og:image" content="bolsa-logo.webp" />
   <meta property="og:url" content="https://www.vitatherapyiv.com/" />
 
@@ -33,14 +33,17 @@
     "image": "https://www.vitatherapyiv.com/enfermera-pacientes.webp",
     "telephone": "+52-999-277-6901",
     "email": "vitaivtherapy1@gmail.com",
-    "description": "Coordinación de servicios de bienestar y sueroterapia intravenosa a domicilio aplicada por enfermeros certificados en México y Colombia.",
+    "openingHours": "Mo-Su 00:00-23:59",
+    "description": "Coordinación 24/7 con respuesta inmediata de servicios de bienestar y sueroterapia intravenosa a domicilio aplicada por enfermeros certificados en Colombia y México.",
     "areaServed": [
-      {"@type": "City", "name": "Mérida"},
-      {"@type": "City", "name": "Cancún"},
+      {"@type": "Country", "name": "Colombia"},
+      {"@type": "Country", "name": "México"},
       {"@type": "City", "name": "Medellín"},
       {"@type": "City", "name": "Cartagena"},
       {"@type": "City", "name": "Bogotá"},
-      {"@type": "City", "name": "Cali"}
+      {"@type": "City", "name": "Cali"},
+      {"@type": "City", "name": "Mérida"},
+      {"@type": "City", "name": "Cancún"}
     ],
     "sameAs": [
       "https://www.instagram.com/p/De75U4ala00/",
@@ -185,14 +188,14 @@
       font-size: 0.85rem;
     }
 
-    /* HEADER FIJO */
+    /* HEADER FIJO: SOLO LOGO + SUEROTERAPIA A DOMICILIO (SIN TEXTO REPETIDO DE VITA) */
     header.site-header {
       position: fixed;
       top: 0;
       left: 0;
       width: 100%;
       z-index: 1000;
-      background: rgba(255, 255, 255, 0.95);
+      background: rgba(255, 255, 255, 0.96);
       backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border);
     }
@@ -201,7 +204,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 78px;
+      height: 80px;
       gap: 16px;
     }
 
@@ -214,33 +217,25 @@
     }
 
     .brand-logo img {
-      height: 50px;
+      height: 54px;
       width: auto;
       object-fit: contain;
     }
 
-    .brand-text {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.1;
-    }
-
-    .brand-text strong {
-      font-size: 1rem;
+    .brand-tagline {
+      font-size: 0.85rem;
       font-weight: 800;
-      letter-spacing: 0.04em;
-    }
-
-    .brand-text span {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      font-weight: 600;
+      color: var(--teal-primary);
+      letter-spacing: 0.02em;
+      border-left: 2px solid var(--border);
+      padding-left: 12px;
+      line-height: 1.2;
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 22px;
       list-style: none;
     }
 
@@ -299,21 +294,21 @@
     }
 
     main {
-      padding-top: 78px;
+      padding-top: 80px;
     }
 
     /* HERO EDITORIAL DE ALTA CONVERSIÓN */
     .hero-section {
       background: radial-gradient(circle at 80% 25%, #d6eff4 0%, #eef7f9 45%, #fbfcfc 100%);
-      padding: 54px 0 40px;
+      padding: 50px 0 40px;
       position: relative;
     }
 
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 40px;
-      align-items: center;
+    .hero-badges-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 18px;
     }
 
     .hero-pill {
@@ -322,13 +317,33 @@
       gap: 8px;
       background: #ffffff;
       border: 1px solid var(--border);
-      padding: 7px 16px;
+      padding: 7px 15px;
       border-radius: 999px;
       font-size: 0.82rem;
       font-weight: 700;
       color: var(--teal-deep);
       box-shadow: var(--shadow-sm);
-      margin-bottom: 18px;
+    }
+
+    .hero-pill-live {
+      background: var(--teal-deep);
+      color: #ffffff;
+      border-color: var(--teal-deep);
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.25);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 40px;
+      align-items: center;
     }
 
     .hero-title {
@@ -374,12 +389,12 @@
     }
 
     .trust-chip {
-      background: rgba(255, 255, 255, 0.85);
+      background: rgba(255, 255, 255, 0.88);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 7px 13px;
       font-size: 0.82rem;
-      font-weight: 600;
+      font-weight: 700;
       color: var(--teal-deep);
     }
 
@@ -410,7 +425,7 @@
       bottom: 14px;
       left: 14px;
       right: 14px;
-      background: rgba(255, 255, 255, 0.94);
+      background: rgba(255, 255, 255, 0.95);
       backdrop-filter: blur(8px);
       border-radius: 14px;
       padding: 12px 16px;
@@ -439,6 +454,7 @@
       font-size: 0.75rem;
       padding: 6px 12px;
       border-radius: 999px;
+      white-space: nowrap;
     }
 
     .bag-anatomy-card {
@@ -479,18 +495,18 @@
       text-transform: uppercase;
     }
 
-    /* Barra de métricas */
+    /* Barra de métricas destacando 24/7 Respuesta Inmediata + Colombia y México */
     .metrics-bar {
       margin-top: 34px;
       background: #ffffff;
-      border: 1px solid var(--border);
+      border: 1.5px solid #b6dce2;
       border-radius: var(--radius-lg);
-      padding: 20px 28px;
+      padding: 22px 28px;
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: 1.25fr 1fr 1fr;
       gap: 16px;
       text-align: center;
-      box-shadow: var(--shadow-sm);
+      box-shadow: var(--shadow-md);
     }
 
     .metric-item:not(:last-child) {
@@ -500,15 +516,19 @@
     .metric-item strong {
       display: block;
       font-family: var(--font-serif);
-      font-size: 2rem;
+      font-size: 2.05rem;
       color: var(--teal-deep);
       line-height: 1.1;
     }
 
+    .metric-item.highlight-247 strong {
+      color: var(--teal-primary);
+    }
+
     .metric-item span {
-      font-size: 0.85rem;
+      font-size: 0.88rem;
       color: var(--text-muted);
-      font-weight: 600;
+      font-weight: 700;
     }
 
     /* Marquesina continua de beneficios */
@@ -539,27 +559,32 @@
       100% { transform: translateX(-50%); }
     }
 
-    /* Manifiesto Gota Oscura */
+    /* MANIFIESTO INTERACTIVO ("Tu cuerpo no necesita más prisa...") */
     .manifesto-section {
-      background: var(--teal-deep);
+      background: radial-gradient(circle at 50% 20%, #0b4f58 0%, #063940 65%, #04282d 100%);
       color: #ffffff;
-      padding: 72px 0;
-      text-align: center;
+      padding: 76px 0;
       position: relative;
     }
 
+    .manifesto-interactive-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
     .drop-frame {
-      max-width: 780px;
-      margin: 0 auto;
-      padding: 40px 28px;
-      border-radius: 50% 50% 42% 42% / 58% 58% 36% 36%;
-      background: radial-gradient(circle, rgba(30, 167, 184, 0.22) 0%, rgba(11, 110, 121, 0.08) 70%);
-      border: 1px solid rgba(125, 211, 252, 0.28);
+      padding: 36px 32px;
+      border-radius: 28px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(103, 232, 249, 0.28);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.22);
     }
 
     .manifesto-text {
       font-family: var(--font-serif);
-      font-size: clamp(1.55rem, 3vw, 2.35rem);
+      font-size: clamp(1.5rem, 2.7vw, 2.15rem);
       line-height: 1.32;
       font-weight: 600;
     }
@@ -569,7 +594,77 @@
       font-style: italic;
     }
 
-    /* FÓRMULAS Y CATÁLOGO (30+ FÓRMULAS + 16 TERAPIAS POPULARES PRIMERO) */
+    .nutrient-explorer-card {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 26px;
+      backdrop-filter: blur(8px);
+    }
+
+    .nutrient-explorer-card h3 {
+      font-size: 1.05rem;
+      color: #67e8f9;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .nutrient-explorer-card > p {
+      font-size: 0.88rem;
+      color: #d6eef2;
+      margin-bottom: 14px;
+    }
+
+    .nutrient-pills-interactive {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .nut-pill-btn {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      color: #ffffff;
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .nut-pill-btn:hover,
+    .nut-pill-btn.active {
+      background: #67e8f9;
+      color: #063940;
+      border-color: #67e8f9;
+    }
+
+    .nutrient-detail-box {
+      background: rgba(4, 38, 43, 0.72);
+      border: 1px solid rgba(103, 232, 249, 0.35);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .nutrient-detail-box strong {
+      display: block;
+      color: #ffffff;
+      font-size: 0.98rem;
+      margin-bottom: 4px;
+    }
+
+    .nutrient-detail-box span {
+      font-size: 0.87rem;
+      color: #cbe6eb;
+      display: block;
+    }
+
+    /* FÓRMULAS Y CATÁLOGO */
     .formulas-section {
       padding: 72px 0;
       background: linear-gradient(180deg, var(--bg-blush) 0%, #ffffff 35%, var(--bg-cream) 100%);
@@ -592,7 +687,6 @@
       font-size: 1rem;
     }
 
-    /* Bloque de 30+ fórmulas, duración 45-90 min y tarifas personalizadas */
     .info-highlights-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -642,7 +736,6 @@
       color: var(--text-muted);
     }
 
-    /* Filtros de catálogo */
     .catalog-controls {
       display: flex;
       flex-wrap: wrap;
@@ -682,7 +775,6 @@
       border-color: var(--teal-primary);
     }
 
-    /* Grid de 16 terapias IV (Populares primero) */
     .formulas-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -777,7 +869,6 @@
       margin-top: 22px;
     }
 
-    /* Bloque de componentes destacados */
     .ingredients-panel {
       margin-top: 44px;
       background: #ffffff;
@@ -913,30 +1004,62 @@
       color: var(--text-muted);
     }
 
-    /* COBERTURA LOCAL SEO (MÉXICO · COLOMBIA + DESPLEGABLES POR BARRIO) */
+    /* COBERTURA LOCAL SEO INTERACTIVA (PRIMERO COLOMBIA, LUEGO MÉXICO) */
     .coverage-section {
       padding: 72px 0;
       background: var(--bg-ice);
+    }
+
+    .country-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 22px 0 26px;
+    }
+
+    .country-tab-btn {
+      background: #ffffff;
+      border: 1.5px solid var(--border);
+      color: var(--teal-deep);
+      padding: 10px 20px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .country-tab-btn.active,
+    .country-tab-btn:hover {
+      background: var(--teal-primary);
+      color: #ffffff;
+      border-color: var(--teal-primary);
     }
 
     .coverage-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 18px;
-      margin-top: 28px;
     }
 
     details.city-accordion {
       background: #ffffff;
-      border: 1px solid var(--border);
+      border: 1.5px solid var(--border);
       border-radius: var(--radius-md);
       padding: 18px 22px;
       box-shadow: var(--shadow-sm);
-      transition: border-color 0.2s;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    details.city-accordion.hidden-country {
+      display: none;
     }
 
     details.city-accordion[open] {
       border-color: var(--teal-primary);
+      box-shadow: var(--shadow-md);
     }
 
     details.city-accordion summary {
@@ -948,6 +1071,7 @@
       font-weight: 800;
       font-size: 1.06rem;
       color: var(--teal-deep);
+      gap: 10px;
     }
 
     details.city-accordion summary::-webkit-details-marker {
@@ -959,17 +1083,40 @@
       font-weight: 700;
       background: var(--teal-soft);
       color: var(--teal-primary);
-      padding: 4px 10px;
+      padding: 5px 12px;
       border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
     }
 
-    .zones-list {
+    .zones-chips-wrap {
       margin-top: 14px;
       padding-top: 14px;
       border-top: 1px solid var(--border);
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      line-height: 1.75;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .zone-chip-btn {
+      background: var(--bg-cream);
+      border: 1px solid var(--border);
+      color: var(--teal-deep);
+      font-family: var(--font-sans);
+      font-size: 0.81rem;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+
+    .zone-chip-btn:hover {
+      background: var(--teal-primary);
+      color: #ffffff;
+      border-color: var(--teal-primary);
     }
 
     .extra-coverage-box {
@@ -998,8 +1145,15 @@
       color: var(--teal-deep);
       font-size: 0.83rem;
       font-weight: 700;
-      padding: 5px 12px;
+      padding: 6px 13px;
       border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .city-pill:hover {
+      background: var(--teal-primary);
+      color: #ffffff;
     }
 
     /* NUESTRO COMPROMISO CON TU SEGURIDAD (6 PILARES) */
@@ -1042,7 +1196,7 @@
       color: var(--text-muted);
     }
 
-    /* VITA EN TU FEED + FAQ */
+    /* VITA EN TU FEED (CON ICONOS DE REDES) + FAQ */
     .social-faq-section {
       padding: 72px 0;
       background: linear-gradient(180deg, var(--bg-ice) 0%, #ffffff 100%);
@@ -1074,26 +1228,40 @@
     .social-grid-buttons {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      gap: 12px;
     }
 
     .social-card-link {
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
       background: rgba(255, 255, 255, 0.1);
-      border: 1px solid rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.22);
       color: #ffffff;
       text-decoration: none;
-      padding: 12px 16px;
-      border-radius: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
       font-weight: 700;
       font-size: 0.88rem;
-      transition: background 0.2s;
+      transition: all 0.2s;
     }
 
     .social-card-link:hover {
       background: var(--teal-primary);
+      transform: translateY(-2px);
+    }
+
+    .social-icon-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .social-svg {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
     }
 
     /* FAQ */
@@ -1227,7 +1395,7 @@
       font-size: inherit;
     }
 
-    /* FOOTER COMPLETO SIN RECORTES */
+    /* FOOTER SIN LOGO (SOLO TEXTO Y ENLACES) */
     footer.site-footer {
       background: #04262b;
       color: #cbd5e1;
@@ -1242,19 +1410,13 @@
       border-bottom: 1px solid rgba(255, 255, 255, 0.12);
     }
 
-    .footer-brand-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 12px;
-    }
-
-    .footer-brand-row img {
-      height: 44px;
-      width: auto;
-      background: #ffffff;
-      padding: 4px 8px;
-      border-radius: 8px;
+    .footer-title-text {
+      display: block;
+      color: #ffffff;
+      font-size: 1.15rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
     }
 
     .footer-col h4 {
@@ -1310,7 +1472,7 @@
     .footer-socials a {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
       padding: 8px 14px;
       border-radius: 999px;
       background: rgba(255, 255, 255, 0.1);
@@ -1455,6 +1617,7 @@
       }
 
       .hero-grid,
+      .manifesto-interactive-grid,
       .contact-grid,
       .feed-banner,
       .footer-top {
@@ -1472,7 +1635,7 @@
       .nav-links {
         display: none;
         position: absolute;
-        top: 78px;
+        top: 80px;
         left: 0;
         right: 0;
         background: #ffffff;
@@ -1496,7 +1659,8 @@
       .coverage-grid,
       .finder-options,
       .ingredients-cols,
-      .form-grid-2 {
+      .form-grid-2,
+      .social-grid-buttons {
         grid-template-columns: 1fr;
       }
 
@@ -1523,15 +1687,12 @@
 </head>
 <body>
 
-  <!-- ENCABEZADO FIJO CON LOGO ARRIBA -->
+  <!-- ENCABEZADO FIJO: SOLO LOGO + SUEROTERAPIA A DOMICILIO -->
   <header class="site-header">
     <div class="container nav-wrap">
-      <a href="#inicio" class="brand-logo" aria-label="VITA IV THERAPY Inicio">
-        <img src="logo.webp" alt="Logo VITA IV THERAPY" />
-        <div class="brand-text">
-          <strong>VITA IV THERAPY</strong>
-          <span data-i18n="brandSub">Sueroterapia a Domicilio</span>
-        </div>
+      <a href="#inicio" class="brand-logo" aria-label="Inicio Sueroterapia a Domicilio">
+        <img src="logo.webp" alt="Logo" />
+        <span class="brand-tagline" data-i18n="brandSub">Sueroterapia a Domicilio</span>
       </a>
 
       <nav aria-label="Menú principal">
@@ -1551,7 +1712,7 @@
           <button type="button" class="lang-btn active" id="btnEs" onclick="setLanguage('es')">ES</button>
           <button type="button" class="lang-btn" id="btnEn" onclick="setLanguage('en')">EN</button>
         </div>
-        <a href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20quiero%20reservar%20mi%20terapia" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="ctaReserveTherapy">
+        <a href="https://wa.me/529992776901?text=Hola%2C%20quiero%20reservar%20mi%20terapia%20intravenosa%20a%20domicilio" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="ctaReserveTherapy">
           Reservar terapia
         </a>
         <button type="button" class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Abrir menú">☰</button>
@@ -1565,20 +1726,24 @@
       <div class="container">
         <div class="hero-grid">
           <div>
-            <div class="hero-pill" data-i18n="heroBadge">💧 Servicio Privado 100% a Domicilio · México & Colombia</div>
+            <div class="hero-badges-row">
+              <span class="hero-pill" data-i18n="heroBadge">💧 Servicio Privado 100% a Domicilio · Colombia y México</span>
+              <span class="hero-pill hero-pill-live"><span class="live-dot"></span> Atención 24/7 · Respuesta Inmediata</span>
+            </div>
+
             <h1 class="serif-title hero-title" data-i18n="heroTitle">
               Menos prisa, <span class="serif-italic">más vida.</span>
             </h1>
             <div class="hero-wave" aria-hidden="true"></div>
             <p class="hero-lead" data-i18n="heroLead">
-              Infusiones intravenosas personalizadas de vitaminas, minerales y antioxidantes que rehidratan, revitalizan y fortalecen tu energía. Llegamos a tu casa, hotel, Airbnb, resort u oficina.
+              Infusiones intravenosas personalizadas de vitaminas, minerales y antioxidantes que rehidratan, revitalizan y fortalecen tu energía. Llegamos 24/7 con respuesta inmediata a tu casa, hotel, Airbnb, resort u oficina en Colombia y México.
             </p>
             <div class="hero-subpillars" data-i18n="heroPillars">
               Rehidrata · Revitaliza · Fortalece
             </div>
 
             <div class="hero-cta-row">
-              <a href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20quiero%20reservar%20mi%20terapia" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="ctaReserveTherapy">
+              <a href="https://wa.me/529992776901?text=Hola%2C%20quiero%20reservar%20mi%20terapia%20intravenosa%20a%20domicilio" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="ctaReserveTherapy">
                 Reservar terapia
               </a>
               <a href="#formulas" class="btn btn-secondary" data-i18n="ctaSeeFormulas">
@@ -1587,6 +1752,7 @@
             </div>
 
             <div class="hero-trust-strip">
+              <span class="trust-chip">⚡ Respuesta inmediata 24/7</span>
               <span class="trust-chip">✓ En tu ubicación privada</span>
               <span class="trust-chip">✓ Enfermeros certificados</span>
               <span class="trust-chip">✓ Insumos estériles de un solo uso</span>
@@ -1599,8 +1765,8 @@
               <img src="enfermera-pacientes.webp" alt="Sesión de terapia intravenosa a domicilio con enfermeras certificadas VITA IV THERAPY" />
               <div class="hero-photo-overlay">
                 <div>
-                  <strong>Atención Privada a Domicilio</strong>
-                  <span>Valoración previa · Protocolos estrictos de bioseguridad</span>
+                  <strong>Atención Privada a Domicilio 24/7</strong>
+                  <span>Respuesta inmediata · Protocolos estrictos de bioseguridad</span>
                 </div>
                 <span class="concierge-pill">Concierge IV</span>
               </div>
@@ -1611,7 +1777,7 @@
               <div>
                 <strong style="color: var(--teal-deep); font-size: 0.95rem;">Nutrición celular directo al torrente sanguíneo</strong>
                 <p style="font-size: 0.82rem; color: var(--text-muted); margin-top: 2px;">
-                  Fórmulas preparadas según tus objetivos con respuesta inmediata por WhatsApp.
+                  Fórmulas preparadas según tus objetivos con coordinación inmediata por WhatsApp.
                 </p>
                 <div class="nutrient-tags">
                   <span class="nutrient-tag">Vitaminas</span>
@@ -1625,19 +1791,19 @@
           </div>
         </div>
 
-        <!-- Barra de métricas -->
+        <!-- Barra de métricas destacando 24/7 Respuesta Inmediata + Colombia y México -->
         <div class="metrics-bar">
-          <div class="metric-item">
-            <strong>24/7</strong>
-            <span>Atención con respuesta inmediata</span>
+          <div class="metric-item highlight-247">
+            <strong>24/7 Respuesta Inmediata</strong>
+            <span>Coordinación activa todo el día, todos los días</span>
           </div>
           <div class="metric-item">
-            <strong>2 Países</strong>
-            <span>México y Colombia</span>
+            <strong>Colombia y México</strong>
+            <span>Medellín, Cartagena, Bogotá, Cali, Mérida, Cancún</span>
           </div>
           <div class="metric-item">
-            <strong>30+</strong>
-            <span>Fórmulas personalizadas disponibles</span>
+            <strong>30+ Fórmulas</strong>
+            <span>Infusiones personalizadas a domicilio</span>
           </div>
         </div>
       </div>
@@ -1646,20 +1812,46 @@
     <!-- MARQUESINA DE BENEFICIOS -->
     <div class="marquee-strip" aria-hidden="true">
       <div class="marquee-track">
-        <span>Hidratación</span>•<span>Energía</span>•<span>Piel luminosa</span>•<span>Calma</span>•<span>Defensas</span>•<span>Rendimiento</span>•
-        <span>Hidratación</span>•<span>Energía</span>•<span>Piel luminosa</span>•<span>Calma</span>•<span>Defensas</span>•<span>Rendimiento</span>•
+        <span>Atención 24/7</span>•<span>Respuesta Inmediata</span>•<span>Hidratación</span>•<span>Energía</span>•<span>Piel luminosa</span>•<span>Calma</span>•<span>Defensas</span>•<span>Rendimiento</span>•
+        <span>Atención 24/7</span>•<span>Respuesta Inmediata</span>•<span>Hidratación</span>•<span>Energía</span>•<span>Piel luminosa</span>•<span>Calma</span>•<span>Defensas</span>•<span>Rendimiento</span>•
       </div>
     </div>
 
-    <!-- MANIFIESTO GOTA OSCURA -->
+    <!-- MANIFIESTO INTERACTIVO ("Tu cuerpo no necesita más prisa...") -->
     <section class="manifesto-section">
       <div class="container">
-        <div class="drop-frame">
-          <p class="manifesto-text">
-            Tu cuerpo no necesita más prisa. Necesita nutrientes que lleguen <em>directo al torrente sanguíneo</em>. En VITA IV THERAPY llevamos fórmulas intravenosas de vitaminas, minerales y antioxidantes hasta donde estés, con atención profesional, responsable y de calidad. <em>Elige calma. Elige Vita.</em>
-          </p>
-          <div style="margin-top: 24px;">
-            <a href="#cobertura" class="btn btn-light">Llevar VITA hasta mí</a>
+        <div class="manifesto-interactive-grid">
+          <div class="drop-frame">
+            <span class="eyebrow" style="color: #67e8f9;">Absorción directa · Bienestar sin espera</span>
+            <p class="manifesto-text">
+              Tu cuerpo no necesita más prisa. Necesita nutrientes que lleguen <em>directo al torrente sanguíneo</em>. En VITA IV THERAPY llevamos fórmulas intravenosas de vitaminas, minerales y antioxidantes hasta donde estés, con atención profesional, responsable y de calidad. <em>Elige calma. Elige Vita.</em>
+            </p>
+            <div style="margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px;">
+              <a href="#cobertura" class="btn btn-light">Llevar VITA hasta mí</a>
+              <a href="https://wa.me/529992776901?text=Hola%2C%20quiero%20llevar%20VITA%20hasta%20m%C3%AD%20hoy" target="_blank" rel="noopener noreferrer" class="btn btn-primary">💬 Respuesta inmediata 24/7</a>
+            </div>
+          </div>
+
+          <!-- Explorador interactivo dentro del manifiesto -->
+          <div class="nutrient-explorer-card">
+            <h3>Explora qué llega directo a tu cuerpo</h3>
+            <p>Toca cada grupo de nutrientes para descubrir cómo actúa en tu organismo y qué fórmula te recomendamos:</p>
+
+            <div class="nutrient-pills-interactive">
+              <button type="button" class="nut-pill-btn active" onclick="showManifestoNutrient(this, 'Vitaminas de alta biodisponibilidad', 'Complejo B, B12 y Megadosis de Vitamina C que impulsan tu energía celular, enfoque mental y sistema inmune sin pérdidas digestivas.', 'VITA ENERGY BOOST')">Vitaminas</button>
+              <button type="button" class="nut-pill-btn" onclick="showManifestoNutrient(this, 'Minerales y Electrolitos Esenciales', 'Magnesio, Zinc y electrolitos balanceados para rehidratar profundamente, aliviar tensión muscular y recuperar el equilibrio tras viajes o deporte.', 'VITA HYDRATION PRO')">Minerales</button>
+              <button type="button" class="nut-pill-btn" onclick="showManifestoNutrient(this, 'Antioxidantes Celulares (NAD+ y Glutatión)', 'Combaten el estrés oxidativo, favorecen la limpieza interna, aportan luminosidad a la piel y promueven la renovación celular.', 'VITA GLUTATHIONE RADIANCE')">Antioxidantes</button>
+              <button type="button" class="nut-pill-btn" onclick="showManifestoNutrient(this, 'Aminoácidos y Oligoelementos', 'L-Carnitina y cofactores metabólicos diseñados para optimizar la recuperación física, el rendimiento y la vitalidad sostenida.', 'VITA PERFORMANCE MAX')">Aminoácidos</button>
+            </div>
+
+            <div class="nutrient-detail-box" id="manifestoNutrientBox">
+              <strong id="mNutTitle">Vitaminas de alta biodisponibilidad</strong>
+              <span id="mNutDesc">Complejo B, B12 y Megadosis de Vitamina C que impulsan tu energía celular, enfoque mental y sistema inmune sin pérdidas digestivas.</span>
+            </div>
+
+            <button type="button" class="btn btn-light btn-sm" id="mNutBookBtn" onclick="bookFormula('VITA ENERGY BOOST')" style="width: 100%;">
+              Reservar fórmula con Vitaminas →
+            </button>
           </div>
         </div>
       </div>
@@ -1672,16 +1864,16 @@
           <span class="eyebrow">Fórmulas Personalizadas · Las Más Populares</span>
           <h2 class="serif-title">Más de 30 fórmulas <span class="serif-italic">disponibles.</span></h2>
           <p>
-            Contamos con más de 30 fórmulas personalizadas adaptadas a cada momento de tu vida. Explora nuestras terapias más solicitadas o consúltalas directamente por WhatsApp.
+            Contamos con más de 30 fórmulas personalizadas adaptadas a cada momento de tu vida. Explora nuestras terapias más solicitadas o consúltalas directamente por WhatsApp con respuesta inmediata 24/7.
           </p>
           <div style="margin-top: 18px;">
-            <a href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20me%20gustar%C3%ADa%20descubrir%20todas%20sus%20f%C3%B3rmulas%20disponibles" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <a href="https://wa.me/529992776901?text=Hola%2C%20me%20gustar%C3%ADa%20descubrir%20todas%20sus%20f%C3%B3rmulas%20disponibles" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
               💬 Descubrir nuestras fórmulas
             </a>
           </div>
         </div>
 
-        <!-- 3 Tarjetas de información clave solicitadas -->
+        <!-- 3 Tarjetas de información clave -->
         <div class="info-highlights-grid">
           <article class="highlight-card">
             <div class="highlight-icon">⏱</div>
@@ -1691,9 +1883,9 @@
           </article>
 
           <article class="highlight-card">
-            <div class="highlight-icon">💬</div>
+            <div class="highlight-icon">⚡</div>
             <h3>Tarifas, disponibilidad y detalles completos</h3>
-            <div class="big-stat">Atención personalizada</div>
+            <div class="big-stat">Respuesta inmediata 24/7</div>
             <p>Se comparten de forma personalizada a través de WhatsApp para ofrecerte la información más adecuada para tu caso.</p>
           </article>
 
@@ -1701,7 +1893,7 @@
             <div class="highlight-icon">✨</div>
             <h3>Variedad clínica de bienestar</h3>
             <div class="big-stat">Más de 30 fórmulas disponibles</div>
-            <p>Consúltalas directamente por WhatsApp para recibir orientación según tu ubicación y objetivo.</p>
+            <p>Consúltalas directamente por WhatsApp para recibir orientación según tu ubicación en Colombia o México.</p>
           </article>
         </div>
 
@@ -1714,7 +1906,7 @@
             <button type="button" class="filter-btn" data-filter="piel">Piel, Detox & NAD+</button>
             <button type="button" class="filter-btn" data-filter="defensas">Inmunidad & Bienestar</button>
           </div>
-          <a href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20quiero%20consultar%20las%2030%2B%20f%C3%B3rmulas%20disponibles" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+          <a href="https://wa.me/529992776901?text=Hola%2C%20quiero%20consultar%20las%2030%2B%20f%C3%B3rmulas%20disponibles" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
             Descubrir nuestras fórmulas
           </a>
         </div>
@@ -1964,7 +2156,7 @@
               Descubre algunos de los componentes más solicitados en nuestras terapias IV: <strong>Glutatión, Vitamina C en Megadosis, NAD+, Complejo B, Vitamina B12</strong>, minerales, antioxidantes y electrolitos esenciales. Nuestras fórmulas están diseñadas para quienes buscan bienestar integral, hidratación avanzada y respaldo nutricional de confianza, acompañados de una experiencia cuidadosamente diseñada para adaptarse a tu estilo de vida.
             </p>
             <p>
-              Son la elección preferida de viajeros, ejecutivos, deportistas y personas con rutinas exigentes que desean complementar sus niveles de energía, vitalidad, recuperación, hidratación profunda y apoyo para la función inmunológica. En <strong>VITA IV THERAPY</strong> llevamos la experiencia directamente a ti, atendiendo en hoteles, resorts, villas, alojamientos vacacionales, residencias y oficinas.
+              Son la elección preferida de viajeros, ejecutivos, deportistas y personas con rutinas exigentes que desean complementar sus niveles de energía, vitalidad, recuperación, hidratación profunda y apoyo para la función inmunológica. En <strong>VITA IV THERAPY</strong> llevamos la experiencia directamente a ti 24/7, atendiendo en hoteles, resorts, villas, alojamientos vacacionales, residencias y oficinas en Colombia y México.
             </p>
           </div>
         </div>
@@ -1980,7 +2172,7 @@
             ¿Qué necesitas hoy? <span class="serif-italic">Encuentra tu Vita.</span>
           </h2>
           <p style="color: var(--text-muted); margin-top: 6px;">
-            Selecciona cómo te sientes hoy para recomendarte una de nuestras fórmulas más solicitadas o recibir asesoría directa por WhatsApp:
+            Selecciona cómo te sientes hoy para recomendarte una de nuestras fórmulas más solicitadas o recibir asesoría con respuesta inmediata por WhatsApp:
           </p>
 
           <div class="finder-options">
@@ -2029,13 +2221,13 @@
         <div class="section-head-center">
           <span class="eyebrow">Tu infusión, paso a paso</span>
           <h2 class="serif-title">Así llega <span class="serif-italic">Vita</span> a ti</h2>
-          <p>Un proceso simple, discreto y seguro en tu casa, hotel, villa, Airbnb u oficina.</p>
+          <p>Un proceso simple, discreto y seguro en tu casa, hotel, villa, Airbnb u oficina en Colombia y México.</p>
         </div>
 
         <div class="steps-grid">
           <article class="step-card">
             <span class="step-num">1</span>
-            <h3>Escríbenos</h3>
+            <h3>Escríbenos 24/7</h3>
             <p>Cuéntanos por WhatsApp cómo te sientes y dónde estás. Atendemos las 24 horas con respuesta inmediata.</p>
           </article>
           <article class="step-card">
@@ -2061,79 +2253,136 @@
       </div>
     </section>
 
-    <!-- COBERTURA LOCAL SEO (MÉXICO · COLOMBIA + DESPLEGABLES POR CIUDAD Y BARRIO) -->
+    <!-- COBERTURA LOCAL SEO INTERACTIVA (PRIMERO COLOMBIA, LUEGO MÉXICO) -->
     <section id="cobertura" class="coverage-section">
       <div class="container">
         <div class="section-head-center">
           <span class="eyebrow">Cobertura</span>
-          <h2 class="serif-title">México · <span class="serif-italic">Colombia</span></h2>
+          <h2 class="serif-title">Colombia · <span class="serif-italic">México</span></h2>
           <p style="font-size: 1.08rem; font-weight: 700; color: var(--teal-deep);">
-            Mérida, Cancún, Medellín, Cartagena... y más
+            Medellín, Cartagena, Mérida, Cancún... y más
           </p>
           <p style="margin-top: 6px;">
-            Haz clic en cada ciudad para desplegar las principales zonas y barrios donde llegamos a domicilio, hotel, resort u oficina.
+            Filtra por país o despliega cada ciudad y haz clic en tu barrio o zona para consultar disponibilidad inmediata 24/7.
           </p>
+        </div>
+
+        <!-- Filtros interactivos de país -->
+        <div class="country-tabs" role="group" aria-label="Filtrar cobertura por país">
+          <button type="button" class="country-tab-btn active" onclick="filterCountry('all', this)">🇨🇴 🇲🇽 Todos los países</button>
+          <button type="button" class="country-tab-btn" onclick="filterCountry('colombia', this)">🇨🇴 Colombia</button>
+          <button type="button" class="country-tab-btn" onclick="filterCountry('mexico', this)">🇲🇽 México</button>
         </div>
 
         <div class="coverage-grid">
-          <!-- Mérida / Yucatán -->
-          <details class="city-accordion" open>
-            <summary>
-              <span>🇲🇽 Mérida / Yucatán</span>
-              <span class="accordion-badge">Ver zonas (19)</span>
-            </summary>
-            <div class="zones-list">
-              Yucatán Country Club • Cabo Norte • Paseo de Montejo • Centro Histórico • Santa Gertrudis Copó • Temozón Norte • Montebello • Montecristo • Altabrisa • Club de Golf La Ceiba • San Ramón Norte • Benito Juárez Norte • Campestre • Vía Montejo • Montes de Amé • Xcanatún • Cholul • Conkal • Zona Costera (Chuburná Puerto hasta Chicxulub Puerto)
-            </div>
-          </details>
-
-          <!-- Cancún -->
-          <details class="city-accordion" open>
-            <summary>
-              <span>🇲🇽 Cancún</span>
-              <span class="accordion-badge">Ver zonas (12)</span>
-            </summary>
-            <div class="zones-list">
-              Zona Hotelera • Puerto Cancún • Costa Mujeres • Playa Mujeres • Puerto Juárez • Las Américas • Residencial Cumbres • Aqua Residencial • Lagos del Sol • Isla Dorada • Pok Ta Pok • Bonfil
-            </div>
-          </details>
-
-          <!-- Medellín -->
-          <details class="city-accordion">
+          <!-- 1. Medellín (Colombia primero) -->
+          <details class="city-accordion" data-country="colombia" open>
             <summary>
               <span>🇨🇴 Medellín</span>
-              <span class="accordion-badge">Ver zonas (12)</span>
+              <span class="accordion-badge">Desplegar ubicaciones (12) ▾</span>
             </summary>
-            <div class="zones-list">
-              El Poblado • Provenza • Milla de Oro • Laureles • Envigado • Sabaneta • Belén • Las Palmas • Ciudad del Río • El Tesoro • Loma de los Parra • Loma de los González
+            <div class="zones-chips-wrap">
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'El Poblado')">El Poblado</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Provenza')">Provenza</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Milla de Oro')">Milla de Oro</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Laureles')">Laureles</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Envigado')">Envigado</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Sabaneta')">Sabaneta</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Belén')">Belén</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Las Palmas')">Las Palmas</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Ciudad del Río')">Ciudad del Río</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'El Tesoro')">El Tesoro</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Loma de los Parra')">Loma de los Parra</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Medellín (Colombia)', 'Loma de los González')">Loma de los González</button>
             </div>
           </details>
 
-          <!-- Cartagena -->
-          <details class="city-accordion">
+          <!-- 2. Cartagena (Colombia primero) -->
+          <details class="city-accordion" data-country="colombia" open>
             <summary>
               <span>🇨🇴 Cartagena</span>
-              <span class="accordion-badge">Ver zonas (11)</span>
+              <span class="accordion-badge">Desplegar ubicaciones (11) ▾</span>
             </summary>
-            <div class="zones-list">
-              Bocagrande • Castillogrande • El Laguito • Centro Histórico • Getsemaní • Manga • Serena del Mar • Zona Norte • Morros • Manzanillo del Mar • La Boquilla
+            <div class="zones-chips-wrap">
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'Bocagrande')">Bocagrande</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'Castillogrande')">Castillogrande</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'El Laguito')">El Laguito</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'Centro Histórico')">Centro Histórico</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'Getsemaní')">Getsemaní</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'Manga')">Manga</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'Serena del Mar')">Serena del Mar</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'Zona Norte')">Zona Norte</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'Morros')">Morros</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'Manzanillo del Mar')">Manzanillo del Mar</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cartagena (Colombia)', 'La Boquilla')">La Boquilla</button>
+            </div>
+          </details>
+
+          <!-- 3. Mérida / Yucatán (México) -->
+          <details class="city-accordion" data-country="mexico">
+            <summary>
+              <span>🇲🇽 Mérida / Yucatán</span>
+              <span class="accordion-badge">Desplegar ubicaciones (19) ▾</span>
+            </summary>
+            <div class="zones-chips-wrap">
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Yucatán Country Club')">Yucatán Country Club</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Cabo Norte')">Cabo Norte</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Paseo de Montejo')">Paseo de Montejo</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Centro Histórico')">Centro Histórico</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Santa Gertrudis Copó')">Santa Gertrudis Copó</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Temozón Norte')">Temozón Norte</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Montebello')">Montebello</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Montecristo')">Montecristo</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Altabrisa')">Altabrisa</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Club de Golf La Ceiba')">Club de Golf La Ceiba</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'San Ramón Norte')">San Ramón Norte</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Benito Juárez Norte')">Benito Juárez Norte</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Campestre')">Campestre</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Vía Montejo')">Vía Montejo</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Montes de Amé')">Montes de Amé</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Xcanatún')">Xcanatún</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Cholul')">Cholul</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Conkal')">Conkal</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Mérida / Yucatán (México)', 'Zona Costera (Chuburná Puerto hasta Chicxulub Puerto)')">Zona Costera (Chuburná Puerto hasta Chicxulub Puerto)</button>
+            </div>
+          </details>
+
+          <!-- 4. Cancún (México) -->
+          <details class="city-accordion" data-country="mexico">
+            <summary>
+              <span>🇲🇽 Cancún</span>
+              <span class="accordion-badge">Desplegar ubicaciones (12) ▾</span>
+            </summary>
+            <div class="zones-chips-wrap">
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Zona Hotelera')">Zona Hotelera</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Puerto Cancún')">Puerto Cancún</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Costa Mujeres')">Costa Mujeres</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Playa Mujeres')">Playa Mujeres</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Puerto Juárez')">Puerto Juárez</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Las Américas')">Las Américas</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Residencial Cumbres')">Residencial Cumbres</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Aqua Residencial')">Aqua Residencial</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Lagos del Sol')">Lagos del Sol</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Isla Dorada')">Isla Dorada</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Pok Ta Pok')">Pok Ta Pok</button>
+              <button type="button" class="zone-chip-btn" onclick="consultZone('Cancún / Quintana Roo (México)', 'Bonfil')">Bonfil</button>
             </div>
           </details>
         </div>
 
-        <!-- También atendemos + CTA de ubicación -->
+        <!-- También atendemos (Primero Colombia, luego México) + CTA -->
         <div class="extra-coverage-box">
           <div>
             <strong style="color: var(--teal-deep); font-size: 1rem;">También atendemos:</strong>
             <div class="extra-cities-tags">
-              <span class="city-pill">🇨🇴 Bogotá</span>
-              <span class="city-pill">🇨🇴 Cali</span>
-              <span class="city-pill">🇲🇽 Otras zonas de Yucatán</span>
-              <span class="city-pill">🇲🇽 Otras zonas de Quintana Roo</span>
+              <button type="button" class="city-pill" onclick="consultZone('Bogotá (Colombia)', 'Zona solicitada')">🇨🇴 Bogotá</button>
+              <button type="button" class="city-pill" onclick="consultZone('Cali (Colombia)', 'Zona solicitada')">🇨🇴 Cali</button>
+              <button type="button" class="city-pill" onclick="consultZone('Mérida / Yucatán (México)', 'Otras zonas de Yucatán')">🇲🇽 Otras zonas de Yucatán</button>
+              <button type="button" class="city-pill" onclick="consultZone('Cancún / Quintana Roo (México)', 'Otras zonas de Quintana Roo')">🇲🇽 Otras zonas de Quintana Roo</button>
             </div>
           </div>
 
-          <a href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20quiero%20consultar%20disponibilidad%20en%20mi%20ubicaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+          <a href="https://wa.me/529992776901?text=Hola%2C%20quiero%20consultar%20disponibilidad%20en%20mi%20ubicaci%C3%B3n" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
             📍 Consulta disponibilidad en tu ubicación
           </a>
         </div>
@@ -2185,16 +2434,15 @@
       </div>
     </section>
 
-    <!-- VITA EN TU FEED (REDES SOCIALES) + PREGUNTAS FRECUENTES -->
+    <!-- VITA EN TU FEED (CON ICONOS DE REDES) + PREGUNTAS FRECUENTES -->
     <section id="faq" class="social-faq-section">
       <div class="container">
-        <!-- Vita en tu feed -->
         <div class="feed-banner">
           <div>
             <span class="eyebrow" style="color: #67e8f9;">Vita en tu feed</span>
-            <h2 class="serif-title">Conoce nuestras sesiones reales, tips de hidratación y bienestar en México y Colombia</h2>
+            <h2 class="serif-title">Conoce nuestras sesiones reales, tips de hidratación y bienestar en Colombia y México</h2>
             <p>
-              Conecta con nuestra comunidad en Instagram, TikTok, Facebook y Snapchat para ver cómo llevamos la experiencia VITA a domicilios, hoteles y eventos.
+              Conecta con nuestra comunidad en Instagram, TikTok, Facebook y Snapchat
             </p>
             <a href="https://www.instagram.com/p/De75U4ala00/" target="_blank" rel="noopener noreferrer" class="btn btn-light">
               Síguenos para conocer la experiencia VITA
@@ -2202,20 +2450,49 @@
           </div>
 
           <div class="social-grid-buttons">
+            <!-- Instagram -->
             <a href="https://www.instagram.com/p/De75U4ala00/" target="_blank" rel="noopener noreferrer" class="social-card-link">
-              <span>Instagram</span>
+              <span class="social-icon-left">
+                <svg class="social-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+                </svg>
+                <span>Instagram</span>
+              </span>
               <span>@vitaivtherapy1 ↗</span>
             </a>
+
+            <!-- TikTok -->
             <a href="https://www.tiktok.com/@vitaivtherapy1?_r=1&_t=ZS-9C2STJqYB7d" target="_blank" rel="noopener noreferrer" class="social-card-link">
-              <span>TikTok</span>
+              <span class="social-icon-left">
+                <svg class="social-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                </svg>
+                <span>TikTok</span>
+              </span>
               <span>@vitaivtherapy1 ↗</span>
             </a>
+
+            <!-- Facebook -->
             <a href="https://www.facebook.com/VitaIVTherapy1?locale=es_LA" target="_blank" rel="noopener noreferrer" class="social-card-link">
-              <span>Facebook</span>
+              <span class="social-icon-left">
+                <svg class="social-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/>
+                </svg>
+                <span>Facebook</span>
+              </span>
               <span>VitaIVTherapy1 ↗</span>
             </a>
+
+            <!-- Snapchat -->
             <a href="https://www.snapchat.com/add/vitaivtherapy1?share_id=lvn5b1-DeBc&locale=es-CO" target="_blank" rel="noopener noreferrer" class="social-card-link">
-              <span>Snapchat</span>
+              <span class="social-icon-left">
+                <svg class="social-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2c-3.1 0-5.4 2.2-5.4 5.3 0 .8.1 1.6.3 2.2-.3.2-.7.3-1.1.3-.5 0-.9.3-1 .8-.1.5.2 1 .7 1.2.6.2 1.1.5 1.2.8.1.3-.3 1.2-1.8 2.1-.6.4-1.3.7-2 .9-.4.1-.7.5-.6.9.1.4.4.7.9.8 1.2.2 2.1.5 2.5 1.2.2.4.4.8.9.8.4 0 .9-.2 1.6-.2.9 0 1.9.6 3.8.6s2.9-.6 3.8-.6c.7 0 1.2.2 1.6.2.5 0 .7-.4.9-.8.4-.7 1.3-1 2.5-1.2.5-.1.8-.4.9-.8.1-.4-.2-.8-.6-.9-.7-.2-1.4-.5-2-.9-1.5-.9-1.9-1.8-1.8-2.1.1-.3.6-.6 1.2-.8.5-.2.8-.7.7-1.2-.1-.5-.5-.8-1-.8-.4 0-.8-.1-1.1-.3.2-.6.3-1.4.3-2.2C17.4 4.2 15.1 2 12 2z"/>
+                </svg>
+                <span>Snapchat</span>
+              </span>
               <span>@vitaivtherapy1 ↗</span>
             </a>
           </div>
@@ -2245,7 +2522,7 @@
           <details class="faq-item">
             <summary>¿Dónde puedo conocer las tarifas y las más de 30 fórmulas?</summary>
             <p>
-              Las tarifas, disponibilidad y detalles completos de nuestras más de 30 fórmulas personalizadas se comparten de forma personalizada a través de WhatsApp para ofrecerte la información más adecuada según tu ciudad y objetivo.
+              Las tarifas, disponibilidad y detalles completos de nuestras más de 30 fórmulas personalizadas se comparten de forma personalizada a través de WhatsApp con respuesta inmediata 24/7 para ofrecerte la información más adecuada según tu ciudad y objetivo.
             </p>
           </details>
 
@@ -2263,27 +2540,27 @@
     <section id="contacto" class="contact-section">
       <div class="container contact-grid">
         <div class="contact-box">
-          <span class="eyebrow" style="color: #67e8f9;">Reservas y Contacto · 24/7</span>
+          <span class="eyebrow" style="color: #67e8f9;">Reservas y Contacto · 24/7 Respuesta Inmediata</span>
           <h2 class="serif-title">Agenda tu sesión de bienestar en tu ubicación</h2>
           <p>
-            Atención privada en residencias, hoteles, resorts, villas, Airbnb y oficinas en México y Colombia.
+            Atención privada 24/7 en residencias, hoteles, resorts, villas, Airbnb y oficinas en Colombia y México.
           </p>
 
           <ul class="contact-details">
+            <li>⚡ <strong>Disponibilidad:</strong> Trabajamos 24/7 con respuesta inmediata.</li>
             <li>💬 <strong>WhatsApp de Reservas:</strong> <a href="https://wa.me/529992776901" target="_blank" rel="noopener noreferrer">+52 (999) 277-6901</a></li>
             <li>✉️ <strong>Correo Electrónico:</strong> <a href="mailto:vitaivtherapy1@gmail.com">vitaivtherapy1@gmail.com</a></li>
-            <li>📍 <strong>Cobertura Principal:</strong> Mérida, Cancún, Medellín, Cartagena, Bogotá, Cali y más.</li>
-            <li>🩺 <strong>Modalidad:</strong> Terapia IV móvil aplicada por enfermeros certificados con valoración previa.</li>
+            <li>📍 <strong>Cobertura Principal:</strong> Medellín, Cartagena, Bogotá, Cali (Colombia) | Mérida, Cancún (México).</li>
           </ul>
 
-          <a href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20quiero%20reservar%20una%20terapia%20intravenosa%20a%20domicilio" target="_blank" rel="noopener noreferrer" class="btn btn-light">
-            💬 Hablar por WhatsApp ahora
+          <a href="https://wa.me/529992776901?text=Hola%2C%20quiero%20reservar%20una%20terapia%20intravenosa%20a%20domicilio" target="_blank" rel="noopener noreferrer" class="btn btn-light">
+            💬 Hablar por WhatsApp ahora (24/7)
           </a>
         </div>
 
         <form class="booking-card" id="bookingForm">
           <h3>Reserva tu Terapia IV</h3>
-          <p>Selecciona tu ciudad y fórmula para iniciar tu coordinación directa por WhatsApp.</p>
+          <p>Selecciona tu ciudad y fórmula para recibir respuesta inmediata por WhatsApp.</p>
 
           <div class="form-grid-2">
             <div class="field">
@@ -2293,12 +2570,12 @@
             <div class="field">
               <label for="clientCity">Ciudad / Ubicación</label>
               <select id="clientCity">
-                <option value="Mérida / Yucatán (México)">Mérida / Yucatán (México)</option>
-                <option value="Cancún / Quintana Roo (México)">Cancún / Quintana Roo (México)</option>
                 <option value="Medellín (Colombia)">Medellín (Colombia)</option>
                 <option value="Cartagena (Colombia)">Cartagena (Colombia)</option>
                 <option value="Bogotá (Colombia)">Bogotá (Colombia)</option>
                 <option value="Cali (Colombia)">Cali (Colombia)</option>
+                <option value="Mérida / Yucatán (México)">Mérida / Yucatán (México)</option>
+                <option value="Cancún / Quintana Roo (México)">Cancún / Quintana Roo (México)</option>
                 <option value="Otra ubicación">Otra ubicación</option>
               </select>
             </div>
@@ -2306,8 +2583,8 @@
 
           <div class="form-grid-2">
             <div class="field">
-              <label for="clientZone">Colonia, barrio o hotel</label>
-              <input type="text" id="clientZone" placeholder="Ej. Cabo Norte / El Poblado / Zona Hotelera" />
+              <label for="clientZone">Barrio, colonia o hotel</label>
+              <input type="text" id="clientZone" placeholder="Ej. El Poblado / Bocagrande / Cabo Norte" />
             </div>
             <div class="field">
               <label for="clientFormula">Fórmula de interés</label>
@@ -2348,20 +2625,17 @@
     </section>
   </main>
 
-  <!-- FOOTER CON POLÍTICAS LEGALES COMPLETAS, WHATSAPP Y REDES SOCIALES -->
+  <!-- FOOTER SIN LOGO -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
         <div>
-          <div class="footer-brand-row">
-            <img src="logo.webp" alt="Logo VITA IV THERAPY" />
-            <strong style="color: #ffffff; font-size: 1.05rem;">VITA IV THERAPY</strong>
-          </div>
+          <strong class="footer-title-text">VITA IV THERAPY · Sueroterapia a Domicilio 24/7</strong>
           <p style="font-size: 0.86rem; line-height: 1.65; margin-bottom: 14px;">
-            Coordinación de servicios de bienestar, terapia intravenosa y atención profesional a domicilio mediante enfermeros independientes certificados en México y Colombia. No constituye un servicio de urgencias médicas.
+            Coordinación 24/7 con respuesta inmediata de servicios de bienestar, terapia intravenosa y atención profesional a domicilio mediante enfermeros independientes certificados en Colombia y México. No constituye un servicio de urgencias médicas.
           </p>
-          <a href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20quisiera%20más%20información" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
-            💬 WhatsApp: +52 (999) 277-6901
+          <a href="https://wa.me/529992776901?text=Hola%2C%20quisiera%20más%20información%20sobre%20sueroterapia%20a%20domicilio" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            💬 WhatsApp 24/7: +52 (999) 277-6901
           </a>
         </div>
 
@@ -2371,7 +2645,7 @@
             <li><a href="#inicio">Inicio</a></li>
             <li><a href="#formulas">Terapias y 30+ Fórmulas</a></li>
             <li><a href="#encuentra-tu-vita">Herramienta «Encuentra tu Vita»</a></li>
-            <li><a href="#cobertura">Cobertura: México · Colombia</a></li>
+            <li><a href="#cobertura">Cobertura: Colombia · México</a></li>
             <li><a href="#seguridad">Nuestro Compromiso con tu Seguridad</a></li>
             <li><a href="#contacto">Contacto y Reservas</a></li>
           </ul>
@@ -2403,8 +2677,8 @@
   </footer>
 
   <!-- BOTÓN FLOTANTE DE WHATSAPP -->
-  <a href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20quiero%20reservar%20terapia" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar por WhatsApp">
-    💬 WhatsApp 24/7
+  <a href="https://wa.me/529992776901?text=Hola%2C%20quiero%20reservar%20terapia%20intravenosa%20a%20domicilio" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contactar por WhatsApp 24/7">
+    💬 WhatsApp 24/7 · Respuesta Inmediata
   </a>
 
   <!-- AVISO DE COOKIES -->
@@ -2438,6 +2712,17 @@
       document.getElementById("navLinks").classList.toggle("open");
     }
 
+    // Explorador interactivo en Manifiesto ("Tu cuerpo no necesita más prisa...")
+    function showManifestoNutrient(btnEl, title, desc, recommendedFormula) {
+      document.querySelectorAll(".nut-pill-btn").forEach((b) => b.classList.remove("active"));
+      btnEl.classList.add("active");
+      document.getElementById("mNutTitle").textContent = title;
+      document.getElementById("mNutDesc").textContent = desc;
+      const cta = document.getElementById("mNutBookBtn");
+      cta.textContent = `Reservar ${recommendedFormula} →`;
+      cta.setAttribute("onclick", `bookFormula('${recommendedFormula}')`);
+    }
+
     // Filtro de catálogo de 16 fórmulas
     document.querySelectorAll(".filter-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -2453,6 +2738,30 @@
         });
       });
     });
+
+    // Filtro interactivo de cobertura por país (Colombia / México)
+    function filterCountry(country, btnEl) {
+      document.querySelectorAll(".country-tab-btn").forEach((b) => b.classList.remove("active"));
+      btnEl.classList.add("active");
+      document.querySelectorAll(".city-accordion").forEach((acc) => {
+        if (country === "all" || acc.dataset.country === country) {
+          acc.classList.remove("hidden-country");
+          acc.setAttribute("open", "");
+        } else {
+          acc.classList.add("hidden-country");
+        }
+      });
+    }
+
+    // Al hacer clic en un barrio/zona: rellena formulario y abre consulta por WhatsApp
+    function consultZone(cityValue, zoneName) {
+      const citySelect = document.getElementById("clientCity");
+      const zoneInput = document.getElementById("clientZone");
+      if (citySelect) citySelect.value = cityValue;
+      if (zoneInput) zoneInput.value = zoneName;
+      const msg = encodeURIComponent(`Hola, quiero consultar disponibilidad 24/7 para sueroterapia a domicilio en ${zoneName}, ${cityValue}.`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank", "noopener,noreferrer");
+    }
 
     // Herramienta interactiva "Encuentra tu Vita"
     function selectVitaNeed(buttonEl, goal, title, desc, imgFile) {
@@ -2471,7 +2780,7 @@
       if (selectEl) {
         selectEl.value = formulaName;
       }
-      const msg = encodeURIComponent(`Hola VITA IV THERAPY, quiero reservar ahora la fórmula: ${formulaName}. ¿Me comparten tarifas y disponibilidad?`);
+      const msg = encodeURIComponent(`Hola, quiero reservar ahora la fórmula: ${formulaName}. ¿Me comparten tarifas y disponibilidad?`);
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank", "noopener,noreferrer");
     }
 
@@ -2484,7 +2793,7 @@
       const formula = document.getElementById("clientFormula").value;
       const locationText = zone ? `${city} (${zone})` : city;
       const text = encodeURIComponent(
-        `Hola VITA IV THERAPY, soy ${name}. Quiero reservar la terapia ${formula} en ${locationText}.`
+        `Hola, soy ${name}. Quiero reservar la terapia ${formula} en ${locationText}.`
       );
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank", "noopener,noreferrer");
     });
@@ -2511,9 +2820,9 @@
         navSafety: "Seguridad",
         navContact: "Contacto",
         ctaReserveTherapy: "Reservar terapia",
-        heroBadge: "💧 Servicio Privado 100% a Domicilio · México & Colombia",
+        heroBadge: "💧 Servicio Privado 100% a Domicilio · Colombia y México",
         heroTitle: 'Menos prisa, <span class="serif-italic">más vida.</span>',
-        heroLead: "Infusiones intravenosas personalizadas de vitaminas, minerales y antioxidantes que rehidratan, revitalizan y fortalecen tu energía. Llegamos a tu casa, hotel, Airbnb, resort u oficina.",
+        heroLead: "Infusiones intravenosas personalizadas de vitaminas, minerales y antioxidantes que rehidratan, revitalizan y fortalecen tu energía. Llegamos 24/7 con respuesta inmediata a tu casa, hotel, Airbnb, resort u oficina en Colombia y México.",
         heroPillars: "Rehidrata · Revitaliza · Fortalece",
         ctaSeeFormulas: "Ver las fórmulas Vita →"
       },
@@ -2526,9 +2835,9 @@
         navSafety: "Safety",
         navContact: "Contact",
         ctaReserveTherapy: "Book therapy",
-        heroBadge: "💧 100% Private At-Home Service · Mexico & Colombia",
+        heroBadge: "💧 100% Private At-Home Service · Colombia & Mexico",
         heroTitle: 'Less rush, <span class="serif-italic">more life.</span>',
-        heroLead: "Personalized intravenous infusions of vitamins, minerals, and antioxidants that rehydrate, revitalize, and boost your energy at your home, hotel, Airbnb, resort, or office.",
+        heroLead: "Personalized intravenous infusions of vitamins, minerals, and antioxidants that rehydrate, revitalize, and boost your energy 24/7 with immediate response at your home, hotel, Airbnb, resort, or office in Colombia and Mexico.",
         heroPillars: "Rehydrate · Revitalize · Strengthen",
         ctaSeeFormulas: "Explore Vita formulas →"
       }
