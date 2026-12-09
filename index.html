@@ -1,79 +1,272 @@
-Terapia Intravenosa a Domicilio
-Atención profesional de bienestar, hidratación intravenosa y terapias IV en Cancún, Mérida y Medellín.
+```
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VITA IV THERAPY | Sueroterapia Intravenosa a Domicilio — Cancún · Mérida · Medellín · Cartagena</title>
+    <meta name="description" content="Sueroterapia intravenosa a domicilio. Menos prisa, más vida. Infusiones de vitaminas, minerales y antioxidantes que rehidratan, revitalizan y fortalecen tu energía. Llegamos a tu casa, hotel, Airbnb u oficina. Atención 24/7 por WhatsApp.">
+    <meta name="keywords" content="sueroterapia, terapia intravenosa, IV Therapy, suero vitaminado, hidratación intravenosa, terapia NAD+, glutatión, vitamina C, terapia a domicilio, Cancún, Mérida, Medellín, Cartagena">
+    <meta name="author" content="VITA IV THERAPY">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>">
+    <style>
+        :root {
+            --primary: #008891;
+            --primary-dark: #00666b;
+            --accent: #00a398;
+            --soft: #e6f2f2;
+            --dark: #0f292b;
+            --text: #2a3d3f;
+            --text-light: #5c7274;
+            --white: #ffffff;
+            --gradient: linear-gradient(135deg, #008891 0%, #00a398 100%);
+        }
+        
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', 'Inter', -apple-system, sans-serif; }
+        html { scroll-behavior: smooth; }
+        body { color: var(--text); line-height: 1.7; background: var(--white); }
+        a { text-decoration: none; color: inherit; }
+        
+        .container { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+        
+        header {
+            position: fixed; top: 0; width: 100%; z-index: 1000;
+            background: rgba(255,255,255,0.9); backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,136,145,0.06);
+        }
+        .nav-inner {
+            max-width: 1120px; margin: 0 auto; padding: 18px 28px;
+            display: flex; justify-content: space-between; align-items: center;
+        }
+        .brand { font-size: 1.3rem; font-weight: 700; color: var(--primary); letter-spacing: 1px; }
+        nav a { margin-left: 28px; font-size: 0.95rem; color: var(--text); transition: color 0.3s; }
+        nav a:hover { color: var(--primary); }
+        .nav-wp {
+            background: var(--gradient); color: white !important; padding: 10px 24px;
+            border-radius: 50px; font-weight: 600; box-shadow: 0 4px 12px rgba(0,136,145,0.2);
+        }
+        .nav-wp:hover { transform: translateY(-1px); }
+        
+        .hero {
+            padding: 160px 28px 120px; text-align: center;
+            background: linear-gradient(180deg, #f0f8f8 0%, #ffffff 100%);
+        }
+        .hero h1 {
+            font-size: clamp(2.5rem, 6vw, 4rem); color: var(--dark);
+            margin-bottom: 8px; line-height: 1.1; letter-spacing: -1px;
+        }
+        .hero .sub {
+            font-size: clamp(1.1rem, 2.5vw, 1.4rem); color: var(--primary);
+            font-weight: 400; margin-bottom: 24px; font-style: italic;
+        }
+        .hero p {
+            font-size: 1.08rem; max-width: 680px; margin: 0 auto 40px; color: var(--text-light); line-height: 1.8;
+        }
+        .hero-tags {
+            display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px;
+        }
+        .hero-tags span {
+            padding: 8px 20px; background: var(--soft); color: var(--primary);
+            border-radius: 50px; font-size: 0.9rem; font-weight: 500;
+        }
+        .btn-primary {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: var(--gradient); color: white; padding: 16px 42px;
+            border-radius: 50px; font-size: 1.05rem; font-weight: 600;
+            box-shadow: 0 6px 20px rgba(0,136,145,0.25); transition: all 0.3s;
+        }
+        .btn-primary:hover { transform: translateY(-3px); }
+        .hero-buttons { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; margin-bottom: 40px; }
+        .btn-secondary {
+            display: inline-flex; align-items: center; gap: 10px;
+            border: 2px solid var(--primary); color: var(--primary);
+            padding: 14px 36px; border-radius: 50px; font-size: 1rem; font-weight: 600; transition: all 0.3s;
+        }
+        .btn-secondary:hover { background: var(--primary); color: white; }
+        .locations { margin-top: 36px; font-size: 0.95rem; color: var(--text-light); }
+        .locations span { margin: 0 12px; color: #ccc; }
+        
+        section { padding: 90px 28px; }
+        .section-head { text-align: center; max-width: 700px; margin: 0 auto 60px; }
+        h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); color: var(--dark); margin-bottom: 12px; line-height: 1.2; }
+        .section-lead { font-size: 1.05rem; color: var(--text-light); line-height: 1.7; }
+        
+        .values { padding-bottom: 30px; }
+        .values-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;
+        }
+        .value-card { text-align: center; padding: 36px 24px; }
+        .value-icon { font-size: 2.2rem; margin-bottom: 16px; }
+        .value-card h3 { font-size: 1.05rem; color: var(--dark); margin-bottom: 8px; }
+        .value-card p { font-size: 0.9rem; color: var(--text-light); }
+        
+        .how { background: #f8fbfb; }
+        .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; }
+        .step { text-align: center; padding: 40px 28px; background: white; border-radius: 16px; box-shadow: 0 2px 16px rgba(0,136,145,0.06); }
+        .step-num {
+            width: 52px; height: 52px; background: var(--soft); color: var(--primary);
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 1.25rem; font-weight: 700; margin: 0 auto 20px;
+        }
+        .step h3 { color: var(--dark); font-size: 1.1rem; margin-bottom: 10px; }
+        .step p { font-size: 0.95rem; color: var(--text-light); line-height: 1.6; }
+        
+        .formulas-filter { text-align: center; margin-bottom: 40px; }
+        .filter-tag {
+            display: inline-block; padding: 8px 20px; margin: 4px 6px;
+            background: white; border: 1px solid #dce8e8; color: var(--text);
+            border-radius: 50px; font-size: 0.9rem; cursor: pointer; transition: all 0.2s;
+        }
+        .filter-tag:hover, .filter-tag.active {
+            background: var(--primary); color: white; border-color: var(--primary);
+        }
+        
+        .formulas { background: white; }
+        .formulas-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px;
+        }
+        .formula-card {
+            border: 1px solid #e0ecec; border-radius: 16px; padding: 36px 30px;
+            transition: all 0.3s; background: white;
+        }
+        .formula-card:hover { border-color: var(--primary); transform: translateY(-5px); box-shadow: 0 8px 24px rgba(0,136,145,0.08); }
+        .formula-tag { font-size: 0.8rem; color: var(--primary); font-weight: 600; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 1px; }
+        .formula-card h3 { color: var(--dark); font-size: 1.15rem; margin-bottom: 12px; line-height: 1.4; }
+        .formula-card p { font-size: 0.95rem; color: var(--text-light); margin-bottom: 20px; line-height: 1.6; }
+        .btn-outline {
+            display: inline-block; border: 2px solid var(--primary); color: var(--primary);
+            padding: 9px 24px; border-radius: 50px; font-weight: 600; font-size: 0.95rem; transition: all 0.3s;
+        }
+        .btn-outline:hover { background: var(--primary); color: white; }
+        
+        .components { background: #f8fbfb; }
+        .comp-list {
+            display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; max-width: 800px; margin: 0 auto;
+        }
+        .comp-tag {
+            padding: 12px 24px; background: white; color: var(--primary); border-radius: 50px; font-size: 0.9rem; font-weight: 500; box-shadow: 0 2px 8px rgba(0,136,145,0.04);
+        }
+        
+        .where { background: white; }
+        .where-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px;
+        }
+        .where-card { text-align: center; padding: 32px 24px; background: #f8fbfb; border-radius: 12px; transition: all 0.3s; }
+        .where-card:hover { background: var(--soft); transform: translateY(-3px); }
+        .where-icon { font-size: 1.8rem; margin-bottom: 12px; }
+        .where-card h3 { font-size: 1rem; color: var(--primary); margin-bottom: 6px; }
+        .where-card p { font-size: 0.88rem; color: var(--text-light); }
+        
+        .events { background: #f8fbfb; }
+        .events-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; text-align: center; }
+        .event-item { padding: 24px; background: white; border-radius: 12px; }
+        .event-item h4 { color: var(--dark); margin-bottom: 6px; font-size: 0.95rem; }
+        
+        .coverage { background: #f0f8f8; }
+        .coverage-intro { text-align: center; margin-bottom: 48px; max-width: 700px; margin-left: auto; margin-right: auto; }
+        .countries { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; }
+        .country-block { background: white; padding: 36px 32px; border-radius: 16px; }
+        .country-block h3 { color: var(--primary); font-size: 1.25rem; margin-bottom: 24px; padding-bottom: 12px; border-bottom: 2px solid var(--soft); }
+        .region-block { margin-bottom: 20px; }
+        .region-block h4 { font-size: 0.95rem; color: var(--dark); margin-bottom: 10px; font-weight: 600; }
+        .region-block ul { list-style: none; }
+        .region-block li { padding: 4px 0; font-size: 0.9rem; color: var(--text-light); }
+        
+        .safety { background: white; }
+        .safety-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px;
+        }
+        .safety-item { display: flex; gap: 16px; align-items: flex-start; }
+        .safety-num {
+            width: 36px; height: 36px; background: var(--soft); color: var(--primary); border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.9rem; flex-shrink: 0;
+        }
+        .safety-text h4 { font-size: 1rem; color: var(--dark); margin-bottom: 6px; }
+        .safety-text p { font-size: 0.92rem; color: var(--text-light); line-height: 1.6; }
+        
+        .faq { background: #f8fbfb; }
+        .faq-list { max-width: 700px; margin: 0 auto; }
+        .faq-item { border-bottom: 1px solid #dce8e8; padding: 24px 0; }
+        .faq-q { font-weight: 600; color: var(--dark); margin-bottom: 8px; font-size: 1rem; }
+        .faq-a { font-size: 0.95rem; color: var(--text-light); line-height: 1.6; }
+        
+        .cta {
+            background: var(--gradient); text-align: center; color: white;
+            padding: 100px 28px; border-radius: 20px; margin: 28px;
+        }
+        .cta h2 { color: white; margin-bottom: 16px; }
+        .cta p { max-width: 550px; margin: 0 auto 36px; opacity: 0.9; font-size: 1.05rem; }
+        .btn-wp-white {
+            display: inline-flex; align-items: center; gap: 10px;
+            background: white; color: var(--primary); padding: 16px 38px;
+            border-radius: 50px; font-weight: 700; font-size: 1.05rem; transition: all 0.3s;
+        }
+        .btn-wp-white:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(0,0,0,0.15); }
+        
+        footer {
+            background: var(--dark); color: #9bb8ba; padding: 70px 28px 30px; font-size: 0.9rem;
+        }
+        .foot-grid {
+            max-width: 1120px; margin: 0 auto;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 40px; margin-bottom: 40px;
+        }
+        .foot-col h4 { color: white; margin-bottom: 18px; font-size: 1rem; }
+        .foot-col p { line-height: 1.6; margin-bottom: 12px; }
+        .foot-col a { display: block; margin-bottom: 10px; opacity: 0.8; transition: opacity 0.2s; }
+        .foot-col a:hover { opacity: 1; color: white; }
+        .copy { text-align: center; padding-top: 30px; border-top: 1px solid #1f383a; font-size: 0.85rem; opacity: 0.6; }
+        .disclaimer { font-size: 0.8rem; opacity: 0.5; margin-top: 16px; line-height: 1.5; }
+        
+        @media (max-width: 768px) {
+            nav { display: none; }
+            .hero-tags { gap: 10px; }
+            .hero-tags span { font-size: 0.85rem; padding: 6px 14px; }
+            .cta { margin: 16px; padding: 60px 24px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-inner">
+            <span class="brand">VITA IV THERAPY</span>
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#como-funciona">Cómo Funciona</a>
+                <a href="#formulas">Nuestras Fórmulas</a>
+                <a href="#donde">Dónde Atendemos</a>
+                <a href="#cobertura">Cobertura</a>
+                <a href="#seguridad">Seguridad</a>
+                <a href="#preguntas">FAQ</a>
+                <a href="#contacto" class="nav-wp">💬 WhatsApp</a>
+            </nav>
+        </div>
+    </header>
 
-Consultar por WhatsApp
-VITA IV THERAPY
-Coordinamos servicios de bienestar y terapia intravenosa a domicilio a través de profesionales cualificados en México y Colombia. Nuestro objetivo es ofrecer una experiencia cómoda, personalizada y profesional donde te encuentres.
+    <section class="hero" id="inicio">
+        <div class="container">
+            <h1>Sueroterapia intravenosa a domicilio</h1>
+            <p class="sub">Menos prisa, más vida.</p>
+            <p>Infusiones de vitaminas, minerales y antioxidantes que rehidratan, revitalizan y fortalecen tu energía. Llegamos a tu casa, hotel, Airbnb u oficina. A cualquier hora, todos los días.</p>
+            <div class="hero-tags">
+                <span>Rehidrata</span>
+                <span>·</span>
+                <span>Revitaliza</span>
+                <span>·</span>
+                <span>Fortalece</span>
+            </div>
+            <div class="hero-buttons">
+                <a href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20me%20gustar%C3%ADa%20conocer%20sus%20f%C3%B3rmulas%20y%20disponibilidad." target="_blank" class="btn-primary">💬 Reservar terapia por WhatsApp</a>
+                <a href="#formulas" class="btn-secondary">Ver nuestras fórmulas →</a>
+            </div>
+            <div class="locations">
+                📍 Cancún <span>|</span> 📍 Mérida <span>|</span> 📍 Medellín <span>|</span> 📍 Cartagena
+            </div>
+        </div>
+    </section>
 
-Nuestras 12 Terapias Destacadas
-VITA Hydration Elite
-Hidratación intravenosa para bienestar y recuperación.
+    <section class="values">
+        <div class="container">
+            <div class="values-grid
+```
 
-VITA Myers Complete
-Combinación clásica de vitaminas y minerales.
-
-VITA Immune Shield
-Apoyo nutricional enfocado al bienestar general.
-
-VITA Performance Max
-Fórmula orientada a personas activas.
-
-VITA NAD+ Cell Renew
-Terapia con NAD+ para soporte celular.
-
-VITA Glutathione Radiance
-Con Glutatión como componente destacado.
-
-VITA Beauty Glow
-Diseñada para bienestar y cuidado personal.
-
-VITA Cell Detox
-Fórmula enfocada al bienestar integral.
-
-VITA Surgical Heal
-Apoyo durante periodos de recuperación.
-
-VITA Iron Support
-Incluye nutrientes seleccionados y soporte nutricional.
-
-VITA Anti-Inflammation Care
-Bienestar y equilibrio general.
-
-VITA Jet Lag Recovery
-Ideal para viajeros frecuentes.
-
-Componentes Más Solicitados
-NAD+
-Glutatión
-Vitamina C
-Magnesio
-Zinc
-L-Carnitina
-Cobertura
-🇲🇽 Cancún
-Hoteles, resorts, villas, Airbnb, residencias y oficinas.
-
-🇲🇽 Mérida
-Altabrisa, Cabo Norte, Montebello, Temozón Norte, residencias, hoteles y oficinas.
-
-🇨🇴 Medellín
-El Poblado, Laureles, Envigado, Sabaneta, hoteles y residencias.
-
-Preguntas Frecuentes
-¿Cómo puedo reservar?
-Puedes contactarnos directamente por WhatsApp.
-
-¿Atienden hoteles y Airbnb?
-Sí, sujeto a cobertura y disponibilidad.
-
-¿Dónde tienen cobertura?
-Cancún, Mérida y Medellín.
-
-VITA IV THERAPY
-México: Cancún y Mérida
-
-Colombia: Medellín
-
-Email: vitaivtherapy1@gmail.com
-
-WhatsApp: +52 999 277 6901
+Today 21:46
