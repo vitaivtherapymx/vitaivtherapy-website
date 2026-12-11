@@ -4282,4 +4282,257 @@
       });
     }
 
-    function previewAndConsultZone(cityValue, zone
+    function previewAndConsultZone(cityValue, zoneName, btnEl) {
+      document.querySelectorAll(".zone-chip-btn").forEach((b) => b.classList.remove("selected-zone"));
+      if (btnEl) btnEl.classList.add("selected-zone");
+
+      document.getElementById("covSelectedTitle").textContent = `Explorador de zonas · ${cityValue} — ${zoneName}`;
+      document.getElementById("covSelectedDesc").textContent = `Atención a domicilio en ${zoneName} · Sujeta a disponibilidad y valoración previa.`;
+      const covBtn = document.getElementById("covSelectedBtn");
+      covBtn.textContent = `💬 Consultar disponibilidad en ${zoneName}`;
+      covBtn.setAttribute("onclick", `consultZone('${cityValue}', '${zoneName}')`);
+
+      consultZone(cityValue, zoneName);
+    }
+
+    function consultZone(cityValue, zoneName) {
+      const citySelect = document.getElementById("clientCity");
+      const zoneInput = document.getElementById("clientZone");
+      if (citySelect) citySelect.value = cityValue;
+      if (zoneInput) zoneInput.value = zoneName;
+      const msg = encodeURIComponent(`Hola, quiero consultar disponibilidad 24/7 para atención a domicilio en ${zoneName}, ${cityValue}.`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank", "noopener,noreferrer");
+    }
+
+    function selectVitaNeed(buttonEl, goal, title, desc, imgFile) {
+      document.querySelectorAll(".finder-btn").forEach((b) => b.classList.remove("selected"));
+      buttonEl.classList.add("selected");
+      document.getElementById("finderGoalLabel").textContent = "Preferencia: " + goal;
+      document.getElementById("finderTitle").textContent = title;
+      document.getElementById("finderDesc").textContent = desc;
+      document.getElementById("finderImg").src = imgFile;
+      document.getElementById("finderBookBtn").setAttribute("onclick", `consultFormula('${title}')`);
+    }
+
+    function consultFormula(formulaName) {
+      const selectEl = document.getElementById("clientFormula");
+      if (selectEl) {
+        selectEl.value = formulaName;
+      }
+      const msg = encodeURIComponent(`Hola, quiero consultar disponibilidad y orientación sobre la fórmula: ${formulaName}.`);
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank", "noopener,noreferrer");
+    }
+
+    document.getElementById("bookingForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const name = document.getElementById("clientName").value.trim();
+      const city = document.getElementById("clientCity").value;
+      const zone = document.getElementById("clientZone").value.trim();
+      const formula = document.getElementById("clientFormula").value;
+      const locationText = zone ? `${city} (${zone})` : city;
+      const text = encodeURIComponent(
+        `Hola, soy ${name}. Quiero consultar disponibilidad para ${formula} en ${locationText}.`
+      );
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank", "noopener,noreferrer");
+    });
+
+    function acceptCookies() {
+      document.getElementById("cookieBar").classList.add("hidden");
+      try { localStorage.setItem("vita_cookies_ok", "1"); } catch (e) {}
+    }
+
+    try {
+      if (localStorage.getItem("vita_cookies_ok") === "1") {
+        document.getElementById("cookieBar").classList.add("hidden");
+      }
+    } catch (e) {}
+
+    const i18n = {
+      es: {
+        brandSub: "Sueroterapia a Domicilio",
+        navFormulas: "Fórmulas",
+        navNutrients: "Nutrientes",
+        navFinder: "Encuentra tu Vita",
+        navEvents: "Eventos y Grupos",
+        navCoverage: "Cobertura",
+        navSafety: "Seguridad",
+        navContact: "Contacto",
+        ctaCheckAvailability: "💬 Consultar disponibilidad",
+        heroBadge: "💧 Atención a Domicilio · Colombia y México",
+        heroTitle: 'Menos prisa, <span class="serif-italic">más vida.</span>',
+        heroLead: "Infusiones intravenosas con vitaminas, minerales y nutrientes orientadas al bienestar, la hidratación y la atención personalizada. Coordinamos atención a domicilio las 24 horas en casas, hoteles, alojamientos vacacionales, residencias y oficinas en Colombia y México, sujeta a disponibilidad y valoración previa.",
+        heroPillars: "Hidratación · Bienestar · Atención personalizada",
+        ctaSeeFormulas: "Explorar fórmulas y nutrientes →"
+      },
+      en: {
+        brandSub: "At-Home IV Therapy",
+        navFormulas: "Formulas",
+        navNutrients: "Nutrients",
+        navFinder: "Find Your Vita",
+        navEvents: "Events & Groups",
+        navCoverage: "Coverage",
+        navSafety: "Safety",
+        navContact: "Contact",
+        ctaCheckAvailability: "💬 Check availability",
+        heroBadge: "💧 At-Home Care · Colombia & Mexico",
+        heroTitle: 'Less rush, <span class="serif-italic">more life.</span>',
+        heroLead: "Intravenous infusions with vitamins, minerals, and nutrients focused on wellness, hydration, and personalized care. We coordinate 24/7 at-home visits across homes, hotels, vacation rentals, residences, and offices in Colombia and Mexico, subject to availability and prior assessment.",
+        heroPillars: "Hydration · Wellness · Personalized Care",
+        ctaSeeFormulas: "Explore formulas & nutrients →"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.getElementById("btnEs").classList.toggle("active", lang === "es");
+      document.getElementById("btnEn").classList.toggle("active", lang === "en");
+      document.documentElement.lang = lang;
+      const dict = i18n[lang];
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (dict[key]) el.innerHTML = dict[key];
+      });
+    }
+
+    const legalDocs = {
+      privacidad: {
+        title: "POLÍTICA DE PRIVACIDAD",
+        html: `
+          <p><strong>Última actualización: Diciembre de 2026</strong></p>
+          <p>En VITA IV THERAPY respetamos y protegemos la privacidad de nuestros usuarios. Esta Política de Privacidad describe cómo recopilamos, utilizamos, almacenamos y protegemos la información personal que nos proporcionas al utilizar nuestro sitio web, formularios de contacto y canales de comunicación.</p>
+          <h4>Responsable del tratamiento y canal de contacto</h4>
+          <p>El responsable del tratamiento de los datos personales recabados a través de este sitio y canales oficiales es VITA IV THERAPY.</p>
+          <p>Para ejercer tus derechos de acceso, rectificación, cancelación, supresión u oposición (derechos ARCO en México y derechos de Habeas Data en Colombia), revocar tu consentimiento o formular consultas sobre privacidad, puedes escribirnos a <strong>vitaivtherapy1@gmail.com</strong> o comunicarte a través de nuestros canales oficiales indicados en el sitio web.</p>
+          <h4>1. Información que recopilamos</h4>
+          <p>Podemos recopilar la siguiente información:</p>
+          <ul>
+            <li>Datos de identificación y contacto: nombre y apellidos, número de teléfono, correo electrónico y ciudad o ubicación donde se solicita el servicio.</li>
+            <li>Datos relacionados con la solicitud: información necesaria para coordinar el servicio, preferencias de horario y datos proporcionados voluntariamente mediante formularios, WhatsApp, correo electrónico o llamadas.</li>
+            <li>Información relevante para la valoración previa y coordinación segura del servicio: cuando el usuario decida compartirla voluntariamente y resulte necesaria para determinar la conveniencia de la atención solicitada.</li>
+          </ul>
+          <h4>2. Uso de la información</h4>
+          <p>La información recopilada se utiliza para:</p>
+          <ul>
+            <li>Atender solicitudes de información y cotizaciones.</li>
+            <li>Coordinar servicios de bienestar y terapia intravenosa a domicilio.</li>
+            <li>Facilitar la conexión entre usuarios y profesionales de enfermería independientes.</li>
+            <li>Gestionar citas y reprogramaciones.</li>
+            <li>Brindar atención al cliente.</li>
+            <li>Dar seguimiento a solicitudes realizadas por el usuario.</li>
+            <li>Mejorar la experiencia de navegación y el funcionamiento de nuestros canales digitales.</li>
+          </ul>
+          <h4>3. Consentimiento</h4>
+          <p>Al enviar formularios, mensajes de WhatsApp, correos electrónicos o solicitudes mediante nuestros canales de comunicación, autorizas el tratamiento de tus datos personales conforme a esta política para gestionar tu consulta, coordinar la atención solicitada y facilitar la comunicación con los profesionales disponibles.</p>
+          <p>Cuando el usuario comparta información relevante para la valoración de su solicitud, dicha información será utilizada únicamente para facilitar una coordinación adecuada y segura del servicio solicitado.</p>
+          <h4>4. Protección de datos</h4>
+          <p>Aplicamos medidas razonables de seguridad administrativas, técnicas y organizativas para proteger la información personal frente a accesos no autorizados, pérdida, alteración, uso indebido o divulgación no autorizada, conforme a la legislación aplicable en cada jurisdicción donde operamos.</p>
+          <h4>5. Compartición de información</h4>
+          <p>La información proporcionada podrá compartirse únicamente con los profesionales de enfermería independientes o proveedores operativos involucrados directamente en la coordinación o ejecución del servicio solicitado, en la medida estrictamente necesaria para gestionar la atención requerida.</p>
+          <p>No vendemos, alquilamos ni comercializamos información personal a terceros.</p>
+          <h4>6. Comunicaciones</h4>
+          <p>Al contactarnos mediante WhatsApp, formularios, correo electrónico o llamada telefónica, aceptas que podamos comunicarnos contigo para brindarte información relacionada con tu consulta, disponibilidad de servicios, coordinación de citas, confirmaciones o seguimiento de tu solicitud.</p>
+          <h4>7. Derechos del usuario</h4>
+          <p>Puedes solicitar en cualquier momento el acceso, actualización, rectificación o eliminación de tu información personal, así como revocar tu consentimiento, escribiéndonos a <strong>vitaivtherapy1@gmail.com</strong> o a través de nuestros canales oficiales de contacto.</p>
+          <h4>8. Modificaciones</h4>
+          <p>Nos reservamos el derecho de actualizar esta Política de Privacidad cuando sea necesario por cambios operativos o normativos. Las modificaciones serán publicadas en este sitio web y entrarán en vigor desde su publicación.</p>
+        `
+      },
+      terminos: {
+        title: "TÉRMINOS Y CONDICIONES",
+        html: `
+          <p><strong>Última actualización: Diciembre de 2026</strong></p>
+          <p>Al utilizar este sitio web y solicitar información o servicios a través de VITA IV THERAPY, aceptas los siguientes Términos y Condiciones.</p>
+          <h4>1. Naturaleza del servicio</h4>
+          <p>VITA IV THERAPY es una empresa dedicada a la coordinación y gestión logística de servicios de bienestar, terapia intravenosa y atención profesional a domicilio.</p>
+          <p>Nuestra función consiste en facilitar la comunicación, programación y coordinación entre usuarios y profesionales de enfermería independientes debidamente habilitados conforme a la normativa aplicable en su jurisdicción.</p>
+          <ul>
+            <li>Los servicios son prestados directamente por los profesionales asignados.</li>
+            <li>Los profesionales actúan con autonomía profesional y son responsables de su actividad y del cumplimiento de sus obligaciones legales.</li>
+            <li>Cuando la naturaleza del servicio lo requiera, este podrá estar sujeto a valoración o autorización profesional conforme a la normativa aplicable.</li>
+            <li>VITA IV THERAPY actúa exclusivamente como coordinador e intermediario para la gestión y organización de los servicios solicitados.</li>
+          </ul>
+          <h4>2. Información proporcionada en el sitio web</h4>
+          <p>La información publicada en este sitio web tiene fines informativos y de orientación general. El contenido del sitio no sustituye la valoración de profesionales cualificados cuando esta resulte necesaria. Toda atención está sujeta a valoración previa por parte del profesional correspondiente.</p>
+          <h4>3. Solicitudes de servicio</h4>
+          <p>Las solicitudes realizadas mediante formularios, WhatsApp, correo electrónico o cualquier otro canal están sujetas a disponibilidad de profesionales, cobertura geográfica, valoración previa, condiciones particulares de cada caso y disponibilidad operativa. La asignación de un profesional dependerá de la disponibilidad existente en la zona de cobertura al momento de la solicitud. El envío de una solicitud no garantiza la prestación del servicio.</p>
+          <h4>4. Valoración previa</h4>
+          <p>Antes de realizar cualquier atención, el profesional podrá efectuar una valoración previa para determinar si el servicio solicitado resulta apropiado para el usuario. Por razones de seguridad, bienestar u operativas, el profesional podrá rechazar, aplazar o suspender la atención cuando considere que el servicio no resulta adecuado o requiere otro tipo de evaluación.</p>
+          <h4>5. Consentimiento del usuario</h4>
+          <p>Al solicitar información o coordinar un servicio a través de VITA IV THERAPY, el usuario declara que la información proporcionada es veraz, completa y actualizada. Asimismo, acepta que la prestación del servicio estará sujeta a valoración previa y que la decisión final sobre la realización del servicio corresponderá al profesional responsable de la atención.</p>
+          <h4>6. Menores de edad</h4>
+          <p>Los servicios para menores de edad únicamente podrán ser solicitados y autorizados por sus padres, madres o representantes legales. El profesional podrá solicitar la documentación necesaria para verificar dicha autorización.</p>
+          <h4>7. Cancelaciones y reprogramaciones</h4>
+          <p>Las cancelaciones o reprogramaciones deberán realizarse con un mínimo de 4 horas de antelación respecto a la cita programada. Las cancelaciones realizadas con menos de 4 horas de anticipación podrán generar cargos asociados al tiempo reservado, desplazamiento u otros costes operativos previamente informados cuando corresponda. Los retrasos del usuario podrán afectar la duración efectiva de la atención según la disponibilidad del profesional asignado.</p>
+          <h4>8. Limitación de responsabilidad</h4>
+          <p>VITA IV THERAPY actúa como coordinador e intermediario operativo entre usuarios y profesionales independientes. Cada profesional es responsable de los servicios que presta, de sus actuaciones profesionales y del cumplimiento de la normativa aplicable en su jurisdicción. VITA IV THERAPY no garantiza resultados específicos ni resultados particulares derivados de los servicios coordinados. Los resultados pueden variar entre personas de acuerdo con sus características individuales, antecedentes, hábitos de vida y otros factores fuera del control de VITA IV THERAPY y del profesional asignado.</p>
+          <h4>9. Tarifas y pagos</h4>
+          <p>Las tarifas pueden variar según ciudad y zona de ubicación, tipo de servicio, fórmula seleccionada, horario solicitado y disponibilidad operativa. Toda la información económica será comunicada antes de la confirmación del servicio.</p>
+          <h4>10. Cobertura geográfica</h4>
+          <p>Actualmente ofrecemos coordinación de servicios en zonas de cobertura seleccionadas de Colombia y México, así como en otras ubicaciones donde exista disponibilidad operativa. La cobertura efectiva puede variar según la ubicación específica, disponibilidad de profesionales, horario solicitado y condiciones operativas. Las zonas de cobertura podrán ampliarse, modificarse o actualizarse en cualquier momento según la disponibilidad operativa y logística.</p>
+          <h4>11. Atención de urgencias</h4>
+          <p>Los servicios coordinados por VITA IV THERAPY no constituyen servicios de urgencias ni emergencias médicas. Si presentas síntomas graves o una emergencia médica, deberás comunicarte inmediatamente con los servicios de emergencia de tu localidad o acudir al centro médico más cercano.</p>
+          <h4>12. Propiedad intelectual</h4>
+          <p>Todo el contenido de este sitio web, incluidos textos, logotipos, diseños, gráficos, fotografías y material visual, pertenece a VITA IV THERAPY o se utiliza con la autorización correspondiente. Queda prohibida su reproducción total o parcial sin autorización previa por escrito.</p>
+          <h4>13. Legislación aplicable</h4>
+          <p>Estos Términos y Condiciones se interpretarán conforme a la legislación aplicable en la jurisdicción donde se preste o coordine el servicio o donde se encuentre el usuario al realizar la solicitud. Las partes procurarán resolver cualquier controversia de forma amistosa antes de acudir a las autoridades competentes.</p>
+          <h4>14. Modificaciones</h4>
+          <p>VITA IV THERAPY podrá modificar estos Términos y Condiciones en cualquier momento. Las actualizaciones serán publicadas en este sitio web y entrarán en vigor desde su publicación.</p>
+        `
+      },
+      cancelacion: {
+        title: "POLÍTICA DE CANCELACIÓN Y REPROGRAMACIÓN",
+        html: `
+          <p><strong>Última actualización: Diciembre de 2026</strong></p>
+          <h4>Cancelaciones</h4>
+          <p>Las cancelaciones deberán realizarse con un mínimo de 4 horas de antelación respecto a la hora programada para la cita. Las cancelaciones fuera de este plazo podrán generar cargos asociados al tiempo reservado, desplazamiento u otros costes operativos previamente informados.</p>
+          <h4>Reprogramaciones</h4>
+          <p>Las citas podrán reprogramarse sin coste adicional cuando la solicitud se realice con al menos 4 horas de antelación, sujetas a disponibilidad operativa y de agenda.</p>
+          <h4>No presentación</h4>
+          <p>Si el profesional se presenta en la ubicación acordada y el usuario no está disponible o no responde, se intentará establecer contacto por los medios proporcionados. De no obtener respuesta o no poder realizarse el servicio por causas atribuibles al usuario, podrán aplicarse cargos relacionados con desplazamiento, tiempo reservado u otros costes operativos previamente informados.</p>
+          <h4>Situaciones excepcionales</h4>
+          <p>En caso de condiciones climáticas adversas, problemas de seguridad, restricciones de movilidad, fuerza mayor o circunstancias fuera del control razonable de las partes, la cita podrá reprogramarse o cancelarse sin penalización.</p>
+        `
+      },
+      cookies: {
+        title: "POLÍTICA DE COOKIES",
+        html: `
+          <p><strong>Última actualización: Diciembre de 2026</strong></p>
+          <p>Este sitio web puede utilizar cookies propias y de terceros para mejorar la experiencia de navegación, analizar estadísticas de tráfico y optimizar el funcionamiento del sitio.</p>
+          <p>Las cookies son pequeños archivos de texto que se almacenan en tu navegador o dispositivo y permiten recordar determinadas preferencias o analizar el rendimiento del sitio.</p>
+          <p>Las cookies de terceros utilizadas tienen finalidades estadísticas, analíticas o de mejora de funcionamiento y no se emplean para comercializar información personal.</p>
+          <p>Puedes configurar tu navegador para aceptar, bloquear o eliminar cookies en cualquier momento. La desactivación de determinadas cookies puede afectar algunas funcionalidades del sitio web.</p>
+          <p>Al continuar navegando por este sitio o aceptar el aviso correspondiente, aceptas el uso de cookies conforme a esta Política.</p>
+        `
+      },
+      aviso: {
+        title: "AVISO LEGAL",
+        html: `
+          <p><strong>Última actualización: Diciembre de 2026</strong></p>
+          <p>VITA IV THERAPY coordina servicios de bienestar, terapia intravenosa y atención profesional a domicilio mediante profesionales de enfermería independientes debidamente habilitados.</p>
+          <p>VITA IV THERAPY no opera como hospital, clínica ni servicio de emergencias médicas.</p>
+          <p>La información publicada en este sitio web tiene carácter exclusivamente informativo y no sustituye una valoración o consulta profesional.</p>
+          <p>Toda atención está sujeta a valoración previa por parte del profesional correspondiente.</p>
+          <p>La disponibilidad de los servicios puede variar según ubicación, horario y cobertura operativa.</p>
+          <p>Ante una emergencia médica, acude al centro de salud más cercano o contacta con los servicios de emergencia de tu localidad.</p>
+          <p>El uso de este sitio web implica la aceptación de nuestra Política de Privacidad, Términos y Condiciones, Política de Cancelación y Reprogramación y Política de Cookies.</p>
+        `
+      }
+    };
+
+    function openLegal(docKey) {
+      const doc = legalDocs[docKey];
+      if (!doc) return;
+      document.getElementById("legalModalTitle").textContent = doc.title;
+      document.getElementById("legalModalBody").innerHTML = doc.html;
+      document.getElementById("legalModal").classList.add("open");
+    }
+
+    function closeLegal() {
+      document.getElementById("legalModal").classList.remove("open");
+    }
+
+    document.getElementById("legalModal").addEventListener("click", function (e) {
+      if (e.target === this) closeLegal();
+    });
+  </script>
+</body>
+</html>
