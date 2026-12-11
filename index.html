@@ -2198,103 +2198,9 @@
         display: none;
       }
     }
-
-    /* PANTALLA DE CARGA INICIAL MINIMALISTA (VITA IV THERAPY) */
-    .vita-preloader {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: radial-gradient(circle at 50% 45%, #ffffff 0%, #f4fafb 62%, #e8f5f8 100%);
-      opacity: 1;
-      visibility: visible;
-      transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-      will-change: opacity;
-    }
-    .vita-preloader.is-hidden {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-    }
-    .vita-preloader-halo {
-      position: relative;
-      width: 156px;
-      height: 156px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      animation: vitaLogoEntrance 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
-    }
-    .vita-preloader-ring {
-      position: absolute;
-      inset: 6px;
-      border-radius: 50%;
-      border: 1.5px solid rgba(1, 151, 178, 0.22);
-      background: radial-gradient(circle, rgba(23, 178, 204, 0.07) 0%, rgba(1, 151, 178, 0) 72%);
-      animation: vitaPulseWave 1.35s cubic-bezier(0.22, 1, 0.36, 1) infinite;
-      pointer-events: none;
-    }
-    .vita-preloader-core {
-      position: relative;
-      width: 118px;
-      height: 118px;
-      border-radius: 50%;
-      background: #ffffff;
-      border: 1px solid rgba(1, 151, 178, 0.14);
-      box-shadow: 0 14px 36px rgba(6, 57, 64, 0.08);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-    }
-    .vita-preloader-logo {
-      width: 100%;
-      height: auto;
-      max-height: 76px;
-      object-fit: contain;
-    }
-    @keyframes vitaLogoEntrance {
-      from {
-        opacity: 0;
-        transform: scale(0.94);
-      }
-      to {
-        opacity: 1;
-        transform: scale(1);
-      }
-    }
-    @keyframes vitaPulseWave {
-      0% {
-        transform: scale(0.88);
-        opacity: 0.75;
-      }
-      100% {
-        transform: scale(1.22);
-        opacity: 0;
-      }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .vita-preloader,
-      .vita-preloader-halo,
-      .vita-preloader-ring {
-        animation: none !important;
-        transition-duration: 0.12s !important;
-      }
-    }
   </style>
 </head>
 <body>
-  <!-- PANTALLA DE CARGA INICIAL MINIMALISTA -->
-  <div class="vita-preloader" id="vitaPreloader" aria-hidden="true">
-    <div class="vita-preloader-halo">
-      <span class="vita-preloader-ring"></span>
-      <div class="vita-preloader-core">
-        <img src="logo.webp" alt="" class="vita-preloader-logo" decoding="async" fetchpriority="high" />
-      </div>
-    </div>
-  </div>
   <!-- ENCABEZADO FIJO -->
   <header class="site-header">
     <div class="container nav-wrap">
@@ -5261,27 +5167,6 @@
     selectAccompanimentStage("escucha", null);
     renderFaqList();
     updateFeedCarousel();
-
-    /* PANTALLA DE CARGA INICIAL MINIMALISTA (1.0s - 1.4s MÁX.) */
-    (function initVitaPreloader() {
-      const preloader = document.getElementById("vitaPreloader");
-      if (!preloader) return;
-      let dismissed = false;
-      function dismissPreloader() {
-        if (dismissed) return;
-        dismissed = true;
-        preloader.classList.add("is-hidden");
-        window.setTimeout(() => {
-          if (preloader && preloader.parentNode) {
-            preloader.parentNode.removeChild(preloader);
-          }
-        }, 420);
-      }
-      window.addEventListener("load", () => {
-        window.setTimeout(dismissPreloader, 850);
-      }, { once: true });
-      window.setTimeout(dismissPreloader, 1350);
-    })();
   </script>
 </body>
-</html>'''
+</html>
