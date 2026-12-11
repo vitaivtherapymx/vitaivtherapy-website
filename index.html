@@ -1,250 +1,302 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SAOUX | Sueroterapia y Bienestar Intravenoso</title>
-  <style>
-    :root {
-      --primary: #0f4c5c;
-      --secondary: #2c7da0;
-      --accent: #e09f3e;
-      --bg-light: #f8fafc;
-      --text-dark: #1e293b;
-      --text-muted: #64748b;
-      --white: #ffffff;
-    }
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VITA IV THERAPY | Terapia Intravenosa y Sueroterapia a Domicilio 24/7 en México y Colombia</title>
+  <meta name="description" content="Atención personalizada y sueroterapia intravenosa a domicilio 24/7 con disponibilidad y respuesta inmediata en México (Cancún, Mérida) y Colombia (Medellín, Cartagena, Bogotá, Cali). Más de 30 fórmulas de vitaminas, minerales y nutrientes con valoración previa." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="google-site-verification" content="REEMPLAZAR_CON_TOKEN_GOOGLE_SEARCH_CONSOLE" />
+  <link rel="canonical" href="https://www.vitatherapyiv.com/" />
+  <link rel="alternate" hreflang="es" href="https://www.vitatherapyiv.com/" />
+  <link rel="alternate" hreflang="x-default" href="https://www.vitatherapyiv.com/" />
+  <link rel="icon" type="image/webp" href="/logo.webp" />
+  <link rel="preload" as="image" href="/enfermera-pacientes.webp" fetchpriority="high" />
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+  <!-- Open Graph / Branding -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:locale:alternate" content="es_CO" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:site_name" content="VITA IV THERAPY" />
+  <meta property="og:title" content="VITA IV THERAPY | Sueroterapia a Domicilio 24/7 · México y Colombia" />
+  <meta property="og:description" content="Atención personalizada 24/7 con disponibilidad y valoración previa. Infusiones intravenosas de vitaminas, minerales, aminoácidos y antioxidantes en Cancún, Mérida, Medellín, Cartagena, Bogotá y Cali." />
+  <meta property="og:image" content="https://www.vitatherapyiv.com/bolsa-logo.webp" />
+  <meta property="og:url" content="https://www.vitatherapyiv.com/" />
 
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      color: var(--text-dark);
-      background-color: var(--bg-light);
-      line-height: 1.6;
-    }
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VITA IV THERAPY | Terapia Intravenosa a Domicilio 24/7 · México y Colombia" />
+  <meta name="twitter:description" content="Hidratación intravenosa, vitaminas, minerales y antioxidantes con atención a domicilio 24/7 y valoración previa en México y Colombia." />
+  <meta name="twitter:image" content="https://www.vitatherapyiv.com/bolsa-logo.webp" />
 
-    header {
-      background-color: var(--white);
-      padding: 1.2rem 5%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
-      position: sticky;
-      top: 0;
-      z-index: 100;
-    }
+  <!-- Tipografía Editorial + Moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
-    .logo {
-      font-size: 1.6rem;
-      font-weight: 700;
-      letter-spacing: 2px;
-      color: var(--primary);
-      text-decoration: none;
-    }
+  <!-- Google Consent Mode V2 (Default Denied antes de GTM / Meta Pixel) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    window.gtag = window.gtag || gtag;
+    gtag("consent", "default", {
+      ad_storage: "denied",
+      analytics_storage: "denied",
+      ad_user_data: "denied",
+      ad_personalization: "denied",
+      wait_for_update: 500
+    });
+  </script>
 
-    nav a {
-      margin-left: 1.5rem;
-      text-decoration: none;
-      color: var(--text-dark);
-      font-weight: 500;
-      font-size: 0.95rem;
-      transition: color 0.2s;
-    }
+  <!-- Google Tag Manager (Sustituir GTM-XXXXXXX por ID de contenedor real) -->
+  <script>
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-XXXXXXX');
+  </script>
 
-    nav a:hover {
-      color: var(--secondary);
-    }
+  <!-- Meta Pixel (Sustituir PIXEL_ID_AQUI por ID real; permanece en revoke hasta consentimiento) -->
+  <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('consent', 'revoke');
+    fbq('init', 'PIXEL_ID_AQUI');
+    fbq('track', 'PageView');
+  </script>
 
-    .hero {
-      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
-      color: var(--white);
-      padding: 5rem 5%;
-      text-align: center;
-    }
-
-    .hero h1 {
-      font-size: 2.5rem;
-      max-width: 750px;
-      margin: 0 auto 1rem;
-      line-height: 1.2;
-    }
-
-    .hero p {
-      font-size: 1.1rem;
-      max-width: 600px;
-      margin: 0 auto 2rem;
-      opacity: 0.9;
-    }
-
-    .btn {
-      display: inline-block;
-      background-color: var(--accent);
-      color: var(--white);
-      padding: 0.85rem 2rem;
-      border-radius: 6px;
-      text-decoration: none;
-      font-weight: 600;
-      transition: opacity 0.2s;
-    }
-
-    .btn:hover {
-      opacity: 0.9;
-    }
-
-    section {
-      padding: 4rem 5%;
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .section-title {
-      text-align: center;
-      font-size: 1.9rem;
-      color: var(--primary);
-      margin-bottom: 0.5rem;
-    }
-
-    .section-subtitle {
-      text-align: center;
-      color: var(--text-muted);
-      margin-bottom: 3rem;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 2rem;
-    }
-
-    .card {
-      background: var(--white);
-      padding: 2rem;
-      border-radius: 10px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
-      border-top: 4px solid var(--secondary);
-    }
-
-    .card h3 {
-      color: var(--primary);
-      margin-bottom: 0.75rem;
-      font-size: 1.25rem;
-    }
-
-    .card p {
-      color: var(--text-muted);
-      font-size: 0.95rem;
-    }
-
-    .cta-box {
-      background-color: var(--white);
-      border-radius: 12px;
-      padding: 3rem 2rem;
-      text-align: center;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-    }
-
-    .cta-box h2 {
-      color: var(--primary);
-      margin-bottom: 1rem;
-    }
-
-    .cta-box p {
-      color: var(--text-muted);
-      max-width: 550px;
-      margin: 0 auto 1.5rem;
-    }
-
-    footer {
-      background-color: var(--primary);
-      color: var(--white);
-      text-align: center;
-      padding: 2rem 5%;
-      font-size: 0.9rem;
-      margin-top: 3rem;
-    }
-
-    @media (max-width: 600px) {
-      .hero h1 {
-        font-size: 1.9rem;
+  <!-- Schema.org: @graph (Organization + LocalBusiness/MedicalBusiness + FAQPage alineado 1:1 con DOM) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.vitatherapyiv.com/#organization",
+        "name": "VITA IV THERAPY",
+        "url": "https://www.vitatherapyiv.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.vitatherapyiv.com/logo.webp"
+        },
+        "email": "vitaivtherapy1@gmail.com",
+        "telephone": "+52-999-277-6901",
+        "sameAs": [
+          "https://www.instagram.com/vitaivtherapy1/",
+          "https://www.facebook.com/VitaIVTherapy1?locale=es_LA",
+          "https://www.tiktok.com/@vitaivtherapy1?_r=1&_t=ZS-9C2STJqYB7d",
+          "https://www.snapchat.com/add/vitaivtherapy1?share_id=lvn5b1-DeBc&locale=es-CO",
+          "https://www.youtube.com/@vitaivtherapy1"
+        ]
+      },
+      {
+        "@type": ["LocalBusiness", "MedicalBusiness"],
+        "@id": "https://www.vitatherapyiv.com/#business",
+        "name": "VITA IV THERAPY",
+        "parentOrganization": { "@id": "https://www.vitatherapyiv.com/#organization" },
+        "url": "https://www.vitatherapyiv.com/",
+        "logo": "https://www.vitatherapyiv.com/logo.webp",
+        "image": "https://www.vitatherapyiv.com/enfermera-pacientes.webp",
+        "telephone": "+52-999-277-6901",
+        "email": "vitaivtherapy1@gmail.com",
+        "openingHours": "Mo-Su 00:00-23:59",
+        "description": "Coordinación 24/7 con disponibilidad y valoración previa de servicios de bienestar, hidratación intravenosa y terapia intravenosa a domicilio mediante enfermeros certificados en México (Cancún, Mérida) y Colombia (Medellín, Cartagena, Bogotá, Cali).",
+        "areaServed": [
+          { "@type": "Country", "name": "México" },
+          { "@type": "City", "name": "Cancún" },
+          { "@type": "City", "name": "Mérida" },
+          { "@type": "Country", "name": "Colombia" },
+          { "@type": "City", "name": "Medellín" },
+          { "@type": "City", "name": "Cartagena" },
+          { "@type": "City", "name": "Bogotá" },
+          { "@type": "City", "name": "Cali" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.vitatherapyiv.com/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Dónde ofrecen el servicio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Llegamos a tu domicilio, hotel, Airbnb, oficina y eventos en México (Cancún / Quintana Roo y Mérida / Yucatán) y en Colombia (Medellín, Cartagena, Bogotá y Cali). Escríbenos para confirmar tu zona."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué horario atienden?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Contamos con coordinación y atención por WhatsApp las 24 horas, los 7 días de la semana, sujeta a disponibilidad operativa y valoración previa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es la sueroterapia intravenosa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es la administración intravenosa de líquidos, electrolitos, vitaminas, minerales, aminoácidos y antioxidantes orientada a acompañar la hidratación y el bienestar general en tu ubicación."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo elijo mi fórmula?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes explorar la herramienta «Encuentra tu Vita», revisar nuestros componentes y nutrientes o escribirnos por WhatsApp para recibir orientación personalizada tras una valoración previa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Atienden eventos y grupos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, coordinamos atención para cumpleaños, reuniones privadas, eventos corporativos, villas, hoteles, resorts y celebraciones especiales con valoración previa individual para cada participante."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto cuesta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Las tarifas varían según la ciudad, zona de cobertura, fórmula seleccionada y horario solicitado. Compartimos toda la información económica de forma clara por WhatsApp antes de confirmar tu cita."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Sustituye la atención médica?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. La sueroterapia y la terapia intravenosa a domicilio tienen un enfoque de bienestar e hidratación y no sustituyen una consulta médica ni un servicio de urgencias."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿En qué ciudades tienen cobertura actualmente?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Actualmente coordinamos visitas en México (Cancún / Quintana Roo y Mérida / Yucatán) y en Colombia (Medellín, Cartagena, Bogotá y Cali), además de zonas aledañas sujetas a disponibilidad."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Atienden hoteles, resorts y alojamientos vacacionales?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, acudimos directamente a habitaciones de hotel, suites, resorts, villas y alojamientos vacacionales como Airbnb, respetando los protocolos de acceso del establecimiento y la valoración previa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Pueden acudir a oficinas y espacios de trabajo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, coordinamos sesiones discretas en oficinas y espacios corporativos adaptándonos a agendas exigentes, siempre que el entorno permita condiciones adecuadas de higiene y comodidad."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cuánto tiempo dura aproximadamente una sesión?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La duración estimada de cada sesión suele ubicarse entre 45 y 90 minutos, confirmándose al coordinar la visita según la fórmula elegida y la valoración previa."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué incluye una sesión de atención a domicilio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Incluye valoración previa, traslado del profesional de enfermería certificado hasta tu ubicación, insumos estériles de un solo uso de calidad hospitalaria, la infusión seleccionada y acompañamiento durante toda la sesión."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Quién realiza la aplicación intravenosa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "La aplicación es realizada por enfermeros certificados y profesionales cualificados con experiencia en terapia intravenosa y protocolos de bioseguridad."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Utilizan materiales estériles y desechables?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, en cada visita utilizamos exclusivamente material estéril de un solo uso y estándares de calidad hospitalaria que se desechan de forma segura al finalizar la atención."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Cómo puedo consultar disponibilidad?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Puedes escribirnos directamente a nuestro WhatsApp oficial indicando tu ciudad, zona y horario deseado para confirmar disponibilidad de inmediato."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Debo reservar con antelación?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Contamos con disponibilidad 24/7 y coordinación ágil, aunque recomendamos escribirnos con antelación para asegurar el horario y el profesional en tu zona, especialmente en fines de semana o grupos."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo solicitar información antes de decidir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Por supuesto. Nuestra consulta inicial por WhatsApp es informativa y sin compromiso para que conozcas opciones, componentes y condiciones con total tranquilidad."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué ocurre después de enviar mi consulta?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Nuestro equipo responde por WhatsApp para confirmar cobertura en tu zona, realizar la valoración previa, resolver tus dudas y acordar el horario de visita."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Puedo solicitar orientación si no sé qué fórmula elegir?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, si no sabes qué fórmula elegir, te orientamos paso a paso según tus objetivos de bienestar y realizamos una valoración previa para sugerirte la alternativa más adecuada."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Atienden grupos y eventos privados?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, organizamos logística por turnos o simultánea según disponibilidad para grupos, familias, viajeros y eventos privados, manteniendo valoración individual para cada asistente."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Las visitas están sujetas a valoración previa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí, toda atención está sujeta a disponibilidad y valoración previa para verificar antecedentes, pertinencia y seguridad antes de confirmar o realizar la sesión."
+            }
+          }
+        ]
       }
-      nav {
-        display: none;
-      }
-    }
-  </style>
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="/styles.css" />
 </head>
-<body>
-
-  <header>
-    <a href="#" class="logo">SAOUX</a>
-    <nav>
-      <a href="#formulaciones">Formulaciones</a>
-      <a href="#beneficios">Beneficios</a>
-      <a href="#contacto">Contacto</a>
-    </nav>
-  </header>
-
-  <div class="hero">
-    <h1>Hidratación y Nutrición Celular de Alta Precisión</h1>
-    <p>Formulaciones intravenosas diseñadas para optimizar tu energía, recuperación y equilibrio metabólico bajo supervisión profesional.</p>
-    <a href="#contacto" class="btn">Solicitar Información</a>
-  </div>
-
-  <section id="formulaciones">
-    <h2 class="section-title">Nuestras Formulaciones</h2>
-    <p class="section-subtitle">Soluciones diseñadas para objetivos específicos de bienestar y rendimiento.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>SAOUX Vital Energy</h3>
-        <p>Complejo de vitaminas del grupo B, aminoácidos esenciales y electrolitos para combatir la fatiga y restaurar la vitalidad física y mental.</p>
-      </div>
-      <div class="card">
-        <h3>SAOUX Immune Defense</h3>
-        <p>Alta concentración de Vitamina C, Zinc y antioxidantes seleccionados para fortalecer las defensas naturales del organismo.</p>
-      </div>
-      <div class="card">
-        <h3>SAOUX Recovery & Detox</h3>
-        <p>Fórmula enfocada en la hidratación profunda, recuperación muscular post-esfuerzo y soporte antioxidante celular.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="beneficios">
-    <h2 class="section-title">¿Por qué elegir Sueroterapia IV?</h2>
-    <p class="section-subtitle">Biodisponibilidad inmediata directamente en el torrente sanguíneo.</p>
-    <div class="grid">
-      <div class="card">
-        <h3>Absorción al 100%</h3>
-        <p>Al evitar el sistema digestivo, los nutrientes llegan de forma íntegra y directa a tus células sin pérdidas en el proceso.</p>
-      </div>
-      <div class="card">
-        <h3>Protocolos Seguros</h3>
-        <p>Cada aplicación se realiza siguiendo estándares clínicos estrictos y valoración previa personalizada.</p>
-      </div>
-      <div class="card">
-        <h3>Resultados Rápidos</h3>
-        <p>Sensación de hidratación, claridad mental y bienestar general desde las primeras horas posteriores a la sesión.</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="contacto">
-    <div class="cta-box">
-      <h2>Agenda tu valoración o consulta</h2>
-      <p>Ponte en contacto con nuestro equipo para conocer el protocolo adecuado para ti o integrar las formulaciones SAOUX en tu clínica.</p>
-      <a href="mailto:contacto@saoux.com" class="btn">Contactar Ahora</a>
-    </div>
-  </section>
-
-  <footer>
-    <p>&copy; 2026 SAOUX. Todos los derechos reservados.</p>
-  </footer>
-
-</body>
-</html>
