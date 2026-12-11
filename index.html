@@ -1,807 +1,250 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>VITA IV THERAPY | Terapia Intravenosa a Domicilio 24/7 en México y Colombia</title>
-  <meta name="description" content="Terapia intravenosa a domicilio 24/7 en hoteles, Airbnb, residencias y oficinas de Cancún, Mérida, Medellín, Cartagena, Bogotá y Cali. Hidratación, vitaminas, minerales y nutrientes sujetos a evaluación previa." />
-  <link rel="canonical" href="https://vitaivtherapy.vercel.app/" />
-  <meta name="robots" content="index, follow" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="VITA IV THERAPY" />
-  <meta property="og:title" content="VITA IV THERAPY | Terapia Intravenosa a Domicilio 24/7" />
-  <meta property="og:description" content="Hidratación, vitaminas, minerales y apoyo nutricional a domicilio 24/7 en México y Colombia. Sujeto a evaluación previa." />
-  <meta property="og:url" content="https://vitaivtherapy.vercel.app/" />
-  <meta property="og:image" content="https://vitaivtherapy.vercel.app/im%C3%A1genes/3.webp" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="VITA IV THERAPY | Terapia Intravenosa a Domicilio 24/7" />
-  <meta name="twitter:description" content="Terapia intravenosa a domicilio 24/7 en hoteles, Airbnb, residencias y oficinas. Sujeto a evaluación previa." />
-  <link rel="manifest" href="/manifest.json" />
-  <meta name="theme-color" content="#0197B2" />
-  <link rel="icon" type="image/webp" href="/im%C3%A1genes/2.webp" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css" />
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "name": "VITA IV THERAPY",
-        "url": "https://vitaivtherapy.vercel.app/",
-        "logo": "https://vitaivtherapy.vercel.app/im%C3%A1genes/2.webp",
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "telephone": "+529992776901",
-          "contactType": "customer service",
-          "areaServed": ["MX", "CO"],
-          "availableLanguage": ["Spanish", "English"]
-        }
-      },
-      {
-        "@type": "LocalBusiness",
-        "name": "VITA IV THERAPY",
-        "url": "https://vitaivtherapy.vercel.app/",
-        "image": "https://vitaivtherapy.vercel.app/im%C3%A1genes/3.webp",
-        "telephone": "+529992776901",
-        "openingHours": "Mo-Su 00:00-23:59",
-        "areaServed": [
-          { "@type": "City", "name": "Cancún" },
-          { "@type": "City", "name": "Mérida" },
-          { "@type": "City", "name": "Medellín" },
-          { "@type": "City", "name": "Cartagena" },
-          { "@type": "City", "name": "Bogotá" },
-          { "@type": "City", "name": "Cali" }
-        ]
-      },
-      {
-        "@type": "Service",
-        "name": "Terapia Intravenosa a Domicilio 24/7",
-        "provider": { "@type": "Organization", "name": "VITA IV THERAPY" },
-        "description": "Servicio de hidratación, vitaminas, minerales y nutrientes a domicilio en hoteles, Airbnb, residencias y oficinas, sujeto a evaluación previa.",
-        "areaServed": ["Cancún", "Mérida", "Medellín", "Cartagena", "Bogotá", "Cali"]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Cómo funciona la terapia intravenosa a domicilio 24/7?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Nos contactas por WhatsApp o formulario, realizamos una evaluación previa y coordinamos la visita en tu hotel, Airbnb, residencia u oficina."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Debo realizar un pago anticipado?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. No se solicita pago anticipado para servicios ordinarios; el pago se realiza al finalizar la atención."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿En qué ciudades tienen cobertura?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Operamos en México (Cancún y Mérida) y Colombia (Medellín, Cartagena, Bogotá y Cali)."
-            }
-          }
-        ]
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SAOUX | Sueroterapia y Bienestar Intravenoso</title>
+  <style>
+    :root {
+      --primary: #0f4c5c;
+      --secondary: #2c7da0;
+      --accent: #e09f3e;
+      --bg-light: #f8fafc;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--bg-light);
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: var(--white);
+      padding: 1.2rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.6rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    nav a {
+      margin-left: 1.5rem;
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 500;
+      font-size: 0.95rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--secondary);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+      color: var(--white);
+      padding: 5rem 5%;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 2.5rem;
+      max-width: 750px;
+      margin: 0 auto 1rem;
+      line-height: 1.2;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      max-width: 600px;
+      margin: 0 auto 2rem;
+      opacity: 0.9;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--accent);
+      color: var(--white);
+      padding: 0.85rem 2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity 0.2s;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+    section {
+      padding: 4rem 5%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.9rem;
+      color: var(--primary);
+      margin-bottom: 0.5rem;
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-muted);
+      margin-bottom: 3rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: var(--white);
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+      border-top: 4px solid var(--secondary);
+    }
+
+    .card h3 {
+      color: var(--primary);
+      margin-bottom: 0.75rem;
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    .cta-box {
+      background-color: var(--white);
+      border-radius: 12px;
+      padding: 3rem 2rem;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    }
+
+    .cta-box h2 {
+      color: var(--primary);
+      margin-bottom: 1rem;
+    }
+
+    .cta-box p {
+      color: var(--text-muted);
+      max-width: 550px;
+      margin: 0 auto 1.5rem;
+    }
+
+    footer {
+      background-color: var(--primary);
+      color: var(--white);
+      text-align: center;
+      padding: 2rem 5%;
+      font-size: 0.9rem;
+      margin-top: 3rem;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 1.9rem;
       }
-    ]
-  }
-  </script>
+      nav {
+        display: none;
+      }
+    }
+  </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container nav-wrap">
-      <a class="brand-logo" href="/">
-        <img src="/im%C3%A1genes/2.webp" alt="VITA IV THERAPY" width="40" height="40" />
-        <span class="brand-wordmark">VITA IV<br />THERAPY</span>
-      </a>
 
-      <nav class="nav-menu-panel" id="navMenuPanel" aria-label="Navegación principal">
-        <ul class="nav-links">
-          <li><a href="#inicio">Inicio</a></li>
-          <li><a href="#terapias">Terapias</a></li>
-          <li><a href="#eventos">Grupos y Eventos</a></li>
-          <li><a href="#cobertura">Cobertura</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="#contacto">Contacto</a></li>
-        </ul>
-        <div class="nav-cities-sublist">
-          <a href="/terapia-iv-cancun">Cancún</a>
-          <a href="/terapia-iv-merida">Mérida</a>
-          <a href="/terapia-iv-medellin">Medellín</a>
-          <a href="/terapia-iv-cartagena">Cartagena</a>
-          <a href="/terapia-iv-bogota">Bogotá</a>
-          <a href="/terapia-iv-cali">Cali</a>
-        </div>
-      </nav>
-
-      <div class="header-actions">
-        <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20terapia%20intravenosa%20a%20domicilio%2024%2F7." target="_blank" rel="noopener noreferrer">Agendar WhatsApp</a>
-        <button type="button" class="hamburger-btn" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenuPanel">
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-          <span class="hamburger-line"></span>
-        </button>
-      </div>
-    </div>
+  <header>
+    <a href="#" class="logo">SAOUX</a>
+    <nav>
+      <a href="#formulaciones">Formulaciones</a>
+      <a href="#beneficios">Beneficios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
   </header>
 
-  <main id="inicio">
-    <section class="hero-section">
-      <div class="container hero-grid">
-        <div>
-          <div class="hero-badges-row">
-            <span class="hero-pill hero-pill-live"><span class="live-dot" aria-hidden="true"></span> Servicio a Domicilio 24/7</span>
-            <span class="hero-pill">México y Colombia · Sujeto a evaluación previa</span>
-          </div>
+  <div class="hero">
+    <h1>Hidratación y Nutrición Celular de Alta Precisión</h1>
+    <p>Formulaciones intravenosas diseñadas para optimizar tu energía, recuperación y equilibrio metabólico bajo supervisión profesional.</p>
+    <a href="#contacto" class="btn">Solicitar Información</a>
+  </div>
 
-          <h1 class="serif-title hero-title">Hidratación y <span class="serif-italic">Bienestar</span> Intravenoso a Domicilio</h1>
-
-          <p class="hero-lead">Llevamos fórmulas con vitaminas, minerales, electrolitos y nutrientes directamente a tu hotel, Airbnb, residencia u oficina en Cancún, Mérida, Medellín, Cartagena, Bogotá y Cali.</p>
-
-          <div class="hero-location-pills">
-            <span class="loc-chip">Hoteles</span>
-            <span class="loc-chip">Airbnb</span>
-            <span class="loc-chip">Residencias</span>
-            <span class="loc-chip">Oficinas</span>
-          </div>
-
-          <div class="hero-cta-row">
-            <a class="btn btn-primary" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20terapia%20intravenosa%20a%20domicilio%2024%2F7." target="_blank" rel="noopener noreferrer">Solicitar por WhatsApp</a>
-            <a class="btn btn-secondary" href="#terapias">Explorar 16 Fórmulas</a>
-          </div>
-
-          <div class="hero-trust-strip">
-            <div class="trust-box">
-              <strong>Sin Pago Anticipado</strong>
-              <span>Pagas al finalizar tu servicio ordinario.</span>
-            </div>
-            <div class="trust-box">
-              <strong>Evaluación Previa</strong>
-              <span>Atención personalizada y consentimiento informado.</span>
-            </div>
-            <div class="trust-box">
-              <strong>6 Ciudades Activas</strong>
-              <span>Cobertura 24/7 en México y Colombia.</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="hero-showcase">
-          <div class="hero-photo-frame">
-            <img src="/im%C3%A1genes/3.webp" alt="Atención personalizada de terapia intravenosa a domicilio VITA IV THERAPY" width="720" height="480" />
-            <div class="hero-photo-overlay">
-              <div>
-                <strong>Atención Privada 24/7</strong>
-                <span>Cancún · Mérida · Medellín · Cartagena · Bogotá · Cali</span>
-              </div>
-              <span class="concierge-pill">24/7</span>
-            </div>
-          </div>
-
-          <div class="metrics-bar">
-            <div class="metric-item">
-              <span class="metric-num">16</span>
-              <span class="metric-label">Fórmulas IV</span>
-            </div>
-            <div class="metric-item">
-              <span class="metric-num">6</span>
-              <span class="metric-label">Ciudades MX / CO</span>
-            </div>
-            <div class="metric-item">
-              <span class="metric-num">$0</span>
-              <span class="metric-label">Pago Anticipado</span>
-            </div>
-          </div>
-        </div>
+  <section id="formulaciones">
+    <h2 class="section-title">Nuestras Formulaciones</h2>
+    <p class="section-subtitle">Soluciones diseñadas para objetivos específicos de bienestar y rendimiento.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>SAOUX Vital Energy</h3>
+        <p>Complejo de vitaminas del grupo B, aminoácidos esenciales y electrolitos para combatir la fatiga y restaurar la vitalidad física y mental.</p>
       </div>
-    </section>
-
-    <section class="manifesto-section" id="nosotros">
-      <div class="container manifesto-interactive-grid">
-        <div>
-          <span class="eyebrow">Bienestar a tu alcance · Sin traslados</span>
-          <h2 class="serif-title" style="font-size: clamp(1.9rem, 4.5vw, 2.8rem); color: var(--teal-deep); margin-bottom: 12px;">Cómo coordinamos tu sesión a domicilio</h2>
-          <p style="color: var(--text-muted); margin-bottom: 14px;">Nuestro modelo combina comodidad y transparencia: evaluamos tu solicitud previamente, confirmamos cobertura en tu ciudad y acudimos al lugar donde te encuentres.</p>
-          <div class="legal-box-note">
-            La información contenida en este sitio tiene fines informativos y de bienestar general. Los servicios ofrecidos por VITA IV THERAPY no sustituyen la valoración, diagnóstico o tratamiento proporcionado por profesionales de la salud. La prestación de los servicios está sujeta a cobertura, disponibilidad operativa, evaluación previa y consentimiento informado cuando resulte aplicable.
-          </div>
-        </div>
-
-        <div class="manifesto-cards">
-          <div class="m-card">
-            <h3>1. Contacto y Evaluación Previa</h3>
-            <p>Indícanos tu ciudad, ubicación (hotel, Airbnb, residencia u oficina) y objetivo de bienestar para realizar la evaluación previa.</p>
-          </div>
-          <div class="m-card">
-            <h3>2. Atención en tu Ubicación 24/7</h3>
-            <p>Acudimos puntualmente con insumos estériles desechables y consentimiento informado cuando resulte aplicable.</p>
-          </div>
-          <div class="m-card">
-            <h3>3. Pago al Finalizar</h3>
-            <p>No se solicita pago anticipado para servicios ordinarios; liquidas al concluir la atención.</p>
-          </div>
-        </div>
+      <div class="card">
+        <h3>SAOUX Immune Defense</h3>
+        <p>Alta concentración de Vitamina C, Zinc y antioxidantes seleccionados para fortalecer las defensas naturales del organismo.</p>
       </div>
-    </section>
-
-    <section class="catalog-section" id="terapias">
-      <div class="container">
-        <div class="section-head-center">
-          <span class="eyebrow">Catálogo Completo · 16 Fórmulas</span>
-          <h2 class="serif-title">Fórmulas de Hidratación, Vitaminas y <span class="serif-italic">Nutrientes</span></h2>
-          <p>Selecciona por categoría o busca tu fórmula. Todas las aplicaciones están sujetas a evaluación previa y consentimiento informado cuando resulte aplicable.</p>
-        </div>
-
-        <div class="catalog-controls">
-          <div class="filter-bar" role="group" aria-label="Filtrar fórmulas">
-            <button type="button" class="filter-btn active" data-filter="all">Todas (16)</button>
-            <button type="button" class="filter-btn" data-filter="hidratacion">Hidratación y Energía</button>
-            <button type="button" class="filter-btn" data-filter="vitaminas">Vitaminas y Bienestar</button>
-            <button type="button" class="filter-btn" data-filter="nutricional">Apoyo Nutricional</button>
-          </div>
-
-          <div class="search-box-wrap">
-            <input type="search" id="formulaSearchInput" placeholder="Buscar fórmula (ej. Myers, NAD, Glutathione)..." aria-label="Buscar fórmula" />
-          </div>
-        </div>
-
-        <div class="formulas-grid">
-          <article class="formula-card" data-formula data-category="hidratacion">
-            <div class="formula-img-box">
-              <span class="formula-tag">Hidratación</span>
-              <img src="/im%C3%A1genes/16.webp" alt="Pure Hydration IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Hidratación y Electrolitos</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Pure Hydration IV</h3>
-              <p class="formula-desc">Solución enfocada en hidratación y reposición de electrolitos para acompañar jornadas de calor, viajes o actividad intensa.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Pure%20Hydration%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="vitaminas">
-            <div class="formula-img-box">
-              <span class="formula-tag">Vitaminas</span>
-              <img src="/im%C3%A1genes/17.webp" alt="Myers Cocktail IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Vitaminas y Minerales</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Myers Cocktail IV</h3>
-              <p class="formula-desc">Combinación clásica de vitaminas, minerales y electrolitos orientada al bienestar general y apoyo nutricional integral.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Myers%20Cocktail%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="hidratacion">
-            <div class="formula-img-box">
-              <span class="formula-tag">Hidratación</span>
-              <img src="/im%C3%A1genes/18.webp" alt="Hangover Relief IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Hidratación y Vitaminas</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Hangover Relief IV</h3>
-              <p class="formula-desc">Apoyo de hidratación intensiva con electrolitos, vitaminas y nutrientes tras celebraciones o desvelos.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Hangover%20Relief%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="vitaminas">
-            <div class="formula-img-box">
-              <span class="formula-tag">Vitaminas</span>
-              <img src="/im%C3%A1genes/19.webp" alt="Immunity Boost IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Vitaminas y Minerales</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Immunity Boost IV</h3>
-              <p class="formula-desc">Aporte concentrado de vitaminas, minerales y nutrientes diseñado como respaldo nutricional para tus rutinas diarias.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Immunity%20Boost%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="hidratacion">
-            <div class="formula-img-box">
-              <span class="formula-tag">Energía</span>
-              <img src="/im%C3%A1genes/20.webp" alt="Energy & Focus IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Vitaminas y Nutrientes</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Energy &amp; Focus IV</h3>
-              <p class="formula-desc">Fórmula con vitaminas del complejo B, minerales y electrolitos para acompañar jornadas laborales o de estudio exigentes.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Energy%20%26%20Focus%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="nutricional">
-            <div class="formula-img-box">
-              <span class="formula-tag">Nutricional</span>
-              <img src="/im%C3%A1genes/21.webp" alt="NAD+ Cellular IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Apoyo Nutricional</span><span>Sujeto a evaluación previa</span></div>
-              <h3>NAD+ Cellular IV</h3>
-              <p class="formula-desc">Infusión especializada de apoyo nutricional e hidratación orientada a programas integrales de bienestar.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20NAD%2B%20Cellular%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="vitaminas">
-            <div class="formula-img-box">
-              <span class="formula-tag">Bienestar</span>
-              <img src="/im%C3%A1genes/22.webp" alt="Beauty & Glow IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Vitaminas y Nutrientes</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Beauty &amp; Glow IV</h3>
-              <p class="formula-desc">Mezcla de hidratación, vitaminas y nutrientes enfocada en el cuidado y bienestar integral desde el interior.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Beauty%20%26%20Glow%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="nutricional">
-            <div class="formula-img-box">
-              <span class="formula-tag">Nutricional</span>
-              <img src="/im%C3%A1genes/23.webp" alt="Glutathione Master IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Nutrientes y Bienestar</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Glutathione Master IV</h3>
-              <p class="formula-desc">Aporte de nutrientes e hidratación diseñado para complementar rutinas de bienestar y equilibrio general.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Glutathione%20Master%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="hidratacion">
-            <div class="formula-img-box">
-              <span class="formula-tag">Deporte</span>
-              <img src="/im%C3%A1genes/24.webp" alt="Athletic Recovery IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Electrolitos y Minerales</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Athletic Recovery IV</h3>
-              <p class="formula-desc">Reposición de líquidos, electrolitos, minerales y vitaminas tras entrenamientos o competencias físicas.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Athletic%20Recovery%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="hidratacion">
-            <div class="formula-img-box">
-              <span class="formula-tag">Viajeros</span>
-              <img src="/im%C3%A1genes/25.webp" alt="Jet Lag Reset IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Hidratación y Vitaminas</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Jet Lag Reset IV</h3>
-              <p class="formula-desc">Hidratación con electrolitos y vitaminas pensada para viajeros después de vuelos largos o cambios de horario.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Jet%20Lag%20Reset%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="nutricional">
-            <div class="formula-img-box">
-              <span class="formula-tag">Nutricional</span>
-              <img src="/im%C3%A1genes/26.webp" alt="Detox & Cleanse IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Hidratación y Nutrientes</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Detox &amp; Cleanse IV</h3>
-              <p class="formula-desc">Combinación de hidratación, vitaminas y minerales como apoyo nutricional para tu sensación de bienestar.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Detox%20%26%20Cleanse%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="vitaminas">
-            <div class="formula-img-box">
-              <span class="formula-tag">Vitaminas</span>
-              <img src="/im%C3%A1genes/27.webp" alt="High Dose Vitamin C IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Vitaminas y Bienestar</span><span>Sujeto a evaluación previa</span></div>
-              <h3>High Dose Vitamin C IV</h3>
-              <p class="formula-desc">Aporte intravenoso de vitamina C e hidratación sujeto a valoración de idoneidad en evaluación previa.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20High%20Dose%20Vitamin%20C%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="nutricional">
-            <div class="formula-img-box">
-              <span class="formula-tag">Nutricional</span>
-              <img src="/im%C3%A1genes/28.webp" alt="Metabolic & Fitness IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Apoyo Nutricional</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Metabolic &amp; Fitness IV</h3>
-              <p class="formula-desc">Fórmula de apoyo nutricional con vitaminas, minerales y nutrientes para acompañar estilos de vida activos.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Metabolic%20%26%20Fitness%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="vitaminas">
-            <div class="formula-img-box">
-              <span class="formula-tag">Bienestar</span>
-              <img src="/im%C3%A1genes/29.webp" alt="Calm & Stress Relief IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Minerales y Vitaminas</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Calm &amp; Stress Relief IV</h3>
-              <p class="formula-desc">Hidratación suave enriquecida con minerales y vitaminas para acompañar momentos de descanso y bienestar.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Calm%20%26%20Stress%20Relief%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="hidratacion">
-            <div class="formula-img-box">
-              <span class="formula-tag">Hidratación</span>
-              <img src="/im%C3%A1genes/30.webp" alt="Stomach & GI Comfort IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Hidratación y Electrolitos</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Stomach &amp; GI Comfort IV</h3>
-              <p class="formula-desc">Reposición de líquidos, electrolitos y vitaminas enfocada en hidratación y bienestar digestivo general.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Stomach%20%26%20GI%20Comfort%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="formula-card" data-formula data-category="nutricional">
-            <div class="formula-img-box">
-              <span class="formula-tag">Personalizada</span>
-              <img src="/im%C3%A1genes/31.webp" alt="Custom Executive IV" loading="lazy" />
-            </div>
-            <div class="formula-body">
-              <div class="formula-meta"><span>Fórmula a Medida</span><span>Sujeto a evaluación previa</span></div>
-              <h3>Custom Executive IV</h3>
-              <p class="formula-desc">Selección personalizada de hidratación, vitaminas, minerales y nutrientes definida tras evaluación previa individual.</p>
-              <div class="formula-footer">
-                <span class="formula-badge-eval">Evaluación previa</span>
-                <a class="btn btn-primary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20para%20Custom%20Executive%20IV." target="_blank" rel="noopener noreferrer">Solicitar</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="events-section" id="eventos">
-      <div class="container">
-        <div class="section-head-center">
-          <span class="eyebrow">Coordinación Grupal · México y Colombia</span>
-          <h2 class="serif-title">Atención Simultánea para <span class="serif-italic">Grupos y Eventos</span></h2>
-          <p>Selecciona el tipo de evento para conocer cómo organizamos sesiones simultáneas en hoteles, villas, residencias u oficinas.</p>
-        </div>
-
-        <div class="events-network-grid">
-          <div class="events-selector-list" role="group" aria-label="Tipos de eventos">
-            <button type="button" class="event-node-btn active" data-event="Bodas">Bodas</button>
-            <button type="button" class="event-node-btn" data-event="Eventos corporativos">Eventos corporativos</button>
-            <button type="button" class="event-node-btn" data-event="Congresos">Congresos</button>
-            <button type="button" class="event-node-btn" data-event="Equipos deportivos">Equipos deportivos</button>
-            <button type="button" class="event-node-btn" data-event="Grupos turísticos">Grupos turísticos</button>
-            <button type="button" class="event-node-btn" data-event="Reuniones privadas">Reuniones privadas</button>
-            <button type="button" class="event-node-btn" data-event="Despedidas de soltero">Despedidas de soltero</button>
-            <button type="button" class="event-node-btn" data-event="Despedidas de soltera">Despedidas de soltera</button>
-          </div>
-
-          <div class="event-detail-panel">
-            <span class="eyebrow" id="eventDetailBadge">Grupos y Celebraciones · México y Colombia</span>
-            <h3 class="serif-title" id="eventDetailTitle">Hidratación y Bienestar para Bodas</h3>
-            <p id="eventDetailDesc">Coordinación grupal y atención simultánea para novios, familiares e invitados en hoteles, villas o residencias antes o después de la celebración.</p>
-            <ul id="eventDetailHighlights">
-              <li>• Coordinación grupal con disponibilidad programada o 24/7</li>
-              <li>• Atención simultánea en hoteles, Airbnb o residencias</li>
-              <li>• Descuentos para grupos y evaluación previa individual</li>
-            </ul>
-            <button type="button" class="btn btn-primary" id="eventBookingBtn">Cotizar Grupo / Evento</button>
-          </div>
-        </div>
-
-        <div class="group-benefits-strip">
-          <div class="g-benefit">
-            <strong>Atención Simultánea</strong>
-            <span>Varios asistentes atendidos en paralelo en la misma ubicación.</span>
-          </div>
-          <div class="g-benefit">
-            <strong>Descuentos Grupales</strong>
-            <span>Tarifas preferenciales según número de sesiones coordinadas.</span>
-          </div>
-          <div class="g-benefit">
-            <strong>Disponibilidad 24/7</strong>
-            <span>Horarios programados o atención bajo demanda según cobertura.</span>
-          </div>
-          <div class="g-benefit">
-            <strong>Evaluación Individual</strong>
-            <span>Cada participante cuenta con evaluación previa y consentimiento.</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="coverage-section" id="cobertura">
-      <div class="container">
-        <div class="section-head-center">
-          <span class="eyebrow">Cobertura Autorizada · 6 Ciudades</span>
-          <h2 class="serif-title">Presencia en <span class="serif-italic">México y Colombia</span></h2>
-          <p>Selecciona un país para filtrar nuestras sedes locales y explorar las zonas de atención 24/7.</p>
-        </div>
-
-        <div class="country-tabs" role="group" aria-label="Filtrar ciudades por país">
-          <button type="button" class="country-tab-btn active" data-country="all">Todas (6 Ciudades)</button>
-          <button type="button" class="country-tab-btn" data-country="mx">México (2)</button>
-          <button type="button" class="country-tab-btn" data-country="co">Colombia (4)</button>
-        </div>
-
-        <div class="cities-grid" id="ciudades">
-          <article class="city-card" data-country="mx">
-            <div>
-              <span class="city-country">México · 24/7</span>
-              <h3>Cancún</h3>
-              <p class="city-zones">Zona Hotelera, Puerto Cancún, Costa Mujeres, residencias y alojamientos Airbnb.</p>
-            </div>
-            <div class="city-actions">
-              <a class="btn btn-primary btn-sm" href="/terapia-iv-cancun">Ver Cancún</a>
-              <a class="btn btn-secondary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20en%20Canc%C3%BAn." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            </div>
-          </article>
-
-          <article class="city-card" data-country="mx">
-            <div>
-              <span class="city-country">México · 24/7</span>
-              <h3>Mérida</h3>
-              <p class="city-zones">Paseo de Montejo, Montes de Amé, Altabrisa, Temozón Norte, residencias y oficinas.</p>
-            </div>
-            <div class="city-actions">
-              <a class="btn btn-primary btn-sm" href="/terapia-iv-merida">Ver Mérida</a>
-              <a class="btn btn-secondary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20en%20M%C3%A9rida." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            </div>
-          </article>
-
-          <article class="city-card" data-country="co">
-            <div>
-              <span class="city-country">Colombia · 24/7</span>
-              <h3>Medellín</h3>
-              <p class="city-zones">El Poblado, Provenza, Laureles, Manila, Envigado, hoteles, Airbnb y oficinas.</p>
-            </div>
-            <div class="city-actions">
-              <a class="btn btn-primary btn-sm" href="/terapia-iv-medellin">Ver Medellín</a>
-              <a class="btn btn-secondary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20en%20Medell%C3%ADn." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            </div>
-          </article>
-
-          <article class="city-card" data-country="co">
-            <div>
-              <span class="city-country">Colombia · 24/7</span>
-              <h3>Cartagena</h3>
-              <p class="city-zones">Bocagrande, Centro Histórico, Getsemaní, Castillogrande, Manga y Zona Norte.</p>
-            </div>
-            <div class="city-actions">
-              <a class="btn btn-primary btn-sm" href="/terapia-iv-cartagena">Ver Cartagena</a>
-              <a class="btn btn-secondary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20en%20Cartagena." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            </div>
-          </article>
-
-          <article class="city-card" data-country="co">
-            <div>
-              <span class="city-country">Colombia · 24/7</span>
-              <h3>Bogotá</h3>
-              <p class="city-zones">Parque de la 93, Chicó, Usaquén, Chapinero Alto, Rosales, hoteles y oficinas.</p>
-            </div>
-            <div class="city-actions">
-              <a class="btn btn-primary btn-sm" href="/terapia-iv-bogota">Ver Bogotá</a>
-              <a class="btn btn-secondary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20en%20Bogot%C3%A1." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            </div>
-          </article>
-
-          <article class="city-card" data-country="co">
-            <div>
-              <span class="city-country">Colombia · 24/7</span>
-              <h3>Cali</h3>
-              <p class="city-zones">Granada, El Peñón, Ciudad Jardín, San Antonio, Pance, hoteles y residencias.</p>
-            </div>
-            <div class="city-actions">
-              <a class="btn btn-primary btn-sm" href="/terapia-iv-cali">Ver Cali</a>
-              <a class="btn btn-secondary btn-sm" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20solicito%20evaluaci%C3%B3n%20previa%20en%20Cali." target="_blank" rel="noopener noreferrer">WhatsApp</a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="faq-section" id="faq">
-      <div class="container">
-        <div class="section-head-center">
-          <span class="eyebrow">Preguntas Frecuentes</span>
-          <h2 class="serif-title">Todo lo que necesitas saber antes de <span class="serif-italic">agendar</span></h2>
-        </div>
-
-        <div class="faq-list">
-          <details class="faq-item">
-            <summary>¿Debo realizar algún pago anticipado para agendar?</summary>
-            <p>No. No se solicita pago anticipado para servicios ordinarios; el pago se realiza al finalizar la atención. Para grupos y eventos especiales pueden existir condiciones acordadas previamente.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Atienden en hoteles, Airbnb y oficinas?</summary>
-            <p>Sí, brindamos atención a domicilio 24/7 en hoteles, departamentos Airbnb, residencias privadas y oficinas dentro de nuestras zonas de cobertura en Cancún, Mérida, Medellín, Cartagena, Bogotá y Cali.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿En qué consiste la evaluación previa?</summary>
-            <p>Antes de coordinar y aplicar cualquier fórmula, realizamos una evaluación previa para confirmar disponibilidad operativa, verificar idoneidad y recabar tu consentimiento informado cuando resulte aplicable.</p>
-          </details>
-          <details class="faq-item">
-            <summary>¿Puedo agendar para varias personas al mismo tiempo?</summary>
-            <p>Sí, contamos con coordinación grupal y atención simultánea para bodas, eventos corporativos, equipos deportivos y grupos turísticos.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-    <section class="booking-section" id="contacto">
-      <div class="container booking-grid">
-        <div class="booking-info">
-          <span class="eyebrow" style="color: #7ee3f5;">Agenda 24/7 · México y Colombia</span>
-          <h2 class="serif-title">Solicita tu Evaluación Previa</h2>
-          <p>Completa el formulario o escríbenos directamente por WhatsApp al <strong>+52 999 277 6901</strong> para confirmar disponibilidad en tu ciudad.</p>
-          <ul class="booking-perks">
-            <li>✓ Sin pago anticipado para servicios ordinarios</li>
-            <li>✓ Atención en hoteles, Airbnb, residencias y oficinas</li>
-            <li>✓ Sujeta a evaluación previa y consentimiento informado</li>
-          </ul>
-          <a class="btn btn-primary" style="background: #25d366; color: #052e16;" href="https://wa.me/529992776901?text=Hola%20VITA%20IV%20THERAPY%2C%20deseo%20agendar%20una%20evaluaci%C3%B3n%20previa." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp Ahora</a>
-        </div>
-
-        <div class="booking-form-card">
-          <h3>Formulario de Solicitud</h3>
-          <p class="form-sub">Respuesta rápida para coordinar tu atención 24/7.</p>
-
-          <form id="bookingForm" novalidate>
-            <input type="text" name="website_hp" style="display:none;" tabindex="-1" autocomplete="off" />
-            <div class="form-grid">
-              <div class="form-group">
-                <label for="nameInput">Nombre completo *</label>
-                <input type="text" id="nameInput" name="name" placeholder="Tu nombre" required />
-              </div>
-              <div class="form-group">
-                <label for="phoneInput">Teléfono / WhatsApp *</label>
-                <input type="tel" id="phoneInput" name="phone" placeholder="+52 o +57..." required />
-              </div>
-            </div>
-
-            <div class="form-group" style="margin-top: 12px;">
-              <label for="citySelect">Ciudad de atención *</label>
-              <select id="citySelect" name="city" required>
-                <option value="">Selecciona una ciudad...</option>
-                <option value="Cancún (México)">Cancún (México)</option>
-                <option value="Mérida (México)">Mérida (México)</option>
-                <option value="Medellín (Colombia)">Medellín (Colombia)</option>
-                <option value="Cartagena (Colombia)">Cartagena (Colombia)</option>
-                <option value="Bogotá (Colombia)">Bogotá (Colombia)</option>
-                <option value="Cali (Colombia)">Cali (Colombia)</option>
-              </select>
-            </div>
-
-            <div class="form-group" style="margin-top: 12px;">
-              <label for="commentsInput">Fórmula de interés, hotel/zona o detalles</label>
-              <textarea id="commentsInput" name="comments" rows="3" placeholder="Ej. Myers Cocktail IV en Zona Hotelera Cancún, 2 personas..."></textarea>
-            </div>
-
-            <label class="consent-row" for="consentCheckbox">
-              <input type="checkbox" id="consentCheckbox" required />
-              <span>He leído y acepto el <a href="/legal/privacidad">Aviso de Privacidad</a> y entiendo que el servicio está sujeto a evaluación previa.</span>
-            </label>
-
-            <button type="submit" class="btn btn-primary form-submit-btn">Validar y Continuar a WhatsApp</button>
-            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
-          </form>
-
-          <p class="form-disclaimer">
-            La información contenida en este sitio tiene fines informativos y de bienestar general. Los servicios ofrecidos por VITA IV THERAPY no sustituyen la valoración, diagnóstico o tratamiento proporcionado por profesionales de la salud. La prestación de los servicios está sujeta a cobertura, disponibilidad operativa, evaluación previa y consentimiento informado cuando resulte aplicable.
-          </p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-col">
-          <h4>VITA IV THERAPY</h4>
-          <p style="font-size: 0.82rem; color: #cbe6eb;">Terapia intravenosa a domicilio 24/7 en México y Colombia. Hidratación, vitaminas, minerales y nutrientes sujetos a evaluación previa.</p>
-        </div>
-        <div class="footer-col">
-          <h4>México</h4>
-          <ul>
-            <li><a href="/terapia-iv-cancun">Cancún</a></li>
-            <li><a href="/terapia-iv-merida">Mérida</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Colombia</h4>
-          <ul>
-            <li><a href="/terapia-iv-medellin">Medellín</a></li>
-            <li><a href="/terapia-iv-cartagena">Cartagena</a></li>
-            <li><a href="/terapia-iv-bogota">Bogotá</a></li>
-            <li><a href="/terapia-iv-cali">Cali</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Legal</h4>
-          <ul>
-            <li><a href="/legal/privacidad">Aviso de Privacidad</a></li>
-            <li><a href="/legal/cookies">Política de Cookies</a></li>
-            <li><a href="/legal/terminos">Términos y Condiciones</a></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="footer-disclaimer">
-        La información contenida en este sitio tiene fines informativos y de bienestar general. Los servicios ofrecidos por VITA IV THERAPY no sustituyen la valoración, diagnóstico o tratamiento proporcionado por profesionales de la salud. La prestación de los servicios está sujeta a cobertura, disponibilidad operativa, evaluación previa y consentimiento informado cuando resulte aplicable.
-      </div>
-
-      <div class="footer-bottom">
-        <span>© 2026 VITA IV THERAPY. Todos los derechos reservados.</span>
-        <span>No se solicita pago anticipado para servicios ordinarios.</span>
+      <div class="card">
+        <h3>SAOUX Recovery & Detox</h3>
+        <p>Fórmula enfocada en la hidratación profunda, recuperación muscular post-esfuerzo y soporte antioxidante celular.</p>
       </div>
     </div>
+  </section>
+
+  <section id="beneficios">
+    <h2 class="section-title">¿Por qué elegir Sueroterapia IV?</h2>
+    <p class="section-subtitle">Biodisponibilidad inmediata directamente en el torrente sanguíneo.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Absorción al 100%</h3>
+        <p>Al evitar el sistema digestivo, los nutrientes llegan de forma íntegra y directa a tus células sin pérdidas en el proceso.</p>
+      </div>
+      <div class="card">
+        <h3>Protocolos Seguros</h3>
+        <p>Cada aplicación se realiza siguiendo estándares clínicos estrictos y valoración previa personalizada.</p>
+      </div>
+      <div class="card">
+        <h3>Resultados Rápidos</h3>
+        <p>Sensación de hidratación, claridad mental y bienestar general desde las primeras horas posteriores a la sesión.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="cta-box">
+      <h2>Agenda tu valoración o consulta</h2>
+      <p>Ponte en contacto con nuestro equipo para conocer el protocolo adecuado para ti o integrar las formulaciones SAOUX en tu clínica.</p>
+      <a href="mailto:contacto@saoux.com" class="btn">Contactar Ahora</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 SAOUX. Todos los derechos reservados.</p>
   </footer>
 
-  <a class="wa-float" href="https://wa.me/529992776901" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp VITA IV THERAPY">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.77 14.08c-.24.68-1.41 1.3-1.94 1.38-.51.08-1.15.11-1.85-.11-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07s.77-2.18 1.04-2.48c.27-.3.6-.37.8-.37.2 0 .4.01.57.01.18 0 .43-.07.67.51.24.59.82 2.01.89 2.16.07.15.12.32.02.52-.1.2-.15.32-.3.5-.15.18-.31.4-.45.54-.15.15-.3.31-.13.61.17.3.77 1.27 1.65 2.06 1.14 1.01 2.1 1.33 2.4 1.48.3.15.48.12.66-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4z"/>
-    </svg>
-  </a>
-
-  <script src="/script.js" defer></script>
 </body>
 </html>
