@@ -57,7 +57,7 @@
       "telephone": "+52-999-277-6901",
       "email": "vitaivtherapy1@gmail.com",
       "openingHours": "Mo-Su 00:00-23:59",
-      "description": "Coordinación 24/7 con disponibilidad y valoración previa de servicios de bienestar, hidratación intravenosa y terapia intravenosa a domicilio mediante enfermeros certificados en Colombia y México.",
+      "description": "Coordinación 24/7 con disponibilidad y valoración previa de servicios de bienestar, hidratación intravenosa y terapia intravenosa a domicilio mediante profesionales de enfermería titulados y documentados en Colombia y México.",
       "areaServed": [
         {"@type": "Country", "name": "Colombia"},
         {"@type": "Country", "name": "México"},
@@ -85,7 +85,7 @@
           "name": "¿Dónde ofrecen el servicio?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Llegamos a tu domicilio, hotel, Airbnb, oficina y eventos en México (Yucatán, Quintana Roo, CDMX y Baja California Sur) y en Colombia (Medellín, Cali, Cartagena y Bogotá). Escríbenos para confirmar tu zona."
+            "text": "Llegamos a tu domicilio, hotel, Airbnb, oficina y eventos en México (Cancún y Mérida) y en Colombia (Medellín, Cartagena, Bogotá y Cali). Escríbenos para confirmar tu zona."
           }
         },
         {
@@ -125,7 +125,7 @@
           "name": "¿Quién realiza la aplicación intravenosa?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "La atención es coordinada con enfermeros certificados y profesionales cualificados, utilizando material estéril de un solo uso, protocolos de bioseguridad y valoración previa."
+            "text": "La atención es coordinada con profesionales de enfermería titulados y documentados y profesionales cualificados, utilizando material estéril de un solo uso, protocolos de bioseguridad y valoración previa."
           }
         }
       ]
@@ -281,19 +281,19 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 74px;
-      gap: 8px;
+      height: 66px;
+      gap: 10px;
     }
     .brand-logo {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
       text-decoration: none;
       color: var(--teal-deep);
       flex-shrink: 0;
     }
     .brand-logo img {
-      height: 54px;
+      height: 58px;
       width: auto;
       object-fit: contain;
     }
@@ -303,14 +303,14 @@
       color: var(--brand-primary);
       letter-spacing: 0.01em;
       border-left: 1.5px solid var(--border);
-      padding-left: 8px;
+      padding-left: 9px;
       line-height: 1.2;
-      max-width: 112px;
+      max-width: 120px;
     }
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 11px;
+      gap: 13px;
       list-style: none;
     }
     .nav-links a {
@@ -328,7 +328,7 @@
     .header-actions {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 8px;
       flex-shrink: 0;
     }
     .lang-toggle {
@@ -364,7 +364,7 @@
       cursor: pointer;
     }
     main {
-      padding-top: 74px;
+      padding-top: 66px;
     }
     /* HERO EDITORIAL */
     .hero-section {
@@ -1639,7 +1639,7 @@
       background: #ffffff;
       border: 1px solid var(--border);
       border-radius: var(--radius-lg);
-      padding: 20px 24px;
+      padding: 14px 16px;
       margin-bottom: 52px;
       box-shadow: var(--shadow-sm);
     }
@@ -1683,7 +1683,7 @@
     }
     .feed-mini-track {
       display: flex;
-      gap: 14px;
+      gap: 10px;
       transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
       will-change: transform;
     }
@@ -1702,10 +1702,10 @@
     }
     .feed-mini-item img {
       width: 100%;
-      height: 150px;
-      object-fit: contain;
-      background: #ffffff;
-      padding: 6px;
+      height: 225px;
+      object-fit: cover;
+      background: var(--bg-ice);
+      padding: 0;
     }
     .feed-mini-item span {
       display: block;
@@ -1963,64 +1963,59 @@
     .footer-socials a:hover {
       background: var(--brand-primary);
     }
-    /* BOTÓN FLOTANTE DE WHATSAPP IDENTIFICABLE Y LIMPIO */
+    /* BOTÓN FLOTANTE DE WHATSAPP: SOLO ICONO CIRCULAR */
     .whatsapp-float {
       position: fixed;
-      bottom: 22px;
-      right: 22px;
+      bottom: 18px;
+      right: 18px;
       z-index: 990;
+      width: 48px;
+      height: 48px;
+      min-height: 48px;
+      padding: 0;
+      border-radius: 50%;
       background: #25D366;
       color: #ffffff;
       text-decoration: none;
-      min-height: 54px;
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-weight: 800;
-      font-size: 0.9rem;
-      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.36);
+      box-shadow: 0 8px 20px rgba(37, 211, 102, 0.32);
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
-      transition: all 0.24s ease;
-      white-space: nowrap;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
     }
     .whatsapp-float svg {
-      width: 24px;
-      height: 24px;
+      width: 22px;
+      height: 22px;
       flex-shrink: 0;
       fill: currentColor;
     }
-    .wa-text-stack {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-      text-align: left;
+    .whatsapp-float .wa-text-stack {
+      display: none !important;
     }
-    .wa-main-label {
-      font-size: 0.9rem;
-      font-weight: 800;
+    @media (hover: hover) and (pointer: fine) {
+      .whatsapp-float:hover,
+      .whatsapp-float:focus-visible {
+        background: #1ebe5d;
+        transform: scale(1.07) translateY(-1px);
+        box-shadow: 0 12px 24px rgba(37, 211, 102, 0.42);
+      }
     }
-    .wa-sub-label {
-      max-height: 0;
-      opacity: 0;
-      overflow: hidden;
-      font-size: 0.74rem;
-      font-weight: 600;
-      color: #f0fdf4;
-      transition: max-height 0.25s ease, opacity 0.22s ease, margin-top 0.22s ease;
-    }
-    .whatsapp-float:hover,
-    .whatsapp-float:focus-visible {
-      background: #1ebe5d;
-      transform: translateY(-2px);
-      box-shadow: 0 16px 32px rgba(37, 211, 102, 0.44);
-    }
-    .whatsapp-float:hover .wa-sub-label,
-    .whatsapp-float:focus-visible .wa-sub-label {
-      max-height: 22px;
-      opacity: 1;
-      margin-top: 2px;
+    @media (max-width: 820px) {
+      .whatsapp-float {
+        width: 42px;
+        height: 42px;
+        min-height: 42px;
+        bottom: 14px;
+        right: 14px;
+        box-shadow: 0 6px 16px rgba(37, 211, 102, 0.3);
+      }
+      .whatsapp-float svg {
+        width: 20px;
+        height: 20px;
+      }
+      body {
+        padding-bottom: 58px;
+      }
     }
     /* Banner de Cookies */
     .cookie-bar {
@@ -2146,23 +2141,10 @@
       }
     }
     @media (max-width: 820px) {
-      .nav-wrap {
-        height: 68px;
-        gap: 6px;
-      }
-      .container {
-        padding: 0 14px;
-      }
-      .brand-logo img {
-        height: 52px;
-      }
-      main {
-        padding-top: 68px;
-      }
       .nav-links {
         display: none;
         position: absolute;
-        top: 68px;
+        top: 66px;
         left: 0;
         right: 0;
         background: #ffffff;
@@ -2174,6 +2156,25 @@
       .nav-links.open {
         display: flex;
       }
+      .nav-links {
+        gap: 4px;
+        padding: 12px 16px;
+      }
+      .nav-links a {
+        padding: 9px 12px;
+        border-radius: 10px;
+        font-size: 0.88rem;
+        font-weight: 700;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .nav-links a:hover,
+      .nav-links a:focus-visible {
+        background: var(--bg-ice);
+        color: var(--brand-primary-dark);
+      }
+
       .mobile-menu-btn {
         display: inline-block;
       }
@@ -2195,6 +2196,8 @@
       .feed-mini-item {
         flex: 0 0 100%;
       }
+      .feed-mini-item img { height: 260px; }
+      .feed-mini-carousel { padding: 12px 10px; }
       .finder-result {
         grid-template-columns: 1fr;
         text-align: center;
@@ -2211,9 +2214,103 @@
         display: none;
       }
     }
+
+    /* PANTALLA DE CARGA INICIAL MINIMALISTA (VITA IV THERAPY) */
+    .vita-preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 45%, #ffffff 0%, #f4fafb 62%, #e8f5f8 100%);
+      opacity: 1;
+      visibility: visible;
+      transition: opacity 0.4s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: opacity;
+    }
+    .vita-preloader.is-hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .vita-preloader-halo {
+      position: relative;
+      width: 156px;
+      height: 156px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: vitaLogoEntrance 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+    .vita-preloader-ring {
+      position: absolute;
+      inset: 6px;
+      border-radius: 50%;
+      border: 1.5px solid rgba(1, 151, 178, 0.22);
+      background: radial-gradient(circle, rgba(23, 178, 204, 0.07) 0%, rgba(1, 151, 178, 0) 72%);
+      animation: vitaPulseWave 1.35s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      pointer-events: none;
+    }
+    .vita-preloader-core {
+      position: relative;
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      background: #ffffff;
+      border: 1px solid rgba(1, 151, 178, 0.14);
+      box-shadow: 0 14px 36px rgba(6, 57, 64, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .vita-preloader-logo {
+      width: 100%;
+      height: auto;
+      max-height: 76px;
+      object-fit: contain;
+    }
+    @keyframes vitaLogoEntrance {
+      from {
+        opacity: 0;
+        transform: scale(0.94);
+      }
+      to {
+        opacity: 1;
+        transform: scale(1);
+      }
+    }
+    @keyframes vitaPulseWave {
+      0% {
+        transform: scale(0.88);
+        opacity: 0.75;
+      }
+      100% {
+        transform: scale(1.22);
+        opacity: 0;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .vita-preloader,
+      .vita-preloader-halo,
+      .vita-preloader-ring {
+        animation: none !important;
+        transition-duration: 0.12s !important;
+      }
+    }
   </style>
 </head>
 <body>
+  <!-- PANTALLA DE CARGA INICIAL MINIMALISTA -->
+  <div class="vita-preloader" id="vitaPreloader" aria-hidden="true">
+    <div class="vita-preloader-halo">
+      <span class="vita-preloader-ring"></span>
+      <div class="vita-preloader-core">
+        <img src="logo.webp" alt="" class="vita-preloader-logo" decoding="async" fetchpriority="high" />
+      </div>
+    </div>
+  </div>
   <!-- ENCABEZADO FIJO -->
   <header class="site-header">
     <div class="container nav-wrap">
@@ -2273,7 +2370,7 @@
             </div>
             <div class="hero-trust-strip">
               <span class="trust-chip" data-i18n="trust1">✓ Atención privada en tu ubicación</span>
-              <span class="trust-chip" data-i18n="trust2">✓ Enfermeros certificados</span>
+              <span class="trust-chip" data-i18n="trust2">✓ Profesionales de enfermería titulados y documentados</span>
               <span class="trust-chip" data-i18n="trust3">✓ Material estéril de un solo uso</span>
               <span class="trust-chip" data-i18n="trust4">✓ Materiales de calidad hospitalaria</span>
               <span class="trust-chip" data-i18n="trust5">✓ Protocolos de bioseguridad</span>
@@ -2283,7 +2380,7 @@
           <!-- Composición visual con enfermera-pacientes.webp y bolsa-logo.webp -->
           <div class="hero-showcase">
             <div class="hero-photo-frame">
-              <img src="enfermera-pacientes.webp" alt="Atención personalizada de sueroterapia a domicilio con enfermeros certificados VITA IV THERAPY" loading="eager" />
+              <img src="enfermera-pacientes.webp" alt="Atención personalizada de sueroterapia a domicilio con profesionales de enfermería titulados y documentados VITA IV THERAPY" loading="eager" />
               <div class="hero-photo-overlay">
                 <div>
                   <strong data-i18n="heroOverlayTitle">Atención Personalizada a Domicilio 24/7</strong>
@@ -2957,42 +3054,6 @@
               <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cartagena (Colombia)', 'La Boquilla', this)">La Boquilla</button>
             </div>
           </div>
-          <div class="city-accordion" data-country="colombia">
-            <button type="button" class="city-accordion-trigger" aria-expanded="false" onclick="toggleCityAccordion(this)">
-              <span>🇨🇴 Bogotá</span>
-              <span class="accordion-badge"><span data-i18n="covDeploy">Desplegar ubicaciones</span> (10) <span class="accordion-chevron">▾</span></span>
-            </button>
-            <div class="zones-chips-wrap">
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Chapinero', this)">Chapinero</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Usaquén', this)">Usaquén</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Zona T', this)">Zona T</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Parque 93', this)">Parque 93</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Chicó', this)">Chicó</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Cedritos', this)">Cedritos</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Teusaquillo', this)">Teusaquillo</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Salitre', this)">Salitre</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Santa Bárbara', this)">Santa Bárbara</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Bogotá (Colombia)', 'Rosales', this)">Rosales</button>
-            </div>
-          </div>
-          <div class="city-accordion" data-country="colombia">
-            <button type="button" class="city-accordion-trigger" aria-expanded="false" onclick="toggleCityAccordion(this)">
-              <span>🇨🇴 Cali</span>
-              <span class="accordion-badge"><span data-i18n="covDeploy">Desplegar ubicaciones</span> (10) <span class="accordion-chevron">▾</span></span>
-            </button>
-            <div class="zones-chips-wrap">
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'Ciudad Jardín', this)">Ciudad Jardín</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'Granada', this)">Granada</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'El Peñón', this)">El Peñón</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'San Fernando', this)">San Fernando</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'Pance', this)">Pance</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'Valle del Lili', this)">Valle del Lili</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'San Antonio', this)">San Antonio</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'Normandía', this)">Normandía</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'Santa Teresita', this)">Santa Teresita</button>
-              <button type="button" class="zone-chip-btn" onclick="selectCoverageZone('Cali (Colombia)', 'Chipichape', this)">Chipichape</button>
-            </div>
-          </div>
           <div class="city-accordion" data-country="mexico">
             <button type="button" class="city-accordion-trigger" aria-expanded="false" onclick="toggleCityAccordion(this)">
               <span>🇲🇽 Mérida / Yucatán</span>
@@ -3067,7 +3128,7 @@
         </div>
         <div class="safety-grid">
           <article class="safety-card">
-            <h3 data-i18n="safe1Title">🩺 Enfermeros certificados y cualificados</h3>
+            <h3 data-i18n="safe1Title">🩺 Profesionales de enfermería titulados y documentados y cualificados</h3>
             <p data-i18n="safe1Desc">La atención es coordinada con enfermeros y profesionales titulados, habilitados y con formación específica en terapia intravenosa.</p>
           </article>
           <article class="safety-card">
@@ -3150,37 +3211,37 @@
           </div>
           <div class="feed-carousel-viewport">
             <div class="feed-mini-track" id="feedMiniTrack">
-              <div class="feed-mini-item" onclick="consultZone('Tu ubicación', 'Atención personalizada')">
-                <img src="imagenes/3.webp" alt="Atención en domicilio" loading="lazy" decoding="async" />
-                <span data-i18n="feedCap1">ATENCIÓN PERSONALIZADA</span>
-              </div>
               <div class="feed-mini-item" onclick="consultZone('Tu ubicación', 'Atención a domicilio')">
-                <img src="imagenes/2.webp" alt="Servicio en hoteles" loading="lazy" decoding="async" />
-                <span data-i18n="feedCap2">ATENCIÓN A DOMICILIO</span>
-              </div>
-              <div class="feed-mini-item" onclick="consultFormula('VITA MYERS COMPLETE')">
-                <img src="imagenes/32.webp" alt="Atención en oficinas" loading="lazy" decoding="async" />
-                <span data-i18n="feedCap3">BIENESTAR Y NUTRIENTES</span>
-              </div>
-              <div class="feed-mini-item" onclick="consultZone('Tu ubicación', 'Residencias privadas')">
-                <img src="imagenes/30.webp" alt="Bienestar y nutrientes" loading="lazy" decoding="async" />
-                <span data-i18n="feedCap4">RESIDENCIAS PRIVADAS</span>
-              </div>
-              <div class="feed-mini-item" onclick="consultZone('Tu ubicación', 'Oficinas y agendas')">
-                <img src="imagenes/17.webp" alt="Residencias privadas" loading="lazy" decoding="async" />
-                <span data-i18n="feedCap5">OFICINAS Y AGENDAS</span>
+                <img src="imagenes/3.webp" alt="Atención en domicilio" loading="lazy" decoding="async" />
+                <span data-i18n="feedCap1">Atención a domicilio</span>
               </div>
               <div class="feed-mini-item" onclick="consultZone('Tu ubicación', 'Hoteles y estancias')">
-                <img src="imagenes/33.webp" alt="Alojamientos vacacionales" loading="lazy" decoding="async" />
-                <span data-i18n="feedCap6">HOTELES Y ESTANCIAS</span>
+                <img src="imagenes/2.webp" alt="Servicio en hoteles" loading="lazy" decoding="async" />
+                <span data-i18n="feedCap2">Hoteles y estancias</span>
+              </div>
+              <div class="feed-mini-item" onclick="consultZone('Tu ubicación', 'Oficinas y agendas')">
+                <img src="imagenes/32.webp" alt="Atención en oficinas" loading="lazy" decoding="async" />
+                <span data-i18n="feedCap3">Oficinas y agendas</span>
+              </div>
+              <div class="feed-mini-item" onclick="consultFormula('VITA MYERS COMPLETE')">
+                <img src="imagenes/30.webp" alt="Bienestar y nutrientes" loading="lazy" decoding="async" />
+                <span data-i18n="feedCap4">Bienestar y nutrientes</span>
+              </div>
+              <div class="feed-mini-item" onclick="consultZone('Tu ubicación', 'Residencias privadas')">
+                <img src="imagenes/17.webp" alt="Residencias privadas" loading="lazy" decoding="async" />
+                <span data-i18n="feedCap5">Residencias privadas</span>
               </div>
               <div class="feed-mini-item" onclick="consultZone('Tu ubicación', 'Alojamientos vacacionales')">
+                <img src="imagenes/33.webp" alt="Alojamientos vacacionales" loading="lazy" decoding="async" />
+                <span data-i18n="feedCap6">Alojamientos vacacionales</span>
+              </div>
+              <div class="feed-mini-item" onclick="consultFormula('VITA ENERGY BOOST')">
                 <img src="imagenes/29.webp" alt="Atención personalizada" loading="lazy" decoding="async" />
-                <span data-i18n="feedCap7">ALOJAMIENTOS VACACIONALES</span>
+                <span data-i18n="feedCap7">Atención personalizada</span>
               </div>
               <div class="feed-mini-item" onclick="consultFormula('VITA HYDRATION PRO')">
                 <img src="imagenes/26.webp" alt="Hidratación y bienestar" loading="lazy" decoding="async" />
-                <span data-i18n="feedCap8">HIDRATACIÓN Y BIENESTAR</span>
+                <span data-i18n="feedCap8">Hidratación y bienestar</span>
               </div>
             </div>
           </div>
@@ -3355,10 +3416,6 @@
     <svg viewBox="0 0 32 32" aria-hidden="true">
       <path d="M16.04 3.2c-7.08 0-12.82 5.74-12.82 12.82 0 2.26.59 4.46 1.71 6.4L3.1 29.1l6.87-1.8a12.77 12.77 0 0 0 6.07 1.54h.01c7.07 0 12.82-5.74 12.82-12.82 0-3.42-1.33-6.64-3.75-9.06A12.73 12.73 0 0 0 16.04 3.2zm0 23.47h-.01a10.63 10.63 0 0 1-5.42-1.48l-.39-.23-4.08 1.07 1.09-3.98-.25-.41a10.6 10.6 0 0 1-1.63-5.62c0-5.88 4.79-10.67 10.68-10.67 2.85 0 5.53 1.11 7.54 3.13a10.6 10.6 0 0 1 3.12 7.54c0 5.89-4.79 10.65-10.65 10.65zm5.85-7.98c-.32-.16-1.9-.94-2.19-1.04-.29-.11-.51-.16-.72.16-.21.32-.83 1.04-1.02 1.26-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.58-1.59-.95-.85-1.6-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.74-.99-2.38-.26-.62-.53-.54-.72-.55h-.62c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.67 0 1.57 1.15 3.09 1.31 3.31.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.67.77.24 1.47.21 2.02.13.62-.09 1.9-.78 2.17-1.53.27-.75.27-1.39.19-1.53-.08-.13-.29-.21-.61-.37z"/>
     </svg>
-    <span class="wa-text-stack">
-      <span class="wa-main-label">WhatsApp</span>
-      <span class="wa-sub-label" data-i18n="waFloatSub">Consultar disponibilidad</span>
-    </span>
   </a>
   <!-- AVISO DE COOKIES -->
   <div class="cookie-bar" id="cookieBar" role="region" aria-label="Aviso de Cookies">
@@ -3384,18 +3441,30 @@
   <script>
     const WHATSAPP_NUMBER = "529992776901";
     let currentLang = "es";
+
+    
+    document.querySelectorAll("#navLinks a").forEach((link) => {
+      link.addEventListener("click", () => {
+        const nav = document.getElementById("navLinks");
+        if (nav) nav.classList.remove("open");
+      });
+    });
+
     function toggleMobileMenu() {
       document.getElementById("navLinks").classList.toggle("open");
     }
+
     /* CARRUSEL EN MOVIMIENTO E INTERACTIVO (VITA EN TU FEED) */
     let feedIndex = 0;
     let feedPaused = false;
     const feedTotalSlides = 8;
+
     function getFeedVisibleCount() {
       if (window.innerWidth <= 820) return 1;
       if (window.innerWidth <= 1040) return 2;
       return 4;
     }
+
     function renderFeedDots() {
       const dotsContainer = document.getElementById("feedDots");
       if (!dotsContainer) return;
@@ -3406,6 +3475,7 @@
       }
       dotsContainer.innerHTML = html;
     }
+
     function updateFeedCarousel() {
       const track = document.getElementById("feedMiniTrack");
       if (!track) return;
@@ -3419,24 +3489,30 @@
       track.style.transform = `translateX(-${feedIndex * slideWidth}px)`;
       renderFeedDots();
     }
+
     function moveFeedCarousel(step) {
       const maxIndex = Math.max(0, feedTotalSlides - getFeedVisibleCount());
       feedIndex = (feedIndex + step + (maxIndex + 1)) % (maxIndex + 1);
       updateFeedCarousel();
     }
+
     function goToFeedSlide(idx) {
       feedIndex = idx;
       updateFeedCarousel();
     }
+
     function pauseFeedAutoplay(state) {
       feedPaused = state;
     }
+
     setInterval(() => {
       if (!feedPaused) {
         moveFeedCarousel(1);
       }
     }, 3800);
+
     window.addEventListener("resize", updateFeedCarousel);
+
     /* MANIFIESTO INTERACTIVO BILINGÜE */
     let activeManifestoFam = "vitamins";
     const manifestoFamiliesData = {
@@ -3485,6 +3561,7 @@
         }
       }
     };
+
     function selectManifestoFamily(famKey, btnEl) {
       activeManifestoFam = famKey;
       document.querySelectorAll(".nut-pill-btn").forEach((b) => b.classList.remove("active"));
@@ -3504,6 +3581,7 @@
         : `Check this formula: ${item.formula} →`;
       cta.setAttribute("onclick", `consultFormula('${item.formula}')`);
     }
+
     /* MAPA DE RELACIONES ENTRE FÓRMULAS (INTERACTIVO Y BILINGÜE) */
     let activeDiscoveryTopic = "viajes";
     const discoveryData = {
@@ -3672,6 +3750,7 @@
         ]
       }
     };
+
     function focusFormulaCard(cardId) {
       document.querySelectorAll(".formula-card").forEach((c) => {
         c.classList.remove("is-hidden", "highlighted-formula");
@@ -3685,6 +3764,7 @@
         target.scrollIntoView({ behavior: "smooth", block: "center" });
       }
     }
+
     function renderDiscoveryRelations(topicKey, btnEl) {
       activeDiscoveryTopic = topicKey;
       document.querySelectorAll(".discovery-chip").forEach((b) => b.classList.remove("active"));
@@ -3709,6 +3789,7 @@
         </article>
       `).join("");
     }
+
     document.querySelectorAll(".filter-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
@@ -3724,6 +3805,7 @@
         });
       });
     });
+
     /* COMPONENTES Y NUTRIENTES (9 COMPONENTES INTERACTIVOS Y BILINGÜES) */
     let activeCompKey = "nad";
     const componentsCatalog = {
@@ -3936,6 +4018,7 @@
         }
       }
     };
+
     function selectComponent(key, btnEl) {
       activeCompKey = key;
       document.querySelectorAll(".comp-node-btn").forEach((b) => b.classList.remove("active"));
@@ -3963,6 +4046,7 @@
         : `💬 Check availability for ${item.defaultFormula}`;
       consultBtn.setAttribute("onclick", `consultFormula('${item.defaultFormula}')`);
     }
+
     /* ENCUENTRA TU VITA (INTERACTIVO CON IMAGEN, TÍTULO, DESCRIPCIÓN E INFO ASOCIADA) */
     let activeVitaNeed = "energy";
     const vitaFinderData = {
@@ -4055,6 +4139,7 @@
         }
       }
     };
+
     function selectVitaNeed(needKey, buttonEl) {
       activeVitaNeed = needKey;
       document.querySelectorAll(".finder-btn").forEach((b) => b.classList.remove("selected"));
@@ -4074,6 +4159,7 @@
       document.getElementById("finderImg").alt = data.title;
       document.getElementById("finderBookBtn").setAttribute("onclick", `consultFormula('${data.title}')`);
     }
+
     /* VITA GRUPOS (NODOS INTERACTIVOS Y BILINGÜES) */
     let activeEventNodeKey = "cumpleanos";
     const eventNodesData = {
@@ -4095,7 +4181,7 @@
           highlights: [
             "○ Atención personalizada en espacios privados",
             "○ Información clara de opciones de hidratación y nutrientes",
-            "○ Coordinación con enfermeros certificados"
+            "○ Coordinación con profesionales de enfermería titulados y documentados"
           ]
         },
         corporativos: {
@@ -4222,6 +4308,7 @@
         }
       }
     };
+
     function selectEventNode(key, btnEl) {
       activeEventNodeKey = key;
       document.querySelectorAll(".event-node-btn").forEach((b) => b.classList.remove("active"));
@@ -4245,10 +4332,12 @@
         : `💬 Check availability for ${data.title}`;
       btn.setAttribute("onclick", `consultEventGroup('${data.title}')`);
     }
+
     function consultEventGroup(eventName) {
       const msg = encodeURIComponent(`Hola, quiero consultar disponibilidad y coordinación para grupos / ${eventName} con valoración previa.`);
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank", "noopener,noreferrer");
     }
+
     /* ACOMPAÑAMIENTO Y BIENESTAR (INTERACTIVO Y BILINGÜE) */
     let activeAccStageKey = "escucha";
     const accompanimentStages = {
@@ -4289,6 +4378,7 @@
         }
       }
     };
+
     function selectAccompanimentStage(key, cardEl) {
       activeAccStageKey = key;
       document.querySelectorAll(".diagram-stage-card").forEach((c) => c.classList.remove("active"));
@@ -4303,15 +4393,18 @@
       document.getElementById("accStageTitle").textContent = stage.title;
       document.getElementById("accStageText").textContent = stage.text;
     }
+
     /* COBERTURA: ACORDEONES INDEPENDIENTES POR CIUDAD SIN DESPLAZAR OTRAS TARJETAS */
     let activeCovCity = "Medellín (Colombia)";
     let activeCovZone = "El Poblado";
+
     function toggleCityAccordion(btnEl) {
       const card = btnEl.closest(".city-accordion");
       if (!card) return;
       const isOpen = card.classList.toggle("is-open");
       btnEl.setAttribute("aria-expanded", isOpen ? "true" : "false");
     }
+
     function filterCountry(country, btnEl) {
       document.querySelectorAll(".country-tab-btn").forEach((b) => b.classList.remove("active"));
       btnEl.classList.add("active");
@@ -4323,6 +4416,7 @@
         }
       });
     }
+
     function updateCoverageBanner() {
       const titleEl = document.getElementById("covSelectedTitle");
       const descEl = document.getElementById("covSelectedDesc");
@@ -4338,6 +4432,7 @@
       }
       covBtn.setAttribute("onclick", `consultZone('${activeCovCity}', '${activeCovZone}')`);
     }
+
     function selectCoverageZone(cityValue, zoneName, btnEl) {
       activeCovCity = cityValue;
       activeCovZone = zoneName;
@@ -4349,6 +4444,7 @@
       if (zoneInput) zoneInput.value = zoneName;
       updateCoverageBanner();
     }
+
     function consultZone(cityValue, zoneName) {
       const citySelect = document.getElementById("clientCity");
       const zoneInput = document.getElementById("clientZone");
@@ -4357,6 +4453,7 @@
       const msg = encodeURIComponent(`Hola, quiero consultar disponibilidad 24/7 para atención a domicilio en ${zoneName}, ${cityValue}.`);
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank", "noopener,noreferrer");
     }
+
     function consultFormula(formulaName) {
       const selectEl = document.getElementById("clientFormula");
       if (selectEl) {
@@ -4365,6 +4462,7 @@
       const msg = encodeURIComponent(`Hola, quiero consultar disponibilidad y orientación sobre la fórmula: ${formulaName}.`);
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${msg}`, "_blank", "noopener,noreferrer");
     }
+
     document.getElementById("bookingForm").addEventListener("submit", function (e) {
       e.preventDefault();
       const name = document.getElementById("clientName").value.trim();
@@ -4377,6 +4475,7 @@
       );
       window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${text}`, "_blank", "noopener,noreferrer");
     });
+
     function acceptCookies() {
       document.getElementById("cookieBar").classList.add("hidden");
       try { localStorage.setItem("vita_cookies_ok", "1"); } catch (e) {}
@@ -4386,12 +4485,13 @@
         document.getElementById("cookieBar").classList.add("hidden");
       }
     } catch (e) {}
+
     /* FAQ AMPLIADO EN ESPAÑOL E INGLÉS */
     const faqItemsData = {
       es: [
         {
           q: "¿Dónde ofrecen el servicio?",
-          a: "Llegamos a tu domicilio, hotel, Airbnb, oficina y eventos en México (Yucatán, Quintana Roo, CDMX y Baja California Sur) y en Colombia (Medellín, Cali, Cartagena y Bogotá). Escríbenos para confirmar tu zona.",
+          a: "Llegamos a tu domicilio, hotel, Airbnb, oficina y eventos en México (Cancún y Mérida) y en Colombia (Medellín, Cartagena, Bogotá y Cali). Escríbenos para confirmar tu zona.",
           open: true
         },
         {
@@ -4420,7 +4520,7 @@
         },
         {
           q: "¿En qué ciudades tienen cobertura actualmente?",
-          a: "Actualmente coordinamos visitas en Colombia (Medellín, Cartagena, Bogotá y Cali) y en México (Mérida / Yucatán, Cancún / Quintana Roo, CDMX y Baja California Sur), además de zonas aledañas sujetas a disponibilidad."
+          a: "Actualmente coordinamos visitas en México (Cancún y Mérida) y en Colombia (Medellín, Cartagena, Bogotá y Cali), sujetas a disponibilidad y valoración previa."
         },
         {
           q: "¿Atienden hoteles, resorts y alojamientos vacacionales?",
@@ -4440,7 +4540,7 @@
         },
         {
           q: "¿Quién realiza la aplicación intravenosa?",
-          a: "La aplicación es realizada por enfermeros certificados y profesionales cualificados con experiencia en terapia intravenosa y protocolos de bioseguridad."
+          a: "La aplicación es realizada por profesionales de enfermería titulados y documentados y profesionales cualificados con experiencia en terapia intravenosa y protocolos de bioseguridad."
         },
         {
           q: "¿Utilizan materiales estériles y desechables?",
@@ -4478,7 +4578,7 @@
       en: [
         {
           q: "Where do you offer the service?",
-          a: "We come to your home, hotel, Airbnb, office, and events in Mexico (Yucatán, Quintana Roo, Mexico City, and Baja California Sur) and in Colombia (Medellín, Cali, Cartagena, and Bogotá). Message us to confirm your area.",
+          a: "We come to your home, hotel, Airbnb, office, and events in Mexico (Cancún and Mérida) and in Colombia (Medellín, Cartagena, Bogotá, and Cali). Message us to confirm your area.",
           open: true
         },
         {
@@ -4507,7 +4607,7 @@
         },
         {
           q: "Which cities do you currently cover?",
-          a: "We currently coordinate visits in Colombia (Medellín, Cartagena, Bogotá, and Cali) and Mexico (Mérida / Yucatán, Cancún / Quintana Roo, Mexico City, and Baja California Sur), plus nearby areas subject to availability."
+          a: "We currently coordinate visits in Mexico (Cancún and Mérida) and Colombia (Medellín, Cartagena, Bogotá, and Cali), subject to availability and prior assessment."
         },
         {
           q: "Do you visit hotels, resorts, and vacation rentals?",
@@ -4563,6 +4663,7 @@
         }
       ]
     };
+
     function renderFaqList() {
       const container = document.getElementById("faqListContainer");
       if (!container) return;
@@ -4574,6 +4675,7 @@
         </details>
       `).join("");
     }
+
     const i18n = {
       es: {
         brandSub: "Sueroterapia a Domicilio",
@@ -4593,7 +4695,7 @@
         heroPillars: "Hidratación · Bienestar · Atención personalizada",
         ctaSeeFormulas: "Explorar fórmulas y nutrientes →",
         trust1: "✓ Atención privada en tu ubicación",
-        trust2: "✓ Enfermeros certificados",
+        trust2: "✓ Profesionales de enfermería titulados y documentados",
         trust3: "✓ Material estéril de un solo uso",
         trust4: "✓ Materiales de calidad hospitalaria",
         trust5: "✓ Protocolos de bioseguridad",
@@ -4741,13 +4843,14 @@
         covCitiesLine: "Medellín, Cartagena, Mérida, Cancún... y más",
         covSub: "Explora por país, despliega ciudades y selecciona zonas para descubrir su cobertura y consultar disponibilidad 24/7.",
         covAllCountries: "🇨🇴 🇲🇽 Todos los países",
+        covConsultZoneBtn: "💬 Consultar disponibilidad en esta zona",
         covDeploy: "Desplegar ubicaciones",
         covAlso: "También atendemos:",
         covCheckLocBtn: "📍 Consultar cobertura en mi ubicación",
         safetyEyebrow: "Seguridad y Calidad",
         safetyTitle: 'Nuestro Compromiso con tu <span class="serif-italic">Seguridad</span>',
         safetySub: "El bienestar y la tranquilidad de quienes nos consultan son centrales en nuestra operación. Trabajamos bajo criterios de calidad, higiene, valoración previa y atención profesional.",
-        safe1Title: "🩺 Enfermeros certificados y cualificados",
+        safe1Title: "🩺 Profesionales de enfermería titulados y documentados y cualificados",
         safe1Desc: "La atención es coordinada con enfermeros y profesionales titulados, habilitados y con formación específica en terapia intravenosa.",
         safe2Title: "💉 Material estéril de un solo uso",
         safe2Desc: "Cada visita emplea materiales estériles de un solo uso y materiales de calidad hospitalaria, desechándose tras la sesión.",
@@ -4763,14 +4866,14 @@
         socialTitle: "Contenido informativo, hidratación y bienestar en Colombia y México",
         socialSub: "Conoce más sobre la experiencia de VITA IV THERAPY a través de nuestros canales oficiales en Instagram, TikTok, Facebook, Snapchat y YouTube.",
         feedCarouselTitle: "Vita en tu feed · Momentos y entornos de atención",
-        feedCap1: "ATENCIÓN PERSONALIZADA",
-        feedCap2: "ATENCIÓN A DOMICILIO",
-        feedCap3: "BIENESTAR Y NUTRIENTES",
-        feedCap4: "RESIDENCIAS PRIVADAS",
-        feedCap5: "OFICINAS Y AGENDAS",
-        feedCap6: "HOTELES Y ESTANCIAS",
-        feedCap7: "ALOJAMIENTOS VACACIONALES",
-        feedCap8: "HIDRATACIÓN Y BIENESTAR",
+        feedCap1: "Atención a domicilio",
+        feedCap2: "Hoteles y estancias",
+        feedCap3: "Oficinas y agendas",
+        feedCap4: "Bienestar y nutrientes",
+        feedCap5: "Residencias privadas",
+        feedCap6: "Alojamientos vacacionales",
+        feedCap7: "Atención personalizada",
+        feedCap8: "Hidratación y bienestar",
         faqEyebrow: "Preguntas Frecuentes",
         faqTitle: 'Resolvemos tus <span class="serif-italic">dudas</span>',
         faqClose1: "Tu mejor versión empieza con una gota.",
@@ -4824,10 +4927,10 @@
         navContact: "Contact",
         ctaCheckAvailability: "💬 Check availability",
         heroBadge: "💧 At-Home Care · Colombia & Mexico",
-        heroLive: "24/7 Availability · Prior assessment",
+        heroLive: "24/7 Availability · Prior Assessment",
         heroTitle: 'Less rush, <span class="serif-italic">more life.</span>',
-        heroLead: "Intravenous infusions with vitamins, minerals, and nutrients focused on wellness, hydration, and personalized care. We coordinate 24/7 at-home care across homes, hotels, vacation rentals, residences, and offices in Colombia and Mexico, subject to availability and prior assessment.",
-        heroPillars: "Hydration · Wellness · Personalized care",
+        heroLead: "Intravenous infusions with vitamins, minerals, and nutrients focused on wellness, hydration, and personalized care. We coordinate 24/7 at-home visits across homes, hotels, vacation rentals, residences, and offices in Colombia and Mexico, subject to availability and prior assessment.",
+        heroPillars: "Hydration · Wellness · Personalized Care",
         ctaSeeFormulas: "Explore formulas & nutrients →",
         trust1: "✓ Private care at your location",
         trust2: "✓ Certified nurses",
@@ -4835,11 +4938,11 @@
         trust4: "✓ Hospital-grade materials",
         trust5: "✓ Biosafety protocols",
         trust6: "✓ 24/7 coordination",
-        heroOverlayTitle: "Personalized At-Home Care 24/7",
-        heroOverlaySub: "Subject to availability and prior assessment · Biosafety protocols",
+        heroOverlayTitle: "24/7 Personalized At-Home Care",
+        heroOverlaySub: "Subject to availability & prior assessment · Biosafety protocols",
         heroOverlayPill: "24/7 · Wellness",
-        bagTitle: "Intravenous hydration & essential nutrients",
-        bagDesc: "Explore components, formulas, and coverage areas with guidance via WhatsApp.",
+        bagTitle: "Intravenous hydration and essential nutrients",
+        bagDesc: "Explore components, formulas, and coverage areas with personalized WhatsApp guidance.",
         tagVitamins: "Vitamins",
         tagMinerals: "Minerals",
         tagAmino: "Amino Acids",
@@ -4850,31 +4953,31 @@
         metric2Title: "Colombia & Mexico",
         metric3Title: "30+ Formulas",
         metric3Sub: "At-home hydration and wellness alternatives",
-        manifestoEyebrow: "Wellness · Personalized care",
-        manifestoBody: "Your body does not need more rush. It needs nutrients and hydration with <em>clear, attentive care</em>. At VITA IV THERAPY we coordinate intravenous infusions of vitamins, minerals, and nutrients wherever you are, with professional, responsible care subject to prior assessment. <em>Choose calm. Choose Vita.</em>",
+        manifestoEyebrow: "Wellness · Personalized Care",
+        manifestoBody: "Your body doesn't need more rush. It needs nutrients and hydration delivered with <em>clear, attentive care</em>. At VITA IV THERAPY, we coordinate intravenous infusions of vitamins, minerals, and nutrients wherever you are, with professional, responsible care subject to prior assessment. <em>Choose calm. Choose Vita.</em>",
         manifestoDiscoverBtn: "Discover nutrients",
-        explorerTitle: "Nutritional families explorer",
-        explorerSub: "Select each family to discover which formulas connect with it:",
+        explorerTitle: "Nutritional family explorer",
+        explorerSub: "Select each family to discover which formulas relate to it:",
         famVitamins: "Vitamins",
         famMinerals: "Minerals",
         famAntiox: "Antioxidants",
         famAmino: "Amino Acids",
-        formulasEyebrow: "Custom Formulas · Explore & Discover",
+        formulasEyebrow: "Personalized Formulas · Explore & Discover",
         formulasTitle: 'Over 30 formulas <span class="serif-italic">to explore.</span>',
-        formulasLead: "More than a list: discover how formulas connect, their key components, and their wellness, hydration, and nutrient categories, always with prior assessment and 24/7 availability.",
+        formulasLead: "More than just a list: discover how formulas connect, their key components, and their hydration, wellness, and nutrient categories—always with prior assessment and 24/7 availability.",
         hl1Title: "Estimated session duration",
-        hl1Stat: "45 to 90 minutes",
+        hl1Stat: "Between 45 and 90 minutes",
         hl1Desc: "Estimated duration is confirmed when scheduling based on your chosen formula, availability, and prior assessment.",
         hl2Title: "Availability & coordination",
-        hl2Stat: "24/7 Care · Prior assessment",
-        hl2Desc: "Detailed availability and option guidance is shared personally via WhatsApp according to your location.",
+        hl2Stat: "24/7 Care · Prior Assessment",
+        hl2Desc: "Detailed availability and formula options are shared personally via WhatsApp based on your location.",
         hl3Title: "Variety of wellness formulas",
         hl3Stat: "30+ formulas available",
-        hl3Desc: "Alternatives focused on hydration, vitamins, minerals, and nutrients in Colombia and Mexico.",
+        hl3Desc: "Alternatives focused on hydration, vitamins, minerals, and nutrients across Colombia and Mexico.",
         mapEyebrow: "Formula relationship map",
-        mapTitle: "Discover which formulas fit your moment",
+        mapTitle: "Discover which formulas connect with your moment",
         topicViajes: "✈️ Travel & schedule shifts",
-        topicVitalidad: "⚡ Vitality & base nutrition",
+        topicVitalidad: "⚡ Daily vitality & core nutrition",
         topicAntiox: "✨ Antioxidants & cellular care",
         topicDeporte: "🏃 Physical activity & replenishment",
         filterAll: "All popular (16)",
@@ -4883,42 +4986,42 @@
         filterAntiox: "Antioxidants & NAD+",
         filterDefense: "Vitamins & defense",
         ribbonPopular: "Most requested",
-        descHydrationPro: "Focused on intravenous hydration with fluids and electrolytes to support replenishment after warm or demanding days.",
+        descHydrationPro: "Designed for intravenous hydration with fluids and electrolytes to support replenishment after warm or demanding days.",
         metaHydrationPro: "Hydration · Electrolytes",
-        descHangover: "Infusion focused on hydration and vitamins after late nights, social events, or lack of rest.",
+        descHangover: "Infusion focused on hydration and vitamin replenishment after late nights, social events, or lack of rest.",
         metaHangover: "Hydration · Vitamins",
-        descEnergyBoost: "Vitamin and mineral formulation designed for those seeking everyday vitality and daytime focus.",
+        descEnergyBoost: "Vitamin and mineral formulation crafted for those looking to support everyday vitality and daytime focus.",
         metaEnergyBoost: "Vitamins · Vitality",
-        descMyers: "Combination of essential vitamins and minerals geared toward general wellness and balanced nutritional support.",
+        descMyers: "Essential blend of vitamins and minerals aimed at overall wellness and balanced nutritional intake.",
         metaMyers: "Vitamins · Minerals",
         descNad: "NAD+ formula focused on cellular wellness and vitality routines, subject to prior assessment and professional guidance.",
         metaNad: "NAD+ · Cellular wellness",
         descGlutathione: "Glutathione and antioxidant option designed for personal care and antioxidant wellness routines.",
         metaGlutathione: "Glutathione · Antioxidants",
-        descBeauty: "Antioxidant and vitamin infusion designed to support skin care and general hydration.",
+        descBeauty: "Antioxidant and vitamin infusion designed to support skin care and overall hydration.",
         metaBeauty: "Antioxidants · Hydration",
-        descPerformance: "Alternative for active individuals seeking rehydration and nutrient support after workouts or physical activity.",
+        descPerformance: "Alternative for active individuals seeking rehydration and nutrient replenishment after workouts or physical activity.",
         metaPerformance: "Amino Acids · Hydration",
-        descImmuneShield: "Vitamin C, mineral, and antioxidant formula focused on daily nutritional wellness support.",
+        descImmuneShield: "Formula with Vitamin C, minerals, and antioxidants focused on daily nutritional wellness support.",
         metaImmuneShield: "Vitamin C · Minerals",
-        descStomach: "Intravenous hydration and electrolyte alternative designed to support fluid replenishment after mild digestive discomfort.",
+        descStomach: "Intravenous hydration and electrolyte option designed to support fluid replenishment after mild digestive discomfort.",
         metaStomach: "Hydration · Electrolytes",
         descAntiInflam: "Nutrient and mineral formulation geared toward physical comfort and rest after demanding days.",
         metaAntiInflam: "Minerals · Nutrients",
-        descJetLag: "Option focused on hydration and balance after travel or time-zone shifts in Colombia or Mexico.",
+        descJetLag: "Option focused on hydration and balance after flights or time-zone changes when traveling to Colombia or Mexico.",
         metaJetLag: "Hydration · Travelers",
-        descCellDetox: "Antioxidant and micronutrient infusion designed to complement wellness and hydration habits.",
+        descCellDetox: "Infusion with antioxidants and micronutrients designed to complement wellness and hydration habits.",
         metaCellDetox: "Antioxidants · Micronutrients",
-        descSurgical: "Hydration and nutritional support alternative subject to prior assessment and your treating provider's guidance.",
+        descSurgical: "Hydration and nutritional support option subject to prior assessment and your treating provider's guidance.",
         metaSurgical: "Nutrients · Prior assessment",
-        descIron: "Formula focused on nutrient intake and nutritional support based on evaluation and provider availability.",
+        descIron: "Formula focused on nutrient intake and nutritional support according to evaluation and provider availability.",
         metaIron: "Nutrients · Wellness",
         descImmuneCore: "Vitamin and mineral blend designed to support everyday nutritional wellness with at-home care.",
         metaImmuneCore: "Vitamins · Wellness",
-        formulasLegalNote: "At-home IV drip therapy is offered with a wellness focus and does not replace medical care or emergency services. All care is subject to availability and prior assessment.",
+        formulasLegalNote: "At-home IV drip therapy is offered with a wellness focus and does not replace medical care or emergency services. All visits are subject to availability and prior assessment.",
         compEyebrow: "Components & Nutrients · Interactive Exploration",
-        compHeading: 'Explore each <span class="serif-italic">component & nutrient</span> in our formulas',
-        compLead: "Tap any of the 9 components to open general information and discover related formulas in our <strong>at-home IV therapy</strong> and <strong>IV drip care</strong> (always with <strong>prior assessment</strong>).",
+        compHeading: 'Explore every <span class="serif-italic">component & nutrient</span> in our formulas',
+        compLead: "Tap any of the 9 components to view general information and discover related formulas in our <strong>at-home IV therapy</strong> service (always subject to <strong>prior assessment</strong>).",
         nutGlutathione: "Glutathione",
         nutVitaminC: "Vitamin C",
         nutBComplex: "B-Complex",
@@ -4926,16 +5029,16 @@
         nutMagnesium: "Magnesium",
         nutAmino: "Amino Acids",
         nutElectrolytes: "Electrolytes",
-        compRelatedLabel: "Related formulas to explore",
-        ingCol1P1: "Our <strong>at-home IV drip care</strong> and <strong>intravenous therapy</strong> brings together <strong>IV hydration</strong> options with <strong>vitamins</strong>, <strong>minerals</strong>, <strong>amino acids</strong>, and <strong>antioxidants</strong> tailored to each request and subject to prior assessment.",
-        ingCol1P2: "In addition to <strong>NAD+</strong>, <strong>glutathione</strong>, <strong>vitamin C</strong>, <strong>B-complex</strong>, and <strong>vitamin B12</strong>, our formulas include key nutrients such as <strong>zinc</strong>, <strong>magnesium</strong>, <strong>amino acids</strong>, and <strong>electrolytes</strong> in Colombia and Mexico.",
-        ingCol2P1: "At-home <strong>IV hydration</strong> supports fluid and electrolyte intake in private settings, coordinating wellness visits at residences, hotels, vacation rentals, and offices.",
-        ingCol2P2: "Each option is reviewed with clear information on components, availability, and <strong>prior assessment</strong> before confirming any appointment.",
+        compRelatedLabel: "Related formulas to discover",
+        ingCol1P1: "Our <strong>at-home IV drip therapy</strong> brings together <strong>intravenous hydration</strong> alternatives with <strong>vitamins</strong>, <strong>minerals</strong>, <strong>amino acids</strong>, and <strong>antioxidants</strong> tailored to each need and subject to prior assessment.",
+        ingCol1P2: "Alongside <strong>NAD+</strong>, <strong>glutathione</strong>, <strong>Vitamin C</strong>, <strong>B-Complex</strong>, and <strong>Vitamin B12</strong>, our formulas incorporate key nutrients such as <strong>zinc</strong>, <strong>magnesium</strong>, <strong>amino acids</strong>, and <strong>electrolytes</strong> across Colombia and Mexico.",
+        ingCol2P1: "At-home <strong>intravenous hydration</strong> facilitates fluid and electrolyte replenishment in private environments, allowing coordinated wellness visits at residences, hotels, vacation rentals, and offices.",
+        ingCol2P2: "Each option is reviewed with clear details regarding components, availability, and <strong>prior assessment</strong> before confirming any visit.",
         finderEyebrow: "Find Your Vita",
         finderTitle: 'What are you looking for today? <span class="serif-italic">Find Your Vita.</span>',
         finderSub: "Select your current preference to view a suggested formula and check availability via WhatsApp with prior assessment:",
-        needEnergy: "⚡ Wellness & vitality",
-        needBeauty: "✨ Care & hydration",
+        needEnergy: "⚡ Daily wellness & vitality",
+        needBeauty: "✨ Skin care & hydration",
         needPerformance: "📈 Activity & rehydration",
         needMyers: "💧 Vitamins & minerals",
         needNad: "🔋 Cellular wellness (NAD+)",
@@ -4943,7 +5046,7 @@
         finderBtnText: "Check this formula",
         eventsEyebrow: "Events & Groups · Interactive Network",
         eventsTitle: 'Group experiences <span class="serif-italic">& gatherings</span>',
-        eventsSub: "Explore occasion or venue nodes to see how group or stay coordination works with prior assessment and availability in Colombia and Mexico.",
+        eventsSub: "Explore occasion or venue nodes to discover how group or in-stay care is organized with prior assessment and availability in Colombia and Mexico.",
         hubTap: "Tap a node",
         evCumple: "Birthdays",
         evReuniones: "Private gatherings",
@@ -4953,84 +5056,85 @@
         evResorts: "Resorts",
         evCeleb: "Special celebrations",
         accEyebrow: "Support & Wellness · Interactive Diagram",
-        accTitle: 'Attentive support <span class="serif-italic">at every step</span>',
-        accSub: "A visual tour of VITA IV THERAPY support and wellness stages, designed with clarity, warmth, and prior assessment.",
+        accTitle: 'Attentive support <span class="serif-italic">at every stage</span>',
+        accSub: "A visual journey through VITA IV THERAPY's support and wellness stages, designed with clarity, warmth, and prior assessment.",
         acc1Title: "Listening & guidance",
-        acc1Desc: "We answer initial questions and guide you through available options for your moment.",
+        acc1Desc: "We answer initial questions and guide you through available options based on your current moment.",
         acc2Title: "Prior assessment",
-        acc2Desc: "We review background and suitability of care before coordinating your visit.",
+        acc2Desc: "We review background and suitability before coordinating your at-home visit.",
         acc3Title: "Wellness in your space",
-        acc3Desc: "At-home care across homes, hotels, vacation rentals, and offices with biosafety.",
+        acc3Desc: "At-home care in homes, hotels, vacation rentals, or offices with biosafety protocols.",
         acc4Title: "Ongoing support",
         acc4Desc: "Clear communication before, during, and after your session, subject to availability.",
-        stepsEyebrow: "How it works",
+        stepsEyebrow: "How It Works",
         stepsTitle: 'How we coordinate <span class="serif-italic">Vita</span> with you',
         stepsSub: "A clear, organized, and personalized process at your home, hotel, vacation rental, residence, or office in Colombia and Mexico.",
         step1Title: "Check 24/7 availability",
-        step1Desc: "Message us on WhatsApp with your city, area, and preferred time. We offer continuous availability subject to coordination.",
+        step1Desc: "Message us on WhatsApp with your city, neighborhood, and preferred time. We offer continuous availability subject to coordination.",
         step2Title: "Explore the formulas",
-        step2Desc: "We share information on our 30+ formulas and their vitamin, mineral, and nutrient components.",
-        step3Title: "Prior assessment & booking",
-        step3Desc: "We complete a prior assessment to guide the right option and coordinate your visit with a certified nurse.",
+        step2Desc: "We share details about our 30+ formulas and their vitamin, mineral, and nutrient components.",
+        step3Title: "Prior assessment & scheduling",
+        step3Desc: "We perform a prior assessment to guide the right option and schedule your visit with a certified nurse.",
         step4Title: "At-home care",
-        step4Desc: "The estimated 45 to 90 minute session takes place at your location with single-use sterile materials and biosafety protocols.",
+        step4Desc: "Your estimated 45-to-90-minute session takes place at your location with single-use sterile supplies and biosafety protocols.",
         covEyebrow: "Interactive Coverage · Countries, Cities & Zones",
         covCitiesLine: "Medellín, Cartagena, Mérida, Cancún... and more",
-        covSub: "Filter by country, expand cities, and select zones to explore coverage and check 24/7 availability.",
+        covSub: "Explore by country, expand cities, and select zones to view coverage and check 24/7 availability.",
         covAllCountries: "🇨🇴 🇲🇽 All countries",
+        covConsultZoneBtn: "💬 Check availability in this zone",
         covDeploy: "Show locations",
         covAlso: "We also serve:",
         covCheckLocBtn: "📍 Check coverage in my location",
         safetyEyebrow: "Safety & Quality",
         safetyTitle: 'Our Commitment to Your <span class="serif-italic">Safety</span>',
-        safetySub: "The well-being and peace of mind of everyone who contacts us are central to our operation. We work under quality, hygiene, prior assessment, and professional care standards.",
+        safetySub: "The wellbeing and peace of mind of everyone who reaches out to us are central to our operation. We work under strict standards of quality, hygiene, prior assessment, and professional care.",
         safe1Title: "🩺 Certified & qualified nurses",
-        safe1Desc: "Care is coordinated with licensed nurses and qualified professionals trained in intravenous therapy.",
-        safe2Title: "💉 Single-use sterile materials",
-        safe2Desc: "Every visit uses hospital-grade single-use sterile supplies, safely disposed of after the session.",
+        safe1Desc: "Care is coordinated with licensed, credentialed nurses trained specifically in intravenous therapy.",
+        safe2Title: "💉 Single-use sterile supplies",
+        safe2Desc: "Every visit uses sterile single-use supplies and hospital-grade materials, safely disposed of after the session.",
         safe3Title: "📋 Prior assessment",
-        safe3Desc: "Before coordinating or performing any session, a prior assessment is completed to understand individual needs and guide available options.",
+        safe3Desc: "Before coordinating or performing any session, a prior assessment is conducted to understand your needs and guide available options.",
         safe4Title: "🛡️ Biosafety protocols",
-        safe4Desc: "We apply biosafety, cleaning, and disinfection protocols for every home, hotel, vacation rental, residence, or office visit.",
+        safe4Desc: "We apply strict biosafety, cleaning, and disinfection protocols at every home, hotel, vacation rental, residence, or office visit.",
         safe5Title: "🔍 Clear & transparent information",
-        safe5Desc: "We share clear information on formulas, availability, and service terms before confirming any visit.",
-        safe6Title: "🤝 No-obligation guidance",
-        safe6Desc: "Initial consultation and prior assessment allow you to ask questions calmly so you can decide with full information.",
-        socialEyebrow: "Social Media · Vita in your feed",
-        socialTitle: "Informative content, hydration & wellness in Colombia and Mexico",
-        socialSub: "Learn more about the VITA IV THERAPY experience through our official Instagram, TikTok, Facebook, Snapchat, and YouTube channels.",
-        feedCarouselTitle: "Vita in your feed · Moments & care settings",
-        feedCap1: "PERSONALIZED CARE",
-        feedCap2: "AT-HOME CARE",
-        feedCap3: "WELLNESS & NUTRIENTS",
-        feedCap4: "PRIVATE RESIDENCES",
-        feedCap5: "OFFICES & SCHEDULES",
-        feedCap6: "HOTELS & STAYS",
-        feedCap7: "VACATION RENTALS",
-        feedCap8: "HYDRATION & WELLNESS",
+        safe5Desc: "We share transparent details about formulas, availability, and service terms before confirming any appointment.",
+        safe6Title: "🤝 Informative guidance with no obligation",
+        safe6Desc: "Our initial consultation and prior assessment let you ask questions calmly so you can decide with complete information.",
+        socialEyebrow: "Social Media · Vita in Your Feed",
+        socialTitle: "Informative content, hydration, and wellness in Colombia & Mexico",
+        socialSub: "Discover more about the VITA IV THERAPY experience across our official channels on Instagram, TikTok, Facebook, Snapchat, and YouTube.",
+        feedCarouselTitle: "Vita in your feed · Care moments & settings",
+        feedCap1: "At-home care",
+        feedCap2: "Hotels & stays",
+        feedCap3: "Offices & schedules",
+        feedCap4: "Wellness & nutrients",
+        feedCap5: "Private residences",
+        feedCap6: "Vacation rentals",
+        feedCap7: "Personalized care",
+        feedCap8: "Hydration & wellness",
         faqEyebrow: "Frequently Asked Questions",
         faqTitle: 'Answering your <span class="serif-italic">questions</span>',
-        faqClose1: "Your best version starts with one drop.",
+        faqClose1: "Your best version starts with a single drop.",
         faqClose2: "Tell us how you feel and where you are.",
         faqClose3: "We offer 24/7 WhatsApp support, subject to availability and prior assessment.",
         faqOtherBtn: "💬 I have another question",
         contactEyebrow: "Contact & 24/7 Availability",
         contactTitle: "Check availability for at-home care",
-        contactSub: "Personalized 24/7 care across residences, hotels, vacation rentals, and offices in Colombia and Mexico, subject to availability and prior assessment.",
+        contactSub: "Personalized 24/7 care in residences, hotels, vacation rentals, and offices across Colombia and Mexico, subject to availability and prior assessment.",
         contactLi1: "🕒 <strong>Availability:</strong> 24/7 coordination subject to availability and prior assessment.",
         contactEmailLabel: "Email:",
-        contactLi4: "📍 <strong>Coverage:</strong> Medellín, Cartagena, Bogotá, Cali (Colombia) · Mérida, Cancún (México).",
+        contactLi4: "📍 <strong>Coverage:</strong> Medellín, Cartagena, Bogotá, Cali (Colombia) · Mérida, Cancún (Mexico).",
         formTitle: "Inquire About Your IV Therapy",
-        formSub: "Fill in your details or indicate if you need guidance to send your inquiry via WhatsApp.",
+        formSub: "Fill in your details or let us know if you need guidance to send your inquiry via WhatsApp.",
         formNameLabel: "Full name",
         formCityLabel: "City / Location",
         formZoneLabel: "Neighborhood, hotel, or accommodation",
         formFormulaLabel: "Formula or guidance",
-        formConsent1: "By sending your inquiry you accept our",
+        formConsent1: "By sending your inquiry you agree to our",
         formConsent2: "and",
         formSubmitBtn: "💬 Check availability via WhatsApp",
-        footerTitle: "VITA IV THERAPY · 24/7 At-Home IV Drip Therapy",
-        footerDesc: "24/7 coordination subject to availability and prior assessment of wellness, hydration, and at-home intravenous therapy services via independent certified nurses in Colombia and Mexico. Not a medical emergency service.",
+        footerTitle: "VITA IV THERAPY · 24/7 At-Home IV Therapy",
+        footerDesc: "24/7 coordination subject to availability and prior assessment of wellness, hydration, and at-home intravenous therapy services through certified independent nurses in Colombia and Mexico. Does not constitute an emergency medical service.",
         footerNavTitle: "Navigation & Coverage",
         footerFormulas: "Formulas & 30+ Options",
         footerNutrients: "Components & Nutrients",
@@ -5039,117 +5143,163 @@
         footerSafety: "Safety & Quality",
         footerLegalTitle: "Legal Information (Dec. 2026)",
         legalPrivacy: "Privacy Policy",
-        legalTerms: "Terms and Conditions",
+        legalTerms: "Terms & Conditions",
         legalCancel: "Cancellation & Rescheduling Policy",
         legalCookies: "Cookie Policy",
         legalNotice: "Legal Notice",
         footerRights: "All rights reserved.",
         waFloatSub: "Check availability",
-        cookieTitle: "Use of Cookies",
-        cookieText: "We use first- and third-party cookies to improve your browsing experience and optimize site performance.",
+        cookieTitle: "Cookie Notice",
+        cookieText: "We use first-party and third-party cookies to improve your browsing experience and optimize site performance.",
         cookieAccept: "Accept"
       }
     };
+
     function setLanguage(lang) {
       currentLang = lang;
       document.documentElement.lang = lang;
       document.getElementById("btnEs").classList.toggle("active", lang === "es");
       document.getElementById("btnEn").classList.toggle("active", lang === "en");
       document.querySelectorAll("[data-i18n]").forEach((el) => {
-        const key = el.getAttribute("data-i18n");
-        if (i18n[lang] && i18n[lang][key] !== undefined) {
+        const key = el.dataset.i18n;
+        if (i18n[lang] && i18n[lang][key]) {
           el.innerHTML = i18n[lang][key];
         }
       });
-      selectManifestoFamily(activeManifestoFam);
-      renderDiscoveryRelations(activeDiscoveryTopic);
-      selectComponent(activeCompKey);
-      selectVitaNeed(activeVitaNeed);
-      selectEventNode(activeEventNodeKey);
-      selectAccompanimentStage(activeAccStageKey);
+      selectManifestoFamily(activeManifestoFam, null);
+      renderDiscoveryRelations(activeDiscoveryTopic, null);
+      selectComponent(activeCompKey, null);
+      selectVitaNeed(activeVitaNeed, null);
+      selectEventNode(activeEventNodeKey, null);
+      selectAccompanimentStage(activeAccStageKey, null);
       updateCoverageBanner();
       renderFaqList();
     }
-    /* DOCUMENTOS LEGALES COMPLETOS Y ACTUALIZADOS A DICIEMBRE DE 2026 */
+
     const legalDocs = {
       privacidad: {
-        title: "Política de Privacidad · VITA IV THERAPY (Diciembre 2026)",
-        html: `<p><strong>Última actualización:</strong> Diciembre de 2026 · <strong>Contacto:</strong> vitaivtherapy1@gmail.com</p>
-        <p>En <strong>VITA IV THERAPY</strong> tratamos los datos personales proporcionados por quienes nos consultan a través de nuestro sitio web o canales de contacto (incluido WhatsApp y correo electrónico) conforme a la normatividad aplicable en materia de protección de datos personales en Colombia (Ley 1581 de 2012 y decretos reglamentarios) y en México (Ley Federal de Protección de Datos Personales en Posesión de los Particulares).</p>
-        <h4>1. Finalidades del tratamiento</h4>
-        <ul>
-          <li>Atender consultas sobre disponibilidad, cobertura geográfica, fórmulas y modalidades de atención a domicilio.</li>
-          <li>Realizar la <strong>valoración previa</strong> necesaria para orientar la pertinencia del servicio y coordinar la visita con personal de enfermería certificado.</li>
-          <li>Gestionar la coordinación logística de la cita en domicilios, hoteles, alojamientos vacacionales, residencias u oficinas.</li>
-          <li>Cumplir obligaciones legales, de bioseguridad y de atención al usuario.</li>
-        </ul>
-        <h4>2. Confidencialidad y transferencia</h4>
-        <p>La información compartida para orientación y valoración previa se maneja con estricta confidencialidad y únicamente se comparte con los profesionales o coordinadores estrictamente necesarios para la prestación y seguridad del servicio solicitado, sin comercializarse a terceros.</p>
-        <h4>3. Derechos del titular (ARCO / Habeas Data)</h4>
-        <p>Puedes solicitar en cualquier momento el acceso, rectificación, actualización, cancelación u oposición al tratamiento de tus datos escribiendo a <a href="mailto:vitaivtherapy1@gmail.com">vitaivtherapy1@gmail.com</a>.</p>`
+        title: "Política de Privacidad — VITA IV THERAPY (Diciembre de 2026)",
+        html: `
+          <p><strong>Última actualización:</strong> Diciembre de 2026.</p>
+          <p>En <strong>VITA IV THERAPY</strong> (sitio web <strong>vitatherapyiv.com</strong>, correo de contacto <strong>vitaivtherapy1@gmail.com</strong>, WhatsApp <strong>+52 999 277 6901</strong>) respetamos y protegemos los datos personales de nuestros usuarios, pacientes y visitantes en México, Colombia y cualquier otra jurisdicción desde la que accedan.</p>
+          <h4>1. Datos personales que recopilamos</h4>
+          <ul>
+            <li>Datos de identificación y contacto proporcionados voluntariamente (nombre, teléfono, WhatsApp, correo electrónico, ciudad, hotel o dirección de atención).</li>
+            <li>Información básica de orientación y valoración previa necesaria para coordinar el servicio solicitado.</li>
+            <li>Datos técnicos mínimos de navegación (dirección IP anonimizada, navegador y cookies técnicas).</li>
+          </ul>
+          <h4>2. Finalidades del tratamiento</h4>
+          <ul>
+            <li>Atender solicitudes de información y consultar disponibilidad de atención a domicilio.</li>
+            <li>Coordinar visitas con profesionales de enfermería certificados y realizar la valoración previa correspondiente.</li>
+            <li>Dar seguimiento operativo, administrativo y de calidad al servicio solicitado.</li>
+          </ul>
+          <h4>3. Protección de datos sensibles y transferencia</h4>
+          <p>Los datos relacionados con el estado de salud o antecedentes proporcionados para la valoración previa se tratan bajo estricta confidencialidad y únicamente se comparten con el profesional de enfermería asignado a la atención. No vendemos ni comercializamos bases de datos a terceros.</p>
+          <h4>4. Derechos ARCO y contacto</h4>
+          <p>Puedes ejercer tus derechos de acceso, rectificación, cancelación, oposición o revocación del consentimiento escribiendo a <strong>vitaivtherapy1@gmail.com</strong>.</p>
+        `
       },
       terminos: {
-        title: "Términos y Condiciones · VITA IV THERAPY (Diciembre 2026)",
-        html: `<p><strong>Última actualización:</strong> Diciembre de 2026</p>
-        <h4>1. Naturaleza del servicio y enfoque de bienestar</h4>
-        <p>VITA IV THERAPY coordina servicios de hidratación intravenosa y aportes de vitaminas, minerales, aminoácidos y nutrientes a domicilio en Colombia y México. Estos servicios tienen un enfoque de <strong>bienestar e hidratación</strong> y <strong>no constituyen un servicio de urgencias médicas ni sustituyen la valoración o tratamiento médico integral</strong> cuando exista una condición aguda o emergencia.</p>
-        <h4>2. Disponibilidad 24/7 y valoración previa</h4>
-        <p>La coordinación opera las 24 horas sujeta a disponibilidad en la ciudad y zona solicitada, así como a una <strong>valoración previa</strong>. VITA IV THERAPY y el profesional encargado se reservan el derecho de aplazar o no realizar una aplicación si la valoración previa indica que no es procedente o segura en ese momento.</p>
-        <h4>3. Entorno y bioseguridad</h4>
-        <p>El cliente o anfitrión debe facilitar un espacio adecuado, limpio y seguro para la atención en domicilio, hotel, alojamiento vacacional, residencia u oficina. Todas las aplicaciones emplean material estéril de un solo uso y protocolos de bioseguridad.</p>`
+        title: "Términos y Condiciones — VITA IV THERAPY (Diciembre de 2026)",
+        html: `
+          <p><strong>Última actualización:</strong> Diciembre de 2026.</p>
+          <h4>1. Naturaleza del servicio</h4>
+          <p><strong>VITA IV THERAPY</strong> coordina servicios de bienestar, hidratación intravenosa y sueroterapia a domicilio en ubicaciones seleccionadas de Colombia y México mediante enfermeros independientes certificados y profesionales cualificados.</p>
+          <h4>2. Aviso importante de salud y no urgencias</h4>
+          <p>Los servicios ofrecidos tienen un enfoque de bienestar e hidratación y <strong>no sustituyen la atención médica, el diagnóstico médico ni un servicio de urgencias</strong>. Ante cualquier emergencia médica, debes acudir de inmediato al centro hospitalario más cercano o llamar a los servicios de emergencia locales.</p>
+          <h4>3. Disponibilidad y valoración previa</h4>
+          <p>Todas las solicitudes están sujetas a disponibilidad operativa, cobertura geográfica y <strong>valoración previa</strong>. VITA IV THERAPY y los profesionales coordinados se reservan el derecho de abstenerse de realizar una aplicación si en la valoración previa se detecta alguna contraindicación o condición que requiera valoración médica presencial.</p>
+          <h4>4. Información comercial</h4>
+          <p>La disponibilidad de fórmulas, tiempos estimados (entre 45 y 90 minutos) y condiciones específicas de atención se confirman de manera personalizada a través de nuestros canales oficiales de contacto.</p>
+        `
       },
       cancelacion: {
-        title: "Política de Cancelación y Reprogramación · VITA IV THERAPY (Diciembre 2026)",
-        html: `<p><strong>Última actualización:</strong> Diciembre de 2026</p>
-        <h4>1. Reprogramación de citas</h4>
-        <p>Entendemos que los planes, vuelos o agendas pueden cambiar. Te pedimos notificar cualquier solicitud de reprogramación por WhatsApp o a <a href="mailto:vitaivtherapy1@gmail.com">vitaivtherapy1@gmail.com</a> con la mayor antelación posible para ajustar el horario según disponibilidad operativa.</p>
-        <h4>2. Cancelaciones y desplazamientos</h4>
-        <p>Si una visita ya fue despachada o coordinada hacia tu ubicación, cualquier cancelación tardía o imposibilidad de acceso en el lugar acordado podrá estar sujeta a las condiciones informadas al momento de confirmar la cita, incluyendo costos de desplazamiento o insumos preparados si aplicara.</p>
-        <h4>3. Imposibilidad operativa o valoración previa</h4>
-        <p>Si por disponibilidad operativa, condiciones climáticas/de acceso o resultado de la valoración previa no puede realizarse la sesión, se informará de manera transparente para reprogramar o gestionar lo correspondiente.</p>`
+        title: "Política de Cancelación y Reprogramación — VITA IV THERAPY",
+        html: `
+          <p><strong>Última actualización:</strong> Diciembre de 2026.</p>
+          <h4>1. Reprogramación de citas</h4>
+          <p>Si necesitas modificar el horario o la ubicación de tu cita coordinada, te pedimos avisarnos por WhatsApp al <strong>+52 999 277 6901</strong> con la mayor antelación posible para reorganizar la agenda del profesional asignado, sujeta a disponibilidad.</p>
+          <h4>2. Cancelaciones</h4>
+          <p>Las cancelaciones notificadas antes del desplazamiento del profesional no generan inconvenientes operativos. Cuando el profesional ya se encuentre en camino o en la ubicación acordada, podrán aplicarse cargos logísticos previamente informados al confirmar el servicio.</p>
+          <h4>3. Cancelación por valoración previa</h4>
+          <p>Si durante la valoración previa en domicilio el profesional determina que no es pertinente realizar la infusión por seguridad del usuario, se informará de forma transparente las condiciones aplicables.</p>
+        `
       },
       cookies: {
-        title: "Política de Cookies · VITA IV THERAPY (Diciembre 2026)",
-        html: `<p><strong>Última actualización:</strong> Diciembre de 2026</p>
-        <p>Este sitio web utiliza cookies y tecnologías similares propias y de terceros para recordar preferencias básicas (como tu aceptación del aviso de cookies), analizar el rendimiento del sitio y ofrecer una experiencia fluida.</p>
-        <h4>Tipos de cookies</h4>
-        <ul>
-          <li><strong>Técnicas o necesarias:</strong> Permiten el funcionamiento básico de la página y la navegación entre secciones.</li>
-          <li><strong>De preferencias y rendimiento:</strong> Ayudan a recordar ajustes de usuario y a mejorar la velocidad y estabilidad del sitio.</li>
-        </ul>
-        <p>Puedes configurar o eliminar las cookies desde las opciones de tu navegador en cualquier momento. Ten en cuenta que deshabilitar ciertas cookies puede afectar algunas funciones del sitio.</p>`
+        title: "Política de Cookies — VITA IV THERAPY",
+        html: `
+          <p><strong>Última actualización:</strong> Diciembre de 2026.</p>
+          <p>El sitio web <strong>vitatherapyiv.com</strong> utiliza cookies técnicas y de preferencias (como el almacenamiento local de tu selección de idioma ES/EN y la aceptación del aviso de cookies) para ofrecer una navegación fluida y segura.</p>
+          <h4>Tipos de cookies utilizadas</h4>
+          <ul>
+            <li><strong>Cookies técnicas y funcionales:</strong> Necesarias para recordar el idioma seleccionado y el estado de componentes interactivos.</li>
+            <li><strong>Cookies de rendimiento:</strong> Ayudan a medir tiempos de carga y mejorar la experiencia en dispositivos móviles y de escritorio.</li>
+          </ul>
+          <p>Puedes desactivar o eliminar las cookies en cualquier momento desde la configuración de tu navegador.</p>
+        `
       },
       aviso: {
-        title: "Aviso Legal · VITA IV THERAPY (Diciembre 2026)",
-        html: `<p><strong>Última actualización:</strong> Diciembre de 2026</p>
-        <p>El presente sitio web es operado para la difusión informativa y coordinación de servicios de bienestar e hidratación intravenosa a domicilio bajo la marca <strong>VITA IV THERAPY</strong> en Colombia y México.</p>
-        <h4>Contacto oficial</h4>
-        <p>Correo electrónico: <a href="mailto:vitaivtherapy1@gmail.com">vitaivtherapy1@gmail.com</a> · WhatsApp: <a href="https://wa.me/529992776901" target="_blank" rel="noopener noreferrer">+52 (999) 277-6901</a>.</p>
-        <h4>Propiedad intelectual y responsabilidad</h4>
-        <p>Los textos, diseños, logotipos y contenidos de este sitio pertenecen a VITA IV THERAPY o se usan con autorización. La información publicada tiene carácter orientativo e informativo sobre bienestar y no sustituye la orientación médica profesional. En caso de emergencia médica, acude de inmediato al servicio de urgencias más cercano.</p>`
+        title: "Aviso Legal — VITA IV THERAPY",
+        html: `
+          <p><strong>Titularidad y contacto:</strong> VITA IV THERAPY · Sitio web: <strong>https://www.vitatherapyiv.com/</strong> · Correo: <strong>vitaivtherapy1@gmail.com</strong> · WhatsApp: <strong>+52 (999) 277-6901</strong>.</p>
+          <p><strong>Ámbito territorial:</strong> Coordinación de servicios de bienestar e hidratación intravenosa a domicilio en ciudades seleccionadas de Colombia y México.</p>
+          <p><strong>Propiedad intelectual:</strong> Los textos, diseños, logotipos, imágenes y estructura del sitio web pertenecen a VITA IV THERAPY o cuentan con autorización de uso. Queda prohibida su reproducción no autorizada.</p>
+          <p><strong>Limitación de responsabilidad:</strong> La información publicada en este sitio tiene carácter exclusivamente informativo y de orientación general sobre bienestar, hidratación y nutrientes; no constituye prescripción médica ni garantiza resultados clínicos específicos.</p>
+        `
       }
     };
-    function openLegal(key) {
-      const doc = legalDocs[key];
+
+    function openLegal(docKey) {
+      const doc = legalDocs[docKey];
       if (!doc) return;
       document.getElementById("legalModalTitle").textContent = doc.title;
       document.getElementById("legalModalBody").innerHTML = doc.html;
       document.getElementById("legalModal").classList.add("open");
     }
+
     function closeLegal() {
       document.getElementById("legalModal").classList.remove("open");
     }
+
     document.getElementById("legalModal").addEventListener("click", function (e) {
       if (e.target === this) closeLegal();
     });
+
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape") closeLegal();
     });
-    renderDiscoveryRelations("viajes");
-    selectComponent("nad");
+
+    // Inicialización al cargar
+    selectManifestoFamily("vitamins", null);
+    renderDiscoveryRelations("viajes", null);
+    selectComponent("nad", null);
+    selectVitaNeed("energy", null);
+    selectEventNode("cumpleanos", null);
+    selectAccompanimentStage("escucha", null);
     renderFaqList();
-    renderFeedDots();
     updateFeedCarousel();
+
+    /* PANTALLA DE CARGA INICIAL MINIMALISTA (1.0s - 1.4s MÁX.) */
+    (function initVitaPreloader() {
+      const preloader = document.getElementById("vitaPreloader");
+      if (!preloader) return;
+      let dismissed = false;
+      function dismissPreloader() {
+        if (dismissed) return;
+        dismissed = true;
+        preloader.classList.add("is-hidden");
+        window.setTimeout(() => {
+          if (preloader && preloader.parentNode) {
+            preloader.parentNode.removeChild(preloader);
+          }
+        }, 420);
+      }
+      window.addEventListener("load", () => {
+        window.setTimeout(dismissPreloader, 850);
+      }, { once: true });
+      window.setTimeout(dismissPreloader, 1350);
+    })();
   </script>
 </body>
-</html>
+</html>'''
